@@ -1,9 +1,9 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-11-28T12:07:51Z",
+  "run_at": "2026-11-29T12:18:43Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
-  "probe_revision": "84939fe",
+  "probe_revision": "0ab334b",
   "read_only": true,
   "runs": [
     {
@@ -58,7 +58,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T11:59:27Z",
+      "run_at": "2026-11-29T12:10:23Z",
       "results": []
     },
     {
@@ -113,7 +113,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T11:58:10Z",
+      "run_at": "2026-11-29T12:09:07Z",
       "results": []
     },
     {
@@ -168,7 +168,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:03:57Z",
+      "run_at": "2026-11-29T12:14:53Z",
       "results": []
     },
     {
@@ -223,7 +223,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:06:31Z",
+      "run_at": "2026-11-29T12:17:25Z",
       "results": []
     },
     {
@@ -278,7 +278,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:02:44Z",
+      "run_at": "2026-11-29T12:13:40Z",
       "results": []
     },
     {
@@ -333,7 +333,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:01:22Z",
+      "run_at": "2026-11-29T12:12:18Z",
       "results": [
         {
           "status": "FAIL",
@@ -414,7 +414,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:05:06Z",
+      "run_at": "2026-11-29T12:16:01Z",
       "results": [
         {
           "status": "SKIP",
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "run_at": "2026-11-28T12:07:51Z",
+      "run_at": "2026-11-29T12:18:43Z",
       "results": []
     }
   ]

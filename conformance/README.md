@@ -90,6 +90,10 @@ Each probe checks **both** the HTTP status code **and** the JSON shape
 
 A server's rate limit is not a conformance failure. The probe retries any request refused with HTTP 429, honouring the server's `Retry-After`, up to `PROBE_RETRIES` times (4 by default). curl also retries 408 and 5xx answers this way, so a server error is reported only once it repeats. If a request is still refused with 429 after the retries, the run's verdict is `inconclusive` and the probe exits `3`: run again more slowly, one profile at a time, or raise `PROBE_RETRIES`. The reference service allows 60 requests a minute from one address.
 
+## The reference service's daily run
+
+The workflow `conformance.yml` probes the reference service once a day, one profile at a time, and publishes every result to the `conformance-results` branch. It then fails if a profile the service declares in `openric_conformance.profiles` did not pass: a `fail`, an `inconclusive` run, or no result at all. `pass-with-skips` counts as a pass, since a read-only run never tries the write round trip. A profile the service does not declare, such as Provenance & Event today, is reported but never fails the run.
+
 ## Interpreting results
 
 - **PASS** — endpoint works and returns the expected shape.

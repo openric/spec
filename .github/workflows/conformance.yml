@@ -63,7 +63,8 @@ jobs:
             [ "$first" = 1 ] || sleep 65
             first=0
             bash conformance/probe.sh --profile="$p" --json="out/$p.json" > "out/$p.txt" 2>&1 || true
-            test -s "out/$p.json" || { echo "probe wrote no result for $p"; cat "out/$p.txt"; exit 1; }
+            # A profile with no result is judged at the end, against what the service declares.
+            test -s "out/$p.json" || { echo "probe wrote no result for $p"; cat "out/$p.txt"; echo "$p" >> out/no-result.txt; continue; }
             jq -r '"\(.profiles[0]): \(.verdict) (\(.counts.pass) pass, \(.counts.fail) fail, \(.counts.skip) skip)"' "out/$p.json"
           done
           jq -s '{schema: "openric-conformance-run/1",
@@ -100,3 +101,27 @@ jobs:
           git -C results add latest.json history
           git -C results commit -q -m "Conformance run $day" || echo "no change"
           git -C results push origin HEAD:conformance-results
+
+      # The published run is kept whatever it says; then the workflow fails if a profile the service declares did
+      # not pass: a fail, an inconclusive run (still rate limited after retrying) or no result at all. A profile
+      # the service does not declare, such as Provenance & Event, is reported but never fails the run.
+      - name: Every declared profile passes
+        run: |
+          declared=$(curl -s --max-time 30 -H 'Accept: application/json' https://ric.theahg.co.za/api/ric/v1/ | jq -r '.openric_conformance.profiles[]?.id')
+          test -n "$declared" || { echo "the service description declares no profile, or did not answer"; exit 1; }
+          bad=0
+          for p in $declared; do
+            if grep -qx "$p" out/no-result.txt 2>/dev/null || [ ! -s "out/$p.json" ]; then
+              echo "FAIL $p: declared, but the probe wrote no result"; bad=1; continue
+            fi
+            v=$(jq -r .verdict "out/$p.json")
+            case "$v" in
+              pass|pass-with-skips) echo "ok   $p: $v" ;;
+              *) echo "FAIL $p: declared, verdict $v"; bad=1 ;;
+            esac
+          done
+          for f in out/*.json; do
+            p=$(basename "$f" .json); [ "$p" = latest ] && continue
+            echo "$declared" | grep -qx "$p" || echo "note $p: not declared, verdict $(jq -r .verdict "$f") (does not fail the run)"
+          done
+          exit $bad
