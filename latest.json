@@ -1,15 +1,15 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-11-28T12:07:51Z",
+  "run_at": "2026-11-29T12:18:43Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
-  "probe_revision": "84939fe",
+  "probe_revision": "0ab334b",
   "read_only": true,
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T11:59:27Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:10:23Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "authority-context"
@@ -118,8 +118,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T11:58:10Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:09:07Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "core-discovery"
@@ -318,8 +318,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:03:57Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:14:53Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "digital-object-linkage"
@@ -413,8 +413,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:06:31Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:17:25Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "export-only"
@@ -563,8 +563,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:02:44Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:13:40Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "graph-traversal"
@@ -663,8 +663,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:01:22Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:12:18Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "provenance-event"
@@ -778,8 +778,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:05:06Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:16:01Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "round-trip-editing"
@@ -858,8 +858,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-11-28T12:07:51Z",
-      "probe_revision": "84939fe",
+      "run_at": "2026-11-29T12:18:43Z",
+      "probe_revision": "0ab334b",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "sparql-access"
