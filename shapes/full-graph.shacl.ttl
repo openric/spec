@@ -36,6 +36,7 @@
     sh:sparql [
         sh:message "Instantiation should be linked from a Record via rico:hasOrHadInstantiation" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this a rico:Instantiation .
                 FILTER NOT EXISTS {
@@ -53,6 +54,7 @@
     sh:sparql [
         sh:message "Record has no parent and is not a top-level fonds" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this a rico:Record .
                 FILTER NOT EXISTS {
@@ -72,6 +74,7 @@
     sh:sparql [
         sh:message "Agent is not linked to any records or activities" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 { $this a rico:Person } UNION
                 { $this a rico:CorporateBody } UNION
@@ -96,6 +99,7 @@
     sh:sparql [
         sh:message "Multiple records share the same identifier" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this rico:identifier ?id .
                 ?other rico:identifier ?id .

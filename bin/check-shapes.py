@@ -53,7 +53,12 @@ def shape_of(report, result):
     return local(parent) if parent is not None else None
 
 
-data = Graph().parse(data=DATA, format="turtle")
+# The data graph declares no prefixes, as a merged or N-Triples graph does not: every SPARQL constraint must declare
+# its own (29 Nov 2026; the full-graph and Graph Traversal queries used rico: undeclared and worked only when the data
+# happened to bind it).
+data = Graph(bind_namespaces="none")
+for triple in Graph().parse(data=DATA, format="turtle"):
+    data.add(triple)
 failed = False
 for path, expected in EXPECT.items():
     shapes = Graph().parse(ROOT / path, format="turtle")

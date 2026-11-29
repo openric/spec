@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.61.9 - 2026-11-29
+
+Defect: the SPARQL constraints of the full-graph shapes and the Graph Traversal profile declare the rico: prefix, so they work on any data graph, not only one that binds the prefix itself; the shapes check now validates data with no prefixes; found with the sample data of Kuboyama's Records in Contexts: An Introduction
+
+Approved by: Dr Johan Pieterse, 2026-11-29
+
 ## v0.61.8 - 2026-11-29
 
 The daily conformance run fails when a profile the reference service declares fails, is inconclusive or writes no result, after publishing every result; a profile the service does not declare never fails it; the probe README explains it
