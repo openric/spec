@@ -46,13 +46,19 @@
     sh:name "RecordSet Validation" ;
     sh:description "Validates RecordSet entities (fonds, series, files)" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
-        sh:maxCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "RecordSet must have exactly one non-empty title"
+        sh:message "RecordSet must have a non-empty title (rico:title, or rico:name)"
+    ] ;
+    sh:property [
+        sh:path rico:title ;
+        sh:maxCount 1 ;
+        sh:message "RecordSet must have at most one rico:title"
     ] ;
 
     sh:property [
@@ -91,12 +97,14 @@
     sh:name "Record Validation" ;
     sh:description "Validates Record entities (items)" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Record must have a title"
+        sh:message "Record must have a title (rico:title, or rico:name)"
     ] ;
 
     # The parent as the mapping gives it (rico:isOrWasIncludedIn, or rico:includesOrIncluded from the parent's
@@ -317,12 +325,14 @@
     sh:targetClass rico:Instantiation ;
     sh:name "Instantiation (Digital / Physical Carrier) Validation" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Instantiation must have a title"
+        sh:message "Instantiation must have a title (rico:title, or rico:name)"
     ] ;
 
     sh:property [
@@ -386,12 +396,14 @@
     sh:targetClass rico:Rule ;
     sh:name "Rule (Mandate / Legislation / Policy) Validation" ;
 
+    # A title, as rico:title or as rico:name, the wider property RiC-O 1.1 makes rico:title a sub-property of
+    # (29 Nov 2026: valid RiC-O written with rico:name only was refused). Servers SHOULD use rico:title.
     sh:property [
-        sh:path rico:title ;
+        sh:path [ sh:alternativePath ( rico:title rico:name ) ] ;
         sh:minCount 1 ;
         sh:or ( [ sh:datatype xsd:string ] [ sh:datatype rdf:langString ] ) ;
         sh:minLength 1 ;
-        sh:message "Rule must have a title"
+        sh:message "Rule must have a title (rico:title, or rico:name)"
     ] ;
 
     sh:property [

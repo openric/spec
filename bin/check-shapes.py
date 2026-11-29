@@ -21,6 +21,8 @@ ex:listed a rico:Record ; rico:title "Listed by its parent" .
 ex:fonds rico:includesOrIncluded ex:listed .
 ex:oldstyle a rico:Record ; rico:title "Linked by isOrWasPartOf" ; rico:isOrWasPartOf ex:fonds .
 ex:orphan a rico:Record ; rico:title "No parent" .
+ex:named a rico:Record ; rico:name "Titled with rico:name, as RiC-O allows" ; rico:isOrWasIncludedIn ex:fonds .
+ex:untitled a rico:Record ; rico:isOrWasIncludedIn ex:fonds .
 ex:city a rico:Place ; rico:name "City" ; rico:isOrWasPartOf ex:country .
 ex:country a rico:Place ; rico:name "Country" .
 ex:repo a rico:CorporateBody ; rico:name "Holder only" .
@@ -32,8 +34,8 @@ ex:lonely a rico:Person ; rico:name "No link at all" .
 
 # shape file -> (source shape local name, focus node local name) pairs expected, and no others from these shapes
 EXPECT = {
-    "shapes/openric.shacl.ttl": {("RecordShape", "orphan")},
-    "shapes/profiles/core-discovery.shacl.ttl": {("RecordShape", "orphan")},
+    "shapes/openric.shacl.ttl": {("RecordShape", "orphan"), ("RecordShape", "untitled")},
+    "shapes/profiles/core-discovery.shacl.ttl": {("RecordShape", "orphan"), ("RecordShape", "untitled")},
     "shapes/full-graph.shacl.ttl": {("OrphanedRecordShape", "orphan"), ("UnlinkedAgentShape", "lonely")},
     "shapes/profiles/graph-traversal.shacl.ttl": {("OrphanedRecordShape", "orphan"), ("UnlinkedAgentShape", "lonely")},
 }

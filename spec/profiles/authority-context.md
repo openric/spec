@@ -149,7 +149,7 @@ A Rule is a law, regulation, mandate, policy, or other governing instrument. At 
 }
 ```
 
-**Required:** `@id`, `@type: "rico:Rule"`, `rico:title`, AND either `openricx:descriptiveNote` or `rico:hasOrHadRuleType`.
+**Required:** `@id`, `@type: "rico:Rule"`, `rico:title` (or `rico:name`, as for records in Core Discovery), AND either `openricx:descriptiveNote` or `rico:hasOrHadRuleType`.
 
 **Optional but normative when present:** `openricx:description`, `rico:hasOrHadRuleType`, `openric:jurisdiction`, `dcterms:source`, `owl:sameAs`, `openricx:hasDateRangeSet`.
 

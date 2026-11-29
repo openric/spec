@@ -96,7 +96,7 @@ An Instantiation is a concrete carrier of the information in a Record - a specif
 }
 ```
 
-**Required:** `@id`, `@type: "rico:Instantiation"`, `rico:title`, AND at least one of `rico:hasCarrierType` / `openricx:hasMimeType` / `rico:hasContentOfType` / `rico:productionTechnique`.
+**Required:** `@id`, `@type: "rico:Instantiation"`, `rico:title` (or `rico:name`, as for records in Core Discovery), AND at least one of `rico:hasCarrierType` / `openricx:hasMimeType` / `rico:hasContentOfType` / `rico:productionTechnique`.
 
 **Strongly recommended when present in the backing data:**
 
