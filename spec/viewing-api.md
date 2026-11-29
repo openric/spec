@@ -5,7 +5,7 @@ title: OpenRiC Viewing API
 
 # OpenRiC Viewing API
 
-**Last revised in:** v0.54.0
+**Last revised in:** v0.61.10
 
 ---
 
@@ -459,6 +459,24 @@ Errors MUST use HTTP status codes correctly and return an [RFC 7807](https://www
   "instance": "/api/ric/v1/records/AHG-XYZ"
 }
 ```
+
+### 8.1 Withdrawn entities
+
+An entity that a server has published and later withdrawn or deleted SHOULD answer `410 Gone`, at its API address and at its identifier, with a problem document of type `https://openric.org/errors/withdrawn` that names no content of the entity:
+
+```json
+{
+  "type": "https://openric.org/errors/withdrawn",
+  "title": "Withdrawn",
+  "status": 410,
+  "detail": "This entity was published and has since been withdrawn.",
+  "instance": "/api/ric/v1/records/published-file",
+  "entity": "records/published-file",
+  "withdrawn": "2026-11-29"
+}
+```
+
+A reference to it then says what happened instead of looking like a broken link. An entity that was never published, such as a draft, MUST answer `404` exactly as a missing one does, so a `410` never reveals that unpublished material exists. A server that cannot tell the two apart answers `404` for both.
 
 ## 8.5 Pagination envelope policy
 

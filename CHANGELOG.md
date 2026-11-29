@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.61.10 - 2026-11-29
+
+Alignment with RiC-O 1.1: a title may be given as rico:name, of which rico:title is a sub-property (servers SHOULD use rico:title, clients MUST fall back); SPARQL Access says which direction each relation is written, for stores with no reasoner; the parent is also written as rico:isDirectlyIncludedIn; a published entity later withdrawn SHOULD answer 410 with a stub, a never-published one 404; agent checks name every RiC-O agent class
+
+Approved by: Dr Johan Pieterse, 2026-11-29
+
 ## v0.61.9 - 2026-11-29
 
 Defect: the SPARQL constraints of the full-graph shapes and the Graph Traversal profile declare the rico: prefix, so they work on any data graph, not only one that binds the prefix itself; the shapes check now validates data with no prefixes; found with the sample data of Kuboyama's Records in Contexts: An Introduction

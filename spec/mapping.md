@@ -5,7 +5,7 @@ title: OpenRiC Mapping Specification
 
 # OpenRiC Mapping Specification
 
-**Last revised in:** v0.61.5
+**Last revised in:** v0.61.10
 **Status:** Active - cross-referenced with RiC-AG (Application Guidelines) v0.1
 **Last updated:** 2026-11-16
 
@@ -268,7 +268,7 @@ A server that emits a container as `rico:Thing` with `openric:localType`, as thi
 | 3.7.2 Rules or conventions | `rico:isOrWasRegulatedBy` → `rico:Rule` | Links to the ISAD/RAD/DACS rule; `dcterms:conformsTo` MAY also be sent |
 | 3.7.3 Dates of description | `openricx:hasDateRangeSet` (descriptive) | Distinct from record dates |
 | *(Subjects / access points)* | `rico:hasOrHadSubject` | |
-| *(Parent)* | `rico:isOrWasIncludedIn` | Inverse: `rico:includesOrIncluded` |
+| *(Parent)* | `rico:isOrWasIncludedIn`, and `rico:isDirectlyIncludedIn` beside it | Written on the child, so a store with no reasoner holds the hierarchy; `rico:isDirectlyIncludedIn` is RiC-O 1.1's direct form, which a path query follows (`?r rico:isDirectlyIncludedIn+ <fonds>`). Inverse: `rico:includesOrIncluded` |
 | *(Children)* | `rico:includesOrIncluded` | |
 | *(Repository)* | `rico:hasOrHadHolder` → `rico:CorporateBody` | |
 

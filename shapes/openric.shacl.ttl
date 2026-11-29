@@ -478,6 +478,9 @@
             [ sh:class rico:Person ]
             [ sh:class rico:CorporateBody ]
             [ sh:class rico:Family ]
+            [ sh:class rico:Group ]
+            [ sh:class rico:Position ]
+            [ sh:class rico:Mechanism ]
         ) ;
         sh:message "Creator must be a Person, CorporateBody, or Family"
     ] .
