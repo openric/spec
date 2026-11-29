@@ -631,6 +631,42 @@ if in_profile "sparql-access"; then
   else
     record "SKIP (advisory: ${SP_MISS} of ${SP_ASKED} missing)" "listed entities are in the SPARQL dataset (advisory)" "${SP_MISS} missing"
   fi
+
+  # Advisory (29 Nov 2026): questions an archivist asks, each as a standard SPARQL 1.1 ASK. Every relation is asked in
+  # both directions (a ^ path) and in its common forms, so the answer does not depend on which way a server writes it
+  # (SPARQL Access 4.4) or on a reasoner. An unanswered question is shown, not failed: it depends on the server's data.
+  # It is how the reference graph's missing hierarchy (until service v0.18.16) would have shown. The idea follows the
+  # competency questions of ArCo (Carriero et al. 2019); several follow the queries of T. Kuboyama, Records in
+  # Contexts: An Introduction (CC BY 4.0).
+  CQ_P='PREFIX rico: <https://www.ica.org/standards/RiC/ontology#> PREFIX openricx: <https://openric.org/ns/ext/v1#>'
+  CQ_REC='VALUES ?rt { rico:Record rico:RecordSet rico:RecordPart } ?r a ?rt .'
+  CQ_AGT='VALUES ?at { rico:Agent rico:Person rico:CorporateBody rico:Family rico:Group rico:Position rico:Mechanism }'
+  CQ_ANSWERED=0; CQ_ASKED=0
+  while IFS='|' read -r label query; do
+    [[ -z "$label" ]] && continue
+    q=$(printf '%s ASK { %s }' "$CQ_P" "$query" | jq -sRr @uri)
+    ans=$(curl -s --max-time 30 -H 'Accept: application/sparql-results+json' "${BASE}/sparql?query=${q}" | jq -r '.boolean // empty' 2>/dev/null || true)
+    CQ_ASKED=$((CQ_ASKED+1))
+    case "$ans" in
+      true) CQ_ANSWERED=$((CQ_ANSWERED+1)); record PASS "question: ${label} (advisory)" "answered" ;;
+      false) record "SKIP (advisory: no answer in the data)" "question: ${label} (advisory)" "--" ;;
+      *) record "SKIP (advisory: the endpoint gave no ASK answer)" "question: ${label} (advisory)" "--" ;;
+    esac
+  done <<CQS
+what is this record called?|${CQ_REC} ?r rico:title|rico:name ?t .
+which record set is this record in?|${CQ_REC} ?r rico:isOrWasIncludedIn|rico:isDirectlyIncludedIn|^rico:includesOrIncluded|^rico:directlyIncludes|rico:isOrWasPartOf ?s .
+what lies two levels below a record set?|${CQ_REC} ?r (rico:isOrWasIncludedIn|rico:isDirectlyIncludedIn|^rico:includesOrIncluded|^rico:directlyIncludes)/(rico:isOrWasIncludedIn|rico:isDirectlyIncludedIn|^rico:includesOrIncluded|^rico:directlyIncludes) ?top .
+who created this record?|${CQ_REC} ?r rico:hasCreator|^rico:isCreatorOf|rico:hasOrganicProvenance|^rico:isOrganicProvenanceOf|rico:hasAuthor|^rico:isAuthorOf ?a .
+who holds this record?|${CQ_REC} ?r rico:hasOrHadHolder|^rico:isOrWasHolderOf ?h .
+when was this record made?|${CQ_REC} { ?r rico:beginningDate|rico:endDate|rico:date|rico:hasCreationDate ?d } UNION { ?r rico:isAssociatedWithDate|openricx:hasDateRangeSet ?dn . ?dn rico:beginningDate|rico:endDate|rico:expressedDate|rico:normalizedDateValue ?d }
+what is this record about?|${CQ_REC} ?r rico:hasOrHadSubject|^rico:isOrWasSubjectOf ?x .
+is there a copy I can see or use?|${CQ_REC} ?r rico:hasOrHadInstantiation|^rico:isOrWasInstantiationOf ?i .
+what activity produced this record, and who took part?|?act a rico:Activity ; rico:resultsOrResultedIn|^rico:resultsOrResultedFrom ?r ; rico:hasOrHadParticipant|^rico:isOrWasParticipantIn|rico:isOrWasPerformedBy|^rico:performsOrPerformed ?p .
+what is this person or body called?|${CQ_AGT} ?a a ?at ; rico:name|rico:hasOrHadAgentName ?n .
+which records did this agent create?|${CQ_AGT} ?a a ?at ; ^rico:hasCreator|rico:isCreatorOf|^rico:hasOrganicProvenance|rico:isOrganicProvenanceOf ?r .
+which place lies within which?|?pl a rico:Place ; rico:isOrWasPartOf|^rico:hasOrHadPart|rico:isOrWasContainedBy|^rico:containsOrContained ?wider .
+CQS
+  echo "  archivist questions answered: ${CQ_ANSWERED} of ${CQ_ASKED}"
 fi
 
 # ---- §5 Export-Only (OAI-PMH) ----

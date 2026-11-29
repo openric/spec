@@ -184,5 +184,8 @@ jobs:
       - name: The probe counts a rate limit as inconclusive, not a failure
         run: bash conformance/tests/rate-limit.sh
 
+      - name: The probe reports archivist questions the data cannot answer, without failing
+        run: bash conformance/tests/questions.sh
+
       - name: The getting-started guide's commands run as published
         run: bash bin/check-guide.sh

@@ -165,6 +165,8 @@ A server claims `sparql-access` when:
 
 The conformance probe with `--profile=sparql-access` tests checks 1 and 2 against a live server; checks 3 to 5 are not yet automated.
 
+The probe also asks twelve archivist questions of the endpoint, such as "which record set is this record in?" and "who created this record?", each as a SPARQL 1.1 `ASK` that works in either direction of a relation and without a reasoner. They are advisory: an unanswered question is reported, not failed. See the [probe README](https://github.com/openric/spec/blob/main/conformance/README.md#archivist-questions-sparql-access).
+
 ## 7. Fixture pack
 
 Two fixtures pin the expected shapes:

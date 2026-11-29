@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.61.11 - 2026-11-29
+
+The SPARQL Access probe asks twelve archivist questions, each a SPARQL 1.1 ASK that works in either direction of a relation and without a reasoner; advisory, so an unanswered question is shown and never fails the run; a test runs in CI; the probe README and the profile explain them
+
+Approved by: Dr Johan Pieterse, 2026-11-29
+
 ## v0.61.10 - 2026-11-29
 
 Alignment with RiC-O 1.1: a title may be given as rico:name, of which rico:title is a sub-property (servers SHOULD use rico:title, clients MUST fall back); SPARQL Access says which direction each relation is written, for stores with no reasoner; the parent is also written as rico:isDirectlyIncludedIn; a published entity later withdrawn SHOULD answer 410 with a stub, a never-published one 404; agent checks name every RiC-O agent class
