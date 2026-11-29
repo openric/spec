@@ -37,6 +37,14 @@
 #   0 — all required endpoints conformant
 #   1 — one or more required endpoints failed
 #   2 — misconfigured (missing dependencies, unreachable base, bad args)
+#   3 — inconclusive: a request was still refused with HTTP 429 (rate limited)
+#       after waiting and retrying, so no verdict can be trusted; run again
+#       more slowly, one profile at a time
+#
+# A server's rate limit is not a conformance failure. Every request is retried
+# on HTTP 429 (and on 408 and 5xx, which curl treats as transient), up to
+# PROBE_RETRIES times (4), honouring Retry-After; a request that still gets 429
+# makes the run inconclusive (verdict "inconclusive") instead of failing it.
 
 set -u
 
@@ -55,7 +63,7 @@ while [[ $# -gt 0 ]]; do
     --json)      shift; JSON_OUT="${1:-}" ;;
     -v|--verbose) VERBOSE=1 ;;
     -h|--help)
-      sed -n '7,38p' "$0"
+      sed -n '7,47p' "$0"
       exit 0
       ;;
     *)
@@ -72,6 +80,29 @@ RESULTS=()
 
 command -v curl >/dev/null 2>&1 || { echo "FATAL: curl required"; exit 2; }
 command -v jq   >/dev/null 2>&1 || { echo "FATAL: jq required"; exit 2; }
+
+# Every curl below goes through this: retry on 429, and note a request that
+# was still rate limited at the end. Subshells cannot raise a counter, so the
+# note is a line in a file. A caller's own -D comes later and wins. A retried
+# body written to stdout would follow the 429 page instead of replacing it, so
+# a caller without -o gets the body through a file, then any -w output.
+RL_LOG=$(mktemp)
+trap 'rm -f "$RL_LOG"' EXIT
+curl() {
+  local hdr body a rc=0 own_out=0 wout
+  for a in "$@"; do [[ $a == -o || $a == --output ]] && own_out=1; done
+  hdr=$(mktemp)
+  if (( own_out )); then
+    command curl --retry "${PROBE_RETRIES:-4}" --retry-max-time 300 -D "$hdr" "$@" || rc=$?
+  else
+    body=$(mktemp)
+    wout=$(command curl --retry "${PROBE_RETRIES:-4}" --retry-max-time 300 -D "$hdr" -o "$body" "$@") || rc=$?
+    cat "$body"; printf '%s' "$wout"; rm -f "$body"
+  fi
+  if grep -a '^HTTP/' "$hdr" 2>/dev/null | tail -1 | grep -q ' 429'; then echo 429 >>"$RL_LOG"; fi
+  rm -f "$hdr"
+  return $rc
+}
 
 # Colour output if attached to a terminal
 if [[ -t 1 ]]; then
@@ -817,9 +848,13 @@ write_json() {
                 | map(split("|") | {status: .[0], check: .[1], http: .[2]}))}' > "$JSON_OUT"
 }
 
-# pass: nothing failed and nothing skipped. pass-with-skips: nothing failed,
-# but some checks did not run (usually because there was no key).
-if [[ $FAIL -gt 0 ]]; then write_json fail
+# inconclusive: a request was still rate limited after retries, so a failure
+# may be the limit, not the server. pass: nothing failed and nothing skipped.
+# pass-with-skips: nothing failed, but some checks did not run (usually
+# because there was no key).
+RATE_LIMITED=$(wc -l <"$RL_LOG" | tr -d ' ')
+if [[ $RATE_LIMITED -gt 0 ]]; then write_json inconclusive
+elif [[ $FAIL -gt 0 ]]; then write_json fail
 elif [[ $SKIP -gt 0 ]]; then write_json pass-with-skips
 else write_json pass
 fi
@@ -827,6 +862,13 @@ fi
 echo "----------------------------------------------------------------"
 echo "${B}Summary${Z}: ${G}${PASS} pass${Z}, ${R}${FAIL} fail${Z}, ${Y}${SKIP} skip${Z}"
 echo
+
+if [[ $RATE_LIMITED -gt 0 ]]; then
+  echo "${Y}? Inconclusive.${Z} ${RATE_LIMITED} request(s) were still refused with HTTP 429 after retrying."
+  echo "  The server's rate limit, not its conformance, decided this run. Run again more slowly,"
+  echo "  one profile at a time, or raise PROBE_RETRIES."
+  exit 3
+fi
 
 if [[ $FAIL -gt 0 ]]; then
   echo "${R}✗ Non-conformant.${Z} Failing endpoints:"

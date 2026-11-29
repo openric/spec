@@ -84,6 +84,11 @@ Each probe checks **both** the HTTP status code **and** the JSON shape
 - `0` — conformant (all required checks passed)
 - `1` — at least one required check failed
 - `2` — misconfigured (missing `curl`/`jq`, unreachable base)
+- `3` — inconclusive: a request was still refused with HTTP 429 after retrying, so the run says nothing about conformance
+
+## Rate limits
+
+A server's rate limit is not a conformance failure. The probe retries any request refused with HTTP 429, honouring the server's `Retry-After`, up to `PROBE_RETRIES` times (4 by default). curl also retries 408 and 5xx answers this way, so a server error is reported only once it repeats. If a request is still refused with 429 after the retries, the run's verdict is `inconclusive` and the probe exits `3`: run again more slowly, one profile at a time, or raise `PROBE_RETRIES`. The reference service allows 60 requests a minute from one address.
 
 ## Interpreting results
 

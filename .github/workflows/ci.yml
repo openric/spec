@@ -181,5 +181,8 @@ jobs:
           BASE=http://localhost:8080 KEY="" bash conformance/probe.sh --profile=core-discovery --json=probe.json
           jq -e '.verdict == "pass"' probe.json
 
+      - name: The probe counts a rate limit as inconclusive, not a failure
+        run: bash conformance/tests/rate-limit.sh
+
       - name: The getting-started guide's commands run as published
         run: bash bin/check-guide.sh
