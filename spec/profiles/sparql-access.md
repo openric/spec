@@ -125,13 +125,13 @@ When `Accept: application/ld+json`, CONSTRUCT and DESCRIBE results MUST emit JSO
 
 RiC-O declares an inverse for most relations, but an inverse "follows by inference" only where a reasoner runs. A store without one answers only from the triples actually written, so a query that follows a relation the other way finds nothing. A server claiming this profile SHOULD say which direction it writes each relation, and whether it writes relation entities (`rico:CreationRelation` and the like) or only the shortcut properties, so that a client can write queries that work. A client can always follow a relation backwards with a `^` path.
 
-The reference service runs no reasoner. It writes no relation entities, only shortcut properties, so nothing in its graph depends on inference. It writes each relation in the direction below, and not its inverse:
+The reference service runs no reasoner. It writes no relation entities, only shortcut properties, so nothing in its graph depends on inference. It writes each relation in the direction below, and its inverse only where the table says so:
 
 | Relation | Written as | Follow it the other way with |
 |---|---|---|
 | A record in a record set | `?record rico:isOrWasIncludedIn ?set` and `?record rico:isDirectlyIncludedIn ?set` | `?set ^rico:isDirectlyIncludedIn ?record`; every record under a fonds: `?record rico:isDirectlyIncludedIn+ <fonds>` |
 | Creator | `?record rico:hasCreator ?agent` | `?agent ^rico:hasCreator ?record` |
-| Holder | `?record rico:hasOrHadHolder ?repository` | `?repository ^rico:hasOrHadHolder ?record` |
+| Holder | `?record rico:hasOrHadHolder ?repository`, and on a repository `?repository rico:isOrWasHolderOf ?recordSet` for the fonds and collections it holds (by level of description) | `?repository ^rico:hasOrHadHolder ?record`, which finds every record |
 | Subject | `?record rico:hasOrHadSubject ?subject` | `?subject ^rico:hasOrHadSubject ?record` |
 | Instantiation | `?record rico:hasOrHadInstantiation ?instantiation`, and on a listed instantiation `?instantiation rico:isOrWasInstantiationOf ?record` | Either direction is written for listed instantiations |
 | Result of an activity | `?activity rico:resultsOrResultedIn ?record` | `?record ^rico:resultsOrResultedIn ?activity` |

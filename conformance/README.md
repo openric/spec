@@ -96,7 +96,7 @@ The SPARQL Access probe also asks twelve questions an archivist would ask of a c
 
 ## The reference service's daily run
 
-The workflow `conformance.yml` probes the reference service once a day, one profile at a time, and publishes every result to the `conformance-results` branch. It then fails if a profile the service declares in `openric_conformance.profiles` did not pass: a `fail`, an `inconclusive` run, or no result at all. `pass-with-skips` counts as a pass, since a read-only run never tries the write round trip. A profile the service does not declare, such as Provenance & Event today, is reported but never fails the run.
+The workflow `conformance.yml` probes the reference service once a day, one profile at a time, and publishes every result to the `conformance-results` branch. It then fails if a profile the service declares in `openric_conformance.profiles` did not pass: a `fail`, an `inconclusive` run, or no result at all. `pass-with-skips` counts as a pass, since a read-only run never tries the write round trip. A profile the service does not declare, such as Provenance & Event today, is reported but never fails the run. `conformance/tests/gate.sh`, run in CI, takes that step from the workflow as it stands and shows it fail for each of those cases and pass otherwise.
 
 ## Interpreting results
 

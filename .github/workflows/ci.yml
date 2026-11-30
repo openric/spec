@@ -187,5 +187,8 @@ jobs:
       - name: The probe reports archivist questions the data cannot answer, without failing
         run: bash conformance/tests/questions.sh
 
+      - name: The daily run's gate turns a declared failure red
+        run: bash conformance/tests/gate.sh
+
       - name: The getting-started guide's commands run as published
         run: bash bin/check-guide.sh
