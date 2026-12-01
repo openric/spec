@@ -1,9 +1,9 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-11-29T12:18:43Z",
+  "run_at": "2026-11-30T14:06:20Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
-  "probe_revision": "0ab334b",
+  "probe_revision": "eb7fc98",
   "read_only": true,
   "runs": [
     {
@@ -18,7 +18,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -58,7 +58,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:10:23Z",
+      "run_at": "2026-11-30T13:57:49Z",
       "results": []
     },
     {
@@ -73,7 +73,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -113,7 +113,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:09:07Z",
+      "run_at": "2026-11-30T13:56:32Z",
       "results": []
     },
     {
@@ -128,7 +128,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -168,7 +168,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:14:53Z",
+      "run_at": "2026-11-30T14:02:18Z",
       "results": []
     },
     {
@@ -183,7 +183,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -223,7 +223,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:17:25Z",
+      "run_at": "2026-11-30T14:04:51Z",
       "results": []
     },
     {
@@ -238,7 +238,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -278,7 +278,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:13:40Z",
+      "run_at": "2026-11-30T14:01:05Z",
       "results": []
     },
     {
@@ -293,7 +293,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -333,7 +333,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:12:18Z",
+      "run_at": "2026-11-30T13:59:43Z",
       "results": [
         {
           "status": "FAIL",
@@ -374,7 +374,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -414,7 +414,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:16:01Z",
+      "run_at": "2026-11-30T14:03:26Z",
       "results": [
         {
           "status": "SKIP",
@@ -429,13 +429,13 @@
       ],
       "verdict": "pass",
       "counts": {
-        "pass": 6,
+        "pass": 18,
         "fail": 0,
         "skip": 0
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.14",
+        "version": "0.18.16",
         "spec_version": "0.61.6",
         "declared": [
           {
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "run_at": "2026-11-29T12:18:43Z",
+      "run_at": "2026-11-30T14:06:20Z",
       "results": []
     }
   ]

@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.61.12 - 2026-12-01
+
+Correction: SPARQL Access 4.4 says a repository also names the fonds and collections it holds; a test shows the daily conformance run's gate turns a declared failure red; the Workspace decisions page goes up to v0.0.174
+
+Approved by: Dr Johan Pieterse, 2026-12-01
+
 ## v0.61.11 - 2026-11-29
 
 The SPARQL Access probe asks twelve archivist questions, each a SPARQL 1.1 ASK that works in either direction of a relation and without a reasoner; advisory, so an unanswered question is shown and never fails the run; a test runs in CI; the probe README and the profile explain them
