@@ -1,9 +1,9 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-11-30T14:06:20Z",
+  "run_at": "2026-12-04T04:41:10Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
-  "probe_revision": "eb7fc98",
+  "probe_revision": "08fe4dd",
   "read_only": true,
   "runs": [
     {
@@ -18,8 +18,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -58,7 +58,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T13:57:49Z",
+      "run_at": "2026-12-04T04:32:17Z",
       "results": []
     },
     {
@@ -73,8 +73,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -113,7 +113,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T13:56:32Z",
+      "run_at": "2026-12-04T04:30:58Z",
       "results": []
     },
     {
@@ -128,8 +128,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -168,7 +168,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T14:02:18Z",
+      "run_at": "2026-12-04T04:36:58Z",
       "results": []
     },
     {
@@ -183,8 +183,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -223,7 +223,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T14:04:51Z",
+      "run_at": "2026-12-04T04:39:36Z",
       "results": []
     },
     {
@@ -238,8 +238,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -278,7 +278,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T14:01:05Z",
+      "run_at": "2026-12-04T04:35:42Z",
       "results": []
     },
     {
@@ -293,8 +293,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -333,7 +333,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T13:59:43Z",
+      "run_at": "2026-12-04T04:34:16Z",
       "results": [
         {
           "status": "FAIL",
@@ -374,8 +374,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -414,7 +414,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T14:03:26Z",
+      "run_at": "2026-12-04T04:38:06Z",
       "results": [
         {
           "status": "SKIP",
@@ -435,8 +435,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.16",
-        "spec_version": "0.61.6",
+        "version": "0.18.20",
+        "spec_version": "0.61.12",
         "declared": [
           {
             "id": "core-discovery",
@@ -475,7 +475,7 @@
           }
         ]
       },
-      "run_at": "2026-11-30T14:06:20Z",
+      "run_at": "2026-12-04T04:41:10Z",
       "results": []
     }
   ]

@@ -7,8 +7,8 @@ description: The full event model - Production, Accumulation, and generic Activi
 # Provenance & Event Profile
 
 **Profile id:** `provenance-event`
-**Profile version:** 0.10.0
-**Last revised in spec:** v0.61.0
+**Profile version:** 0.10.1
+**Last revised in spec:** v0.61.13
 **Status:** Normative
 **Dependencies:** **Authority & Context** (a server cannot claim Provenance & Event without also exposing Places, Rules, and Activities as first-class entities - this profile *tightens* authority-context's Activity shapes rather than redefining them).
 **Last updated:** 2026-11-23

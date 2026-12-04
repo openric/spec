@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.61.13 - 2026-12-04
+
+Defect: three shape faults found with the sample data of Kuboyama's Records in Contexts: An Introduction - RuleShape accepts a rule with only a title (a missing rule type is a Warning); RepositoryShape checks the holders, not the records; the 24 'should' shapes that could never report now have sh:minCount 1 at their Warning or Info severity; the shapes check fails on a message-only shape and tests that every 'should' shape fires
+
+Approved by: Dr Johan Pieterse, 2026-12-04
+
 ## v0.61.12 - 2026-12-01
 
 Correction: SPARQL Access 4.4 says a repository also names the fonds and collections it holds; a test shows the daily conformance run's gate turns a declared failure red; the Workspace decisions page goes up to v0.0.174

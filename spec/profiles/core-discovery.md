@@ -7,8 +7,8 @@ description: The minimum-viable OpenRiC conformance target. Read-only Records, A
 # Core Discovery Profile
 
 **Profile id:** `core-discovery`
-**Profile version:** 0.7.1
-**Last revised in spec:** v0.61.2
+**Profile version:** 0.7.2
+**Last revised in spec:** v0.61.13
 **Status:** Normative
 **Dependencies:** None
 **Last updated:** 2026-10-20

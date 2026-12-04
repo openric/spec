@@ -180,24 +180,30 @@
 # recommendations on top.
 
 :RepositoryShape a sh:NodeShape ;
-    sh:targetSubjectsOf rico:hasOrHadHolder ;
+    # The holder: the object of rico:hasOrHadHolder, or the subject of its inverse rico:isOrWasHolderOf. It had targeted the
+    # subjects of rico:hasOrHadHolder, which are records (4 Dec 2026, openric/spec#80).
+    sh:targetObjectsOf rico:hasOrHadHolder ;
+    sh:targetSubjectsOf rico:isOrWasHolderOf ;
     sh:name "Repository (ISDIAH) Recommendations" ;
-    sh:description "Custodial institutions that hold records. Applied to any subject of isOrHasCurrentCustodian." ;
+    sh:description "Custodial institutions that hold records: any object of rico:hasOrHadHolder or subject of rico:isOrWasHolderOf." ;
 
     sh:property [
         sh:path rico:identifier ;
+        sh:minCount 1 ;
         sh:severity sh:Warning ;
         sh:message "Repository should have an identifier (institution code)"
     ] ;
 
     sh:property [
         sh:path rico:history ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Repository should describe its history / founding context"
     ] ;
 
     sh:property [
         sh:path rico:hasOrHadLocation ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Repository should link to at least one Place"
     ] ;

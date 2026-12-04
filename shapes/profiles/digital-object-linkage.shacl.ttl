@@ -71,12 +71,14 @@
 
     sh:property [
         sh:path rico:history ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Function should have a history describing its origin and evolution"
     ] ;
 
     sh:property [
         sh:path rico:hasActivityType ;
+        sh:minCount 1 ;
         sh:severity sh:Info ;
         sh:message "Function should have a classification (ISDF 5.1.5), as rico:hasActivityType; rico:classification applies only to a Record Resource and is deprecated here from v0.61.0"
     ] .

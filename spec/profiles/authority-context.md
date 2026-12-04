@@ -7,8 +7,8 @@ description: First-class Places, Rules, and Activities with reconciliation-frien
 # Authority & Context Profile
 
 **Profile id:** `authority-context`
-**Profile version:** 0.5.0
-**Last revised in spec:** v0.58.0
+**Profile version:** 0.5.1
+**Last revised in spec:** v0.61.13
 **Status:** Normative
 **Dependencies:** None - orthogonal to Core Discovery
 **Last updated:** 2026-11-16
@@ -127,7 +127,7 @@ Places form a tree via `rico:isOrWasPartOf`. A nested place MUST embed its paren
 
 ### 3.3 Rule - `GET /rules/{id}`
 
-A Rule is a law, regulation, mandate, policy, or other governing instrument. At minimum: `@id`, `@type: "rico:Rule"`, and `rico:title`. The SHACL `:RuleShape` additionally requires that **at least one** of `openricx:descriptiveNote` or `rico:hasOrHadRuleType` is present - a Rule with only a title carries no actionable semantics.
+A Rule is a law, regulation, mandate, policy, or other governing instrument. At minimum: `@id`, `@type: "rico:Rule"`, and `rico:title`. A Rule with only a title is valid RiC-O and conforms: the SHACL `:RuleShape` gives a Warning when `rico:hasOrHadRuleType` is missing, so a client can still tell what kind of rule it is, and an Info when the jurisdiction is missing.
 
 ```json
 {
@@ -230,11 +230,11 @@ This file contains:
 | `:ProductionShape` | `rico:Activity` where `hasActivityType = <…/production>` (sh:SPARQLTarget) | All three recommendations (`resultsOrResultedIn`, `hasOrHadParticipant`, `isAssociatedWithDate`) at `sh:Warning` |
 | `:AccumulationShape` | `rico:Activity` where `hasActivityType = <…/accumulation>` (sh:SPARQLTarget) | `sh:Warning` on missing `resultsOrResultedIn` |
 | `:ActivityShape` | `rico:Activity` (all) | `sh:Info` on missing `hasActivityType` |
-| `:RuleShape` | `rico:Rule` | `sh:Violation` on missing title; `sh:Warning` on missing `ruleType`; OR-constraint between `descriptiveNote` and `ruleType` |
+| `:RuleShape` | `rico:Rule` | `sh:Violation` on missing title; `sh:Warning` on missing `ruleType`; `sh:Info` on missing jurisdiction |
 
 Shapes are **open** - unknown predicates do not cause failure. Implementations MAY emit private metadata under their own prefix without affecting validation.
 
-The OR-constraint in `:RuleShape` is the only structural coupling worth flagging: a Rule that carries *neither* `openricx:descriptiveNote` *nor* `rico:hasOrHadRuleType` is a SHACL Violation, because it would be impossible for a client to know what kind of rule it is.
+Each recommendation (`sh:Warning` or `sh:Info`) is a `sh:minCount 1` at that severity, so it reports when the property is missing and never fails conformance. Until this release `:RuleShape` also required `openricx:descriptiveNote` or `rico:hasOrHadRuleType` at Violation severity, which refused a Rule with only a title; found with the sample data of Kuboyama's *Records in Contexts: An Introduction* ([#80](https://github.com/openric/spec/issues/80)).
 
 ## 6. Conformance testing
 

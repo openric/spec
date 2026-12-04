@@ -3,13 +3,15 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 #
 # Regression cases for the hierarchy and agent-link shapes (openric/spec#76, #79): data that follows the mapping
-# is not reported, and real faults still are. Needs rdflib and pyshacl. Run: python3 bin/check-shapes.py
+# is not reported, and real faults still are; and the #80 cases: no property shape is a message alone, every "should"
+# shape can fire, a rule with only a title passes, and RepositoryShape checks holders. Needs rdflib and pyshacl.
+# Run: python3 bin/check-shapes.py
 import sys
 from pathlib import Path
 
 import pyshacl
 from rdflib import Graph, URIRef
-from rdflib.namespace import SH
+from rdflib.namespace import RDF, SH
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = """
@@ -79,4 +81,73 @@ for path, expected in EXPECT.items():
             print(f"  not reported, should be: {x}")
     else:
         print(f"ok   {path}")
+
+# openric/spec#80 (4 Dec 2026, found with the sample data of Kuboyama's Records in Contexts: An Introduction).
+RICO = "https://www.ica.org/standards/RiC/ontology#"
+ACTIVITY_TYPE = "https://openric.org/vocab/activity-type/"
+# Constraint-free keys: a property shape made only of these can never report anything.
+INERT = {SH.path, SH.severity, SH.message, SH.name, SH.description, SH.order, SH.group, SH.deactivated}
+
+
+def check(label, ok, detail=""):
+    global failed
+    print(f"{'ok  ' if ok else 'FAIL'} {label}{'' if ok else ': ' + detail}")
+    failed = failed or not ok
+
+
+def bare_nodes(shapes):
+    """One node with nothing but what puts it in reach of each node shape's targets, so every minCount can fire."""
+    g = Graph()
+    for i, shape in enumerate(set(shapes.subjects(SH.property, None))):
+        node, other = URIRef(f"https://example.org/bare{i}"), URIRef(f"https://example.org/other{i}")
+        for cls in shapes.objects(shape, SH.targetClass):
+            g.add((node, RDF.type, cls))
+        for p in shapes.objects(shape, SH.targetSubjectsOf):
+            g.add((node, p, other))
+        for p in shapes.objects(shape, SH.targetObjectsOf):
+            g.add((other, p, node))
+    for kind in ("production", "accumulation"):  # the SPARQL targets select activities by type
+        node = URIRef(f"https://example.org/{kind}")
+        g.add((node, RDF.type, URIRef(RICO + "Activity")))
+        g.add((node, URIRef(RICO + "hasActivityType"), URIRef(ACTIVITY_TYPE + kind)))
+    return g
+
+
+for path in sorted(ROOT.glob("shapes/**/*.shacl.ttl")):
+    rel = path.relative_to(ROOT)
+    shapes = Graph().parse(path, format="turtle")
+    # 1. No property shape is a message alone: one with no constraint never reports anything.
+    inert = [str(shapes.value(ps, SH.message)) for ps in shapes.objects(None, SH.property)
+             if not set(shapes.predicates(ps)) - INERT]
+    check(f"{rel}: every property shape has a constraint", not inert, "; ".join(inert))
+    # 2. Every "should" shape with a minCount fires on a bare node it targets.
+    should = {ps for ps in shapes.objects(None, SH.property)
+              if shapes.value(ps, SH.minCount) is not None and shapes.value(ps, SH.severity) in (SH.Warning, SH.Info)}
+    if should:
+        _, report, _ = pyshacl.validate(bare_nodes(shapes), shacl_graph=shapes, inference="none", advanced=True)  # SPARQL targets
+        fired = set(report.objects(None, SH.sourceShape))
+        silent = [str(shapes.value(ps, SH.message)) for ps in should if ps not in fired]
+        check(f"{rel}: each of its {len(should)} should shapes fires", not silent, "; ".join(silent))
+
+RULES = """
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix ex: <https://example.org/> .
+ex:rule a rico:Rule ; rico:title "A rule with only a title" .
+ex:record a rico:Record ; rico:title "Held" ; rico:hasOrHadHolder ex:holder .
+ex:holder a rico:CorporateBody ; rico:name "The holder" .
+ex:keeper a rico:CorporateBody ; rico:name "Holds by the inverse" ; rico:isOrWasHolderOf ex:record .
+"""
+data = Graph().parse(data=RULES, format="turtle")
+for path in ("shapes/openric.shacl.ttl", "shapes/profiles/authority-context.shacl.ttl", "shapes/profiles/core-discovery.shacl.ttl"):
+    shapes = Graph().parse(ROOT / path, format="turtle")
+    _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
+    results = list(report.subjects(None, SH.ValidationResult))
+    violations = [local(report.value(r, SH.focusNode)) for r in results if report.value(r, SH.resultSeverity) == SH.Violation]
+    check(f"{path}: a rule with only a title, and the holders, raise no Violation", not violations, ", ".join(violations))
+    if (ROOT / path).read_text().count(":RuleShape a"):
+        typed = [r for r in results if local(report.value(r, SH.focusNode)) == "rule" and report.value(r, SH.resultPath) == URIRef(RICO + "hasOrHadRuleType")]
+        check(f"{path}: the rule without a type has a Warning", any(report.value(r, SH.resultSeverity) == SH.Warning for r in typed))
+    if (ROOT / path).read_text().count(":RepositoryShape a"):
+        repo = {local(report.value(r, SH.focusNode)) for r in results if shape_of(report, r) == "RepositoryShape"}
+        check(f"{path}: RepositoryShape checks the holders, not the record", repo == {"holder", "keeper"}, str(sorted(repo)))
 sys.exit(1 if failed else 0)
