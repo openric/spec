@@ -27,7 +27,7 @@ sitemap: false
 
 # Usage insights
 
-<p class="legend">Anonymous demand signals - what people view, search, and try - so enhancements can be pre-empted. No personal data is collected; these are aggregate counts only.</p>
+<p class="legend">Anonymous demand signals - what people view, search, and try - so enhancements can be pre-empted. No personal data is collected; these are aggregate counts only. From 4 Dec 2026 a page view counts only from an openric.org page that was in view for 5 seconds, in a browser that does not call itself a bot, crawler or script, and once per visitor and page in 30 minutes; earlier days include some crawlers.</p>
 
 <div id="st-gate" class="st-gate" style="display:none">
   <div class="ask-field" style="margin:1rem 0">
