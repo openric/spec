@@ -21,13 +21,17 @@ These projects are **independent** from OpenRiC. They are listed here because th
 **SPARQL endpoint:** [`https://sparql.archives-nationales.culture.gouv.fr/garance/sparql`](https://sparql.archives-nationales.culture.gouv.fr/garance/sparql)
 **Lead:** Archives nationales de France (with Sparna).
 
-**Garance** (*Graphe des Archives nationales pour la Recherche, l'Accès et la Navigation des Connaissances Enrichies* - Graph of the Archives nationales de France for Research, Access and Navigation of Enriched Knowledge) is the public RDF/SKOS dissemination platform for AnF reference datasets. Approximately:
+**Garance** (*Graphe des Archives nationales pour la Recherche, l'Accès et la Navigation des Connaissances Enrichies* - Graph of the Archives nationales de France for Research, Access and Navigation of Enriched Knowledge) is the public RDF/SKOS dissemination platform for the reference data of the Archives nationales de France, built by the Lab of the Archives nationales with Sparna. Version 1 of the site opened at the end of April 2026; the data moved to version 2.0, in RiC-O 1.1 and SKOS, on 15 October 2026; the Archives nationales announced it on 16 November 2026 as an experimental tool. It holds about:
 
-- 18,400 agents
-- 54,000 places
-- 3,400 concepts (controlled vocabularies)
+- 18,400 agents (persons, families, corporate bodies)
+- 54,100 places
+- 3,560 concepts in 13 controlled vocabularies
 
-modelled in RiC-O 1.1 + SKOS, exposed as dereferenceable URIs with content negotiation, RDF/XML and CSV downloads, EAC-CPF for archival creators, generated entity pages, and a SPARQL 1.1 endpoint backed by QLever.
+linked to Wikidata (over 4,000 matches), GeoNames, INSEE, IGN, Paris open data and RDA-FR. Its SPARQL store held 16,386,256 statements when we counted on 5 December 2026. Each entity has a dereferenceable URI with content negotiation and a generated page; there are RDF/XML and CSV downloads, EAC-CPF for record creators, a quick search, a SPARQL 1.1 endpoint backed by QLever with saved example queries, and an experimental graph explorer. The site is static (Eleventy, JSON-LD framing, Pagefind), and SHACL also controls how entities are displayed.
+
+Announced next: an advanced search with Sparnatural and the SHACL profiles documented in the interface (before the end of 2026), a second version of the interface (early 2027), and a fresh extract of the data with further alignments (2027). Garance holds authority data and vocabularies, not finding aids, and the Archives nationales say they cannot guarantee to keep maintaining or updating it, since it was built as research and development.
+
+Sources: [the Archives nationales' announcement](https://www.archives-nationales.culture.gouv.fr/actualites-professionnelles/mise-en-ligne-de-lapplication-web-garance), [the project page](https://rdf.archives-nationales.culture.gouv.fr/garance/pages/fr/project/), [release 2.0 of the reference data](https://github.com/ArchivesNationalesFR/Referentiels/releases/tag/2.0).
 
 ### Why OpenRiC tracks Garance
 
@@ -41,6 +45,24 @@ Garance demonstrates several patterns that OpenRiC adopts:
 | RiC-O + SKOS coexistence rather than `rico:` namespace minting | OpenRiC v0.37 namespace-remediation policy: "openricx never mints in rico:" |
 | Generated static entity pages from RDF | Not adopted yet; no date set |
 | SPARQL 1.1 query endpoint | [`sparql-access` profile](spec/profiles/sparql-access.html) (draft) |
+
+### Where OpenRiC stands beside Garance
+
+The two answer different questions. Garance shows what one national archive's authority data looks like when it is published as RiC-O at scale. OpenRiC is a specification any server can implement and test against, with an open reference service and an archival application, the [OpenRiC Workspace](https://github.com/openric/workspace), that produce such a graph from day-to-day description. As of 5 December 2026:
+
+| | Garance | OpenRiC |
+|---|---|---|
+| What it is | A publication of one institution's reference data | A specification (v0.61.13), a reference service and an archival application |
+| Scale shown | 16.4 million statements; 18,400 agents, 54,100 places | About 35,000 statements on the reference service; a demonstration Workspace of about 1,000 records, tested to 100,000 units |
+| Content | Authority records, places, vocabularies | Records and finding aids, authority records, repositories, places, functions, activities, instantiations, rules, vocabularies |
+| RiC-O | 1.1, with a small extension of the Archives nationales | 1.1, with the `openricx:` extension for what RiC-O does not yet cover |
+| Conformance | Its own data and display rules | Conformance profiles with JSON Schemas, SHACL shapes and a [probe](/conformance/) anyone can run against any server |
+| Description and publishing | Not its purpose: data is converted from the archive's own systems | The Workspace describes, relates with evidence, reviews, embargoes and publishes, for one institution or several |
+| Interfaces | Entity pages, SPARQL, downloads | Entity pages, a REST API, SPARQL, OAI-PMH, IIIF, GraphQL, RiC-O exports |
+| Visual query | Sparnatural announced | Sparnatural in the Workspace since November 2026 |
+| Status | Experimental; maintenance not guaranteed | Pre-1.0; open source (AGPL), versioned releases |
+
+Garance is far ahead on the size and richness of real published data, and on alignment with external authorities; it comes from the team that leads RiC-O. OpenRiC is further on with what a server must do to be interoperable and with the system an archive uses to make the data. The two meet in the published graph: OpenRiC's shapes and probe should accept correct RiC-O such as Garance's, and Garance's identifiers can be linked from OpenRiC data, as below.
 
 ### How OpenRiC uses Garance
 
