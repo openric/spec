@@ -113,7 +113,7 @@ OpenRiC-specific pins that apply on top:
    The wrapper's two elements are XML element names, not RDF terms; `schemas/oai/rico-ld-wrapper.xsd` defines them, so a harvester can validate a `rico_ld` response strictly. A JSON-LD document containing `]]>` is split across two CDATA sections, as XML requires.
 4. **An empty repository is conformant.** Before anything is published, `ListIdentifiers` and `ListRecords` answer with the protocol's `noRecordsMatch` error, as OAI-PMH §3.6 requires.
 
-Canonical `Identify` and `ListMetadataFormats` examples are shipped as the [`oai-identify`](../../fixtures/oai-identify/) and [`oai-list-metadata-formats`](../../fixtures/oai-list-metadata-formats/) fixtures.
+Canonical `Identify` and `ListMetadataFormats` examples are shipped as the [`oai-identify`](../../fixtures/oai-identify/notes.html) and [`oai-list-metadata-formats`](../../fixtures/oai-list-metadata-formats/notes.html) fixtures.
 
 ### 3.2 JSON-LD dump envelope - `GET /records/{slug}/export`
 

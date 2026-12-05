@@ -145,7 +145,7 @@ The canonical EAD 2002 / EAC-CPF → RiC-O 1.1 converter. OpenRiC's [mapping spe
 
 **Project URLs:**
 - [RiC-CM NavTool](https://dlib-ionian-university.github.io/ric-cm-nav/) (2026)
-- [Corfu Criminal Court Archives RiC-CM application](https://dlib-ionian-university.github.io/) (2025-09)
+- Corfu Criminal Court Archives RiC-CM application (2025-09), DLIB, Ionian University; its address, dlib-ionian-university.github.io, no longer answered on 5 December 2026
 - RiC-CM ↔ CIDOC-CRM mapping paper (Damigos et al., ICADL 2023)
 
 **Lead:** Matthew Damigos and the Laboratory on Digital Libraries and Electronic Publishing, Ionian University. Listed in the official ICA RiC ResourceList.

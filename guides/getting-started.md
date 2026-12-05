@@ -175,9 +175,9 @@ Drop two script tags into any HTML page:
 ```html
 <script type="importmap">
 { "imports": {
-    "@openric/viewer":   "https://unpkg.com/@openric/viewer@0.4/dist/openric-viewer.es.js",
-    "cytoscape":         "https://unpkg.com/cytoscape/dist/cytoscape.esm.min.js",
-    "3d-force-graph":    "https://unpkg.com/3d-force-graph/dist/3d-force-graph.module.js"
+    "@openric/viewer":   "https://unpkg.com/@openric/viewer@0.4.0/dist/openric-viewer.es.js",
+    "cytoscape":         "https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.esm.min.js",
+    "3d-force-graph":    "https://unpkg.com/3d-force-graph@1.73.3/dist/3d-force-graph.mjs"
 }}
 </script>
 <div id="v" style="width:100%;height:500px;background:#111;"></div>

@@ -139,7 +139,7 @@ Each card links to a real JSON-LD document served by the reference API. Open any
     <span class="type">rico:Agent</span>
     <h4>Person agent</h4>
     <p>Minimal <code>rico:Person</code> - name, culture, stable @id. Canonical in <a href="{{ '/fixtures/agent-person-simple/' | relative_url }}">agent-person-simple</a>.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/agents/d6mh-ktzy-h6qz"><code>/agents/d6mh-ktzy-h6qz</code></a></p>
+    <p><a href="https://ric.theahg.co.za/api/ric/v1/agents/ludwig-van-beethoven"><code>/agents/ludwig-van-beethoven</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:CorporateBody</span>

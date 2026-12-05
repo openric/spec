@@ -110,7 +110,7 @@ Returned by every successful `POST /{t}` (and `POST /relations`).
 - `type` - singular form of the URL segment (`place`, `rule`, `activity`, `instantiation`, `agent`, `record`, `repository`, `function`). Omit on `POST /relations`.
 - `href` - path of the show endpoint for the new entity. The server MAY additionally set `Location:` to the same value.
 
-Validated by `/schemas/write-response.schema.json` `$defs/create`. Fixture: [`write-response-create`](../../fixtures/write-response-create/).
+Validated by `/schemas/write-response.schema.json` `$defs/create`. Fixture: [`write-response-create`](../../fixtures/write-response-create/notes.html).
 
 ### 3.2 Success envelope - `200 OK`
 
@@ -122,7 +122,7 @@ Returned by every successful `PATCH/PUT /{t}/{id}`, `DELETE /{t}/{id}`, and rela
 
 **Required:** `success` (literal `true`, not just truthy), `id` (the mutated entity's identifier).
 
-Validated by `/schemas/write-response.schema.json` `$defs/success`. Fixture: [`write-response-success`](../../fixtures/write-response-success/).
+Validated by `/schemas/write-response.schema.json` `$defs/success`. Fixture: [`write-response-success`](../../fixtures/write-response-success/notes.html).
 
 ### 3.3 Revision list - `GET /{t}/{id}/revisions`
 
@@ -153,7 +153,7 @@ The audit trail for one entity, newest-first.
 
 **RevisionEntry optional fields:** `ip`, `payload` (redacted request-body snapshot; implementations MAY omit for privacy).
 
-Validated by `:RevisionListShape` + `:RevisionEntryShape` in `shapes/profiles/round-trip-editing.shacl.ttl`. Fixture: [`revision-list`](../../fixtures/revision-list/).
+Validated by `:RevisionListShape` + `:RevisionEntryShape` in `shapes/profiles/round-trip-editing.shacl.ttl`. Fixture: [`revision-list`](../../fixtures/revision-list/notes.html).
 
 ### 3.4 Pagination on revisions
 

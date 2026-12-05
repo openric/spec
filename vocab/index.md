@@ -34,7 +34,7 @@ Implementations MAY pin a specific version where exact stability matters; the un
 ## Reference projects
 
 - [Garance](https://rdf.archives-nationales.culture.gouv.fr/garance/pages/en/) - Archives nationales de France public RDF/SKOS reference-data publication, an architectural benchmark for OpenRiC vocabulary publication patterns.
-- [ICA-EGAD RiC-O 1.1 vocabularies](https://github.com/ICA-EGAD/RiC-O/tree/master/vocabularies) - the official RiC-O auxiliary vocabularies (RecordSetType, AgentNameType, etc.) - OpenRiC vocabularies sit alongside, not in place of, these.
+- [How to use RiC with vocabularies](https://ica-egad.github.io/RiC-AG/faq--how_to_use_ric_with_vocabularies.html) - ICA-EGAD's guidance, in the RiC Application Guidelines, on typing RiC entities (record set types, agent name types and so on) with controlled vocabularies. OpenRiC vocabularies sit alongside ICA's, not in place of them.
 
 ## Licence
 

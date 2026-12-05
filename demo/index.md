@@ -67,14 +67,14 @@ This page runs **inside your browser** and fetches live RiC-O data from the refe
 ---
 
 <!-- Peer deps (the @openric/viewer npm package declares these as peerDeps). -->
-<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
-<script src="https://unpkg.com/three@0.160.1/build/three.min.js"></script>
-<script src="https://unpkg.com/three-spritetext@1.8.1/dist/three-spritetext.min.js"></script>
-<script src="https://unpkg.com/3d-force-graph@1.73.3/dist/3d-force-graph.min.js"></script>
+<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js" integrity="sha384-J7Q85oZE4GJ/e7+n2aOQsLXfDwwfnA8S2nZAL5BpFsfpCF84zQD7LroZ/dMnLgex" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/three@0.160.1/build/three.min.js" integrity="sha384-qOkzR5Ke/XkQxuGVJ9hpFEpDlcoLtWwVYhnJf06cLIZa2vaIptSqaubivErzmD5O" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/three-spritetext@1.8.1/dist/three-spritetext.min.js" integrity="sha384-p/JTpcTBEVCAkn1VvlyXRTGBTHmtvkTUczEfTU7dGgT0ajPhDWeW3Xdrl0cebyBY" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/3d-force-graph@1.73.3/dist/3d-force-graph.min.js" integrity="sha384-SIcVySj+Cd1g+cwoLNCdr/osXU15HLXCxfaSzFNkZICYeKS7I2YxhyggCijT8JHA" crossorigin="anonymous"></script>
 
 <!-- The viewer itself, loaded from the published npm package via CDN.
      This is the decoupling proof: openric.org no longer ships a viewer of its own. -->
-<script src="https://unpkg.com/@openric/viewer@0.4/dist/openric-viewer.umd.js"></script>
+<script src="https://unpkg.com/@openric/viewer@0.4.0/dist/openric-viewer.umd.js" integrity="sha384-lnaW6WFbfJT2Citrjh+QFkgwW1abTAQ5/m5cnDFEKZkcs5ihvldWXc4XWAkhnhi8" crossorigin="anonymous"></script>
 
 <script>
 (function () {

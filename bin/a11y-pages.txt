@@ -16,3 +16,4 @@
 /spec/viewing-api.html
 /application/decisions/
 /application/features/
+/privacy.html
