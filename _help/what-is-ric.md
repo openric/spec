@@ -32,12 +32,14 @@ RiC is built from a small set of entity types. The ones you meet most:
 | Instantiation | RiC-E06 | A physical/digital carrier of a record |
 | Rule | RiC-E16 | A mandate, law or policy that governs records |
 
-Browse them all, with their attributes and relations, in the live **[RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/)**.
+All 19, with their definitions, attributes and relations, are on the **[entity reference](/learn/entities/)**; the live **[RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/)** browses them.
 
 ## Two layers: RiC-CM and RiC-O
 
 - **RiC-CM** - the *conceptual model* (the entities and relations above).
 - **RiC-O** - the *ontology*: RiC-CM expressed in OWL/RDF so it can be published as linked data.
+
+RiC-O is one way of implementing RiC-CM, not the only one: a system can keep its data in an ordinary database and still apply RiC-CM faithfully. See [RiC-CM, RiC-O and other implementations](/ric-baseline.html#ric-cm-ric-o-and-other-implementations).
 
 OpenRiC targets **RiC-CM 1.0.1 / RiC-O 1.1**.
 
