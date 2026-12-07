@@ -32,6 +32,11 @@ title: OpenRiC - Guides
     <h3>Provenance, custody, and what was inferred</h3>
     <p>Who made the records against who held them, and what a person asserted against what a machine suggested: the RiC-CM relations, how the Workspace keeps them apart, and the gaps that remain.</p>
   </a>
+  <a class="surface-card" href="migration-compatibility.html">
+    <span class="surface-icon">📦</span>
+    <h3>Migrating legacy description</h3>
+    <p>Which EAD, EAC-CPF, EAC-F, AtoM CSV and RiC-O versions the Workspace reads and writes, how far each is tested, and what is kept, changed, left for a person or lost.</p>
+  </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>
     <h3>Viewer guide</h3>
