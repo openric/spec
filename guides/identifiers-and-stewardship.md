@@ -9,7 +9,7 @@ kind: current
 
 Linked data rests on one promise: an address, once published, keeps meaning the same thing. Every citation in a thesis, every link from another archive and every harvested copy depends on it. RiC does not keep that promise for you. The institution that publishes the address does, and it has to go on keeping it after the software, the server and possibly the staff have changed.
 
-This guide sets out what the OpenRiC Workspace does to help, as of 7 December 2026 (v0.0.180), and what stays the institution's job.
+This guide sets out what the OpenRiC Workspace does to help, as of 7 December 2026 (v0.0.182), and what stays the institution's job.
 
 ## Who owns an identifier
 
@@ -46,11 +46,11 @@ Where they go on export today:
 |---|---|
 | EAC-CPF | Yes, each with its type |
 | EAD 2002 and EAD3, MODS, AtoM CSV | Yes, for units of description |
-| RiC-O (JSON-LD, Turtle, RDF/XML) | **No.** Only the local identifier is written |
+| RiC-O (JSON-LD, Turtle, RDF/XML) | Yes, since v0.0.182: each as a `rico:Identifier` with its `rico:textualValue` and `rico:hasIdentifierType`, read back on import |
 
 : Where outside identifiers are exported, December 2026
 
-The RiC-O gap matters, because RiC-O is how other institutions' systems would find that your Jan Smuts and theirs carry the same ISNI. It is on the list of export defects to fix.
+RiC-O matters most here, because it is how other institutions' systems would find that your Jan Smuts and theirs carry the same ISNI. Until v0.0.182 (7 December 2026) the RiC-O export left the outside identifiers out.
 
 ## Why shared RiC does not mean shared identity
 
