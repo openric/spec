@@ -27,6 +27,11 @@ title: OpenRiC - Guides
     <h3>Evaluate OpenRiC independently</h3>
     <p>Test the specification from a signed release alone - checksum, signature, fixtures, a minimal server and the probe - with nothing from Heratio or any AHG server.</p>
   </a>
+  <a class="surface-card" href="provenance-custody-and-inference.html">
+    <span class="surface-icon">🧭</span>
+    <h3>Provenance, custody, and what was inferred</h3>
+    <p>Who made the records against who held them, and what a person asserted against what a machine suggested: the RiC-CM relations, how the Workspace keeps them apart, and the gaps that remain.</p>
+  </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>
     <h3>Viewer guide</h3>
