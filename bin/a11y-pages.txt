@@ -24,3 +24,4 @@
 /guides/migration-compatibility.html
 /guides/names-and-historical-dates.html
 /guides/identifiers-and-stewardship.html
+/guides/privacy-and-publication.html

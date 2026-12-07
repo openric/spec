@@ -47,6 +47,11 @@ title: OpenRiC - Guides
     <h3>Identifiers and who looks after them</h3>
     <p>Who owns the IRIs you publish, what keeping them means through merges and migrations, and why shared RiC does not make two institutions' agents the same.</p>
   </a>
+  <a class="surface-card" href="privacy-and-publication.html">
+    <span class="surface-icon">🔒</span>
+    <h3>What is published, and what a graph can give away</h3>
+    <p>Where the Workspace draws the line between staff and public, which disclosure paths are covered by tests and which are not, and what to check before publishing personal information.</p>
+  </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>
     <h3>Viewer guide</h3>
