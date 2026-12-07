@@ -22,3 +22,5 @@
 /guides/provenance-custody-and-inference.html
 /status/limitations/
 /guides/migration-compatibility.html
+/guides/names-and-historical-dates.html
+/guides/identifiers-and-stewardship.html

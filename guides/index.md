@@ -37,6 +37,16 @@ title: OpenRiC - Guides
     <h3>Migrating legacy description</h3>
     <p>Which EAD, EAC-CPF, EAC-F, AtoM CSV and RiC-O versions the Workspace reads and writes, how far each is tested, and what is kept, changed, left for a person or lost.</p>
   </a>
+  <a class="surface-card" href="names-and-historical-dates.html">
+    <span class="surface-icon">📅</span>
+    <h3>Names and historical dates</h3>
+    <p>Keep names and dates as the source gives them, add the normalised form beside them, and avoid merging people, bodies or places that are not the same.</p>
+  </a>
+  <a class="surface-card" href="identifiers-and-stewardship.html">
+    <span class="surface-icon">🔗</span>
+    <h3>Identifiers and who looks after them</h3>
+    <p>Who owns the IRIs you publish, what keeping them means through merges and migrations, and why shared RiC does not make two institutions' agents the same.</p>
+  </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>
     <h3>Viewer guide</h3>

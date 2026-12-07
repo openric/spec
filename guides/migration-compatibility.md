@@ -45,7 +45,7 @@ We make no claim about later EAD or EAC-CPF versions. When one is published and 
 
 ISAD(G), ISAAR(CPF), ISDIAH and ISDF are conceptual standards, not file formats, so the question is how each element maps to RiC. ICA-EGAD's draft [RiC Application Guidelines (RiC-AG) 0.1](https://ica-egad.github.io/RiC-AG/index.html) give crosswalks for all four, and OpenRiC follows them where they exist. Our [RiC-AG disposition table](/audit/ric-ag-disposition.html) goes through all 107 elements of their crosswalk one by one. As of specification v0.61.1, 71 map to RiC-O, 4 more map to a broader RiC-O property, 20 need the OpenRiC extension and 12 are unresolved. It has not yet been reviewed outside the project. The [mapping specification](/spec/mapping.html) has the property for each.
 
-In the Workspace an ISDF function is a `rico:Activity`, as RiC-AG maps it, with EAC-F as its file format. The specification's mapping still serves a function as the interim class `openricx:Function`, a difference the disposition table records. An ISDIAH institution is a Repository, and an ISAAR(CPF) authority record is an Agent of the right kind.
+In the Workspace an ISDF function is stored as an activity marked as a function, with EAC-F as its file format. Through the API it is served as the specification's interim class `openricx:Function`, where RiC-AG maps ISDF to `rico:Activity`; the disposition table records the difference. An ISDIAH institution is a Repository, and an ISAAR(CPF) authority record is an Agent of the right kind.
 
 ## How each kind of legacy link is resolved
 
