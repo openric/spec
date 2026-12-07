@@ -123,7 +123,7 @@
     a.href = 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(WHATSAPP_TEXT);
     a.target = '_blank';
     a.rel = 'noopener';
-    a.setAttribute('aria-label', 'Message OpenRiC on WhatsApp');
+    a.setAttribute('aria-label', 'WhatsApp us: message OpenRiC on WhatsApp'); // starts with the visible text (WCAG 2.5.3)
     a.title = 'Message us on WhatsApp';
     a.innerHTML =
       '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' +

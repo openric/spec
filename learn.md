@@ -16,7 +16,8 @@ New to RiC? Take these steps in order:
 1. **What it is**: [RiC in plain language](/for-archivists.html), what changed from the four ICA standards and why.
 2. **The free course**: [Records in Contexts: from four standards to one model](https://learn.theahg.co.za/course/view.php?id=76), short videos, a guide, an exercise and a check in each module, with a certificate. Free to enrol.
 3. **Worked examples**: [a 1950 newspaper scrapbook described in RiC](/learn/examples/), each decision explained and checkable against the live records; and [OpenRiC in five minutes](/five-minutes/), one object followed end to end through the reference service.
-4. **Model your own**: the [wizard](/wizard/) below.
+4. **Look things up**: the [entity reference](/learn/entities/), every RiC-CM 1.0.1 entity on one page.
+5. **Model your own**: the [wizard](/wizard/) below.
 
 The same site has free courses on [ISAD(G)](https://learn.theahg.co.za/course/view.php?id=78), [ISAAR(CPF)](https://learn.theahg.co.za/course/view.php?id=79), [ISDF](https://learn.theahg.co.za/course/view.php?id=80), [ISDIAH](https://learn.theahg.co.za/course/view.php?id=81) and [EAD and EAC-CPF](https://learn.theahg.co.za/course/view.php?id=82), and a beginner's course, [Archives from the Ground Up](https://learn.theahg.co.za/course/view.php?id=75).
 
@@ -27,11 +28,11 @@ The same site has free courses on [ISAD(G)](https://learn.theahg.co.za/course/vi
     <p>Describe what you actually have and the wizard works through the decisions with you, saying <em>why</em> each entity fits or does not, and building the model as it goes. Twenty-one worked scenarios, including an unknown creator, a chain of custody and a closed record.</p>
     <span class="task-card-go">Open the wizard →</span>
   </a>
-  <a class="task-card" href="https://ric.theahg.co.za/reference/ric-cm/">
+  <a class="task-card" href="{{ '/learn/entities/' | relative_url }}">
     <div class="task-card-icon">🗂</div>
     <div class="task-card-title">The model, entity by entity</div>
-    <p>Every RiC-CM entity, attribute and relation, navigable. The reference when you know roughly what you are looking for and need the precise definition.</p>
-    <span class="task-card-go">Open the model navigator ↗</span>
+    <p>All 19 RiC-CM 1.0.1 entities on one page: the official definition, a plain explanation, the tree, attributes declared and inherited, relations and their RiC-O properties, and a CSV download. The <a href="https://ric.theahg.co.za/reference/ric-cm/">model navigator</a> browses the same model.</p>
+    <span class="task-card-go">Open the entity reference →</span>
   </a>
   <a class="task-card" href="{{ '/for-archivists.html' | relative_url }}">
     <div class="task-card-icon">📖</div>
@@ -57,7 +58,7 @@ The [model navigator](https://ric.theahg.co.za/reference/ric-cm/) carries the fo
 
 ## The standards underneath
 
-OpenRiC targets a specific version of each RiC document, and the [RiC baseline page](/ric-baseline.html) names all four in one place. In short: RiC-CM 1.0.1 is the conceptual model, RiC-O 1.1 is the normative target, and the draft [RiC-AG 0.1](https://ica-egad.github.io/RiC-AG/index.html) is the upstream authority for the crosswalks from the legacy standards.
+OpenRiC targets a specific version of each RiC document, and the [RiC baseline page](/ric-baseline.html) names all four in one place. In short: RiC-CM 1.0.1 is the conceptual model, RiC-O 1.1 is the normative target, and the draft [RiC-AG 0.1](https://ica-egad.github.io/RiC-AG/index.html) is the upstream authority for the crosswalks from the legacy standards. RiC-O is one way of implementing RiC-CM, not the only one; [the baseline page explains](/ric-baseline.html#ric-cm-ric-o-and-other-implementations) why that matters and what OpenRiC does and does not claim.
 
 ## Once you have modelled something
 

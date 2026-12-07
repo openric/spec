@@ -1,0 +1,7 @@
+{%- comment -%} RiC-CM inheritance tree from _data/ric_cm.json: the children of include.parent, each with its own children. Plain nested lists, always open, so it reads without JavaScript and with a screen reader. {%- endcomment -%}
+{%- assign kids = site.data.ric_cm.entities | where: "parent", include.parent -%}
+<ul>
+{%- for e in kids %}
+  <li><a href="#{{ e.code | downcase }}">{{ e.name }}</a> <small>{{ e.code }}</small>{% if e.children.size > 0 %}{% include ric-cm-tree.html parent=e.code %}{% endif %}</li>
+{%- endfor %}
+</ul>

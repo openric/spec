@@ -17,3 +17,5 @@
 /application/decisions/
 /application/features/
 /privacy.html
+/learn/entities/
+/ric-baseline.html

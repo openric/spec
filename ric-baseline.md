@@ -37,6 +37,29 @@ They are easy to confuse, and they are different things made by different people
 
 OpenRiC itself is at **v{{ site.data.version.version }}** ({{ site.data.version.release_date }}). That version line describes the OpenRiC contract - the HTTP API, the profiles, the schemas and shapes - and moves independently of the RiC versions above.
 
+## RiC-CM, RiC-O and other implementations
+
+RiC-CM says what an archive describes: the entities, their attributes and how they relate. It does not say how a system must store them. RiC-O is the ICA's RDF/OWL ontology for RiC-CM, and it adds classes and properties of its own. It is one technical implementation of RiC-CM, not a rule that every archival system must keep its data in RDF or run a triplestore. Kuboyama's textbook says the same: other implementations are possible (*Records in Contexts: An Introduction*, section 1.2.3), and RiC-CM itself does not prescribe a management system, a public access system or an exchange standard (section 1.2.2).
+
+OpenRiC Workspace shows the difference. It keeps its records in PostgreSQL tables designed around RiC-CM's entities and relations, and it publishes them as RiC-O 1.1. Neither half proves the other. Whether a relational design is faithful to RiC-CM depends on what its data means and on the modelling decisions behind it, not on the names of its tables. Valid RDF syntax does not prove that the archival meaning is right either.
+
+So OpenRiC keeps three claims apart, and each needs its own evidence:
+
+| Question | RiC-CM alignment | RiC-O compatibility | OpenRiC profile conformance |
+|---|---|---|---|
+| What is it about? | Whether the model is faithful to RiC-CM's entities, attributes and relations | Whether data is expressed correctly in the published ontology | Whether a server meets OpenRiC's own, testable exchange rules |
+| Must the store be a triplestore? | No | No; RDF can be produced on export | No, unless a profile says so |
+| Can a system use PostgreSQL inside? | Yes, if the meaning stays faithful | Yes, with a correct mapping | Yes, if its exchange passes the tests |
+| Does valid RDF prove it? | No | No | No |
+| Does one mapping settle every modelling choice? | No | No | No; a profile sets conventions only within its scope |
+| Who sets it? | ICA-EGAD | ICA-EGAD | OpenRiC, an independent project |
+
+: RiC-CM alignment, RiC-O compatibility and OpenRiC profile conformance
+
+OpenRiC's profiles are conventions for exchange over HTTP. They are not the only valid way to apply RiC-CM, and passing them is not an ICA certification. Institutions can make different, defensible modelling decisions (Kuboyama, section 3.6); an application profile helps keep those decisions consistent, but it is not a single canonical form of RiC.
+
+For the model itself, entity by entity, see the [RiC-CM entity reference](/learn/entities/).
+
 ## RiC-CM 1.0.1: what changed
 
 ICA-EGAD released [RiC-CM 1.0.1](https://github.com/ICA-EGAD/RiC-CM/releases/tag/1.0.1) on 30 September 2026, a minor version prepared in August 2026; OpenRiC has taken it as its baseline since 8 November 2026. Its section 1.9 lists the changes. For OpenRiC they come to this:

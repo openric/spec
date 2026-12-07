@@ -34,7 +34,7 @@ The [modelling wizard](/wizard/) walks this decision on real material.
 
 ## Relations connect them
 
-Relations are how RiC becomes a graph. The common ones (server relation codes):
+Relations are how RiC becomes a graph. The common ones, as the reference service's relation codes. A code is OpenRiC's shorthand, not an ICA name; the [entity reference](/learn/entities/#relation-codes-in-the-reference-service) gives the RiC-O property and RiC-CM relation for every code:
 
 | Relation code | Links | Meaning |
 |---|---|---|
