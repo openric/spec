@@ -92,18 +92,21 @@ If you harvest from a Workspace or another OpenRiC server:
 - a relation without `prov:wasGeneratedBy` was asserted by a person or imported;
 - a relation with it came from a model, and a person has accepted it, or it would not have been published;
 - `rico:relationCertainty "disputed"` means people disagree, and you should read both sides before relying on it;
-- `"possible"` or `"probable"` is the describer's own caution, not a sign of machine involvement.
+- `"possible"` or `"probable"` is the describer's own caution, not a sign of machine involvement, and "uncertain" is not the same as "unchecked": a Possible link has been looked at by a person, who judged the evidence weak;
+- all of this sits on the relation node, not on the direct property beside it (see item 5 below).
 
 ## What is not yet right
 
 We would rather list these than have you find them.
 
-1. **The Workspace's inferred relations do not carry every term the profile requires.** The [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) says a machine-asserted edge must export `openricx:assertionStatus "inferred"`, `openricx:confidence` and `openricx:inferenceReceipt`, as well as `prov:wasGeneratedBy`. The Workspace writes only `prov:wasGeneratedBy`, and it stores no confidence score with an assertion. The guarantee in section 2 still holds, because the provenance block is there or absent as it should be, but the marker, the score and the receipt are missing.
+1. **The Workspace's inferred relations do not carry every term the profile requires.** The Workspace does not declare the profile, but its help describes its export as following it. The [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) says a machine-asserted edge must export `openricx:assertionStatus "inferred"`, `openricx:confidence` and `openricx:inferenceReceipt`, as well as `prov:wasGeneratedBy`. The Workspace writes only `prov:wasGeneratedBy`, and it stores no confidence score with an assertion. The guarantee in section 2 still holds, because the provenance block is there or absent as it should be, but the marker, the score and the receipt are missing.
 2. **A person's acceptance is not exported.** Once someone accepts a model's suggestion, the Workspace knows who and when, but the export does not say so. The profile's optional `openricx:humanConfirmed` would carry it.
 3. **The Workspace does not write `rico:hasOrganicProvenance`.** Creation and accumulation cover most cases. A consumer that queries only for organic provenance will find nothing.
 4. **The reference service's `has_provenance` code sends the broader property**, as described above.
 
-Items 1 and 2 are conformance defects in the Workspace and have been reported. Item 4 waits on a decision, because changing what an existing code sends changes data that clients already hold.
+5. **An uncertain link still gives a plain one.** For every accepted or disputed relation the Workspace writes the direct property, such as `rico:hasCreator`, on the record, and the certainty, the dispute and the model's provenance only on the separate relation node. A consumer that reads only the direct properties, as most SPARQL queries and reasoners do, sees a disputed or Possible creator as a plain creator. Until this changes, read the relation node (`rico:thingIsSourceOfRelation`) before relying on a link.
+
+Items 1, 2 and 5 are defects in the Workspace's export, to be fixed as conformance work. Item 4 waits on a decision, because changing what an existing code sends changes data that clients already hold.
 
 ## Further reading
 
