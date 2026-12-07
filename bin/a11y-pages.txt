@@ -21,3 +21,4 @@
 /ric-baseline.html
 /guides/provenance-custody-and-inference.html
 /status/limitations/
+/guides/migration-compatibility.html
