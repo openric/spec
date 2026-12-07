@@ -167,6 +167,9 @@ Error cases:
 - Missing `file` part → `400 bad-request` with `code: no_file`
 - Upload system-rejected (PHP upload error, etc.) → `422 validation-failed` with `code: invalid_file`
 - File exceeds size cap → `413 payload-too-large` with `max_bytes` in the problem+json body
+- File of a type the server does not accept → `415 unsupported-media-type` with `code: type_not_allowed` and the `detected_type` in the problem+json body
+
+Servers that serve uploaded bytes from their own origin SHOULD decide the type from the file's content, not from the client's file name or `Content-Type`, and SHOULD refuse types a browser would run there (HTML, SVG, script). Which types a server accepts is its own choice; the refusal is what is specified.
 
 ### 3.5 Thumbnail - `GET /thumbnail/{id}` (optional)
 
@@ -186,7 +189,7 @@ Error responses follow Core Discovery §4 / §4.1 verbatim - `application/proble
 - `404 not-found` - missing Instantiation / Function ID, missing source file for thumbnail
 - `400 bad-request` - `POST /upload` without a `file` part
 - `413 payload-too-large` - upload exceeds size cap
-- `415 unsupported-media-type` - thumbnail requested for a non-image Instantiation
+- `415 unsupported-media-type` - thumbnail requested for a non-image Instantiation, or an upload of a type the server does not accept
 - `422 validation-failed` - upload system-rejected
 - `401 authentication-required` - `POST /upload` without a valid `X-API-Key`
 
@@ -216,7 +219,7 @@ A server claims `digital-object-linkage` when:
 3. Every Function response validates against `:FunctionShape` at `sh:Violation` severity.
 4. Instantiations that are digital carriers emit a MIME type matching the SHACL pattern.
 5. Instantiations emit `rico:isOrWasInstantiationOf` pointing at a real, dereferenceable Record (the cross-entity resolution is SHACL Warning, not Violation, at the per-endpoint level).
-6. If `POST /upload` is implemented, the four error cases in §3.4 each return the matching problem+json type URI.
+6. If `POST /upload` is implemented, the four error cases in §3.4 each return the matching problem+json type URI. A server that restricts upload types also returns the matching type URI for a refused type.
 7. If `GET /thumbnail/{id}` is implemented, the three error cases in §3.5 each return the matching problem+json type URI.
 
 Run the conformance probe with `--profile=digital-object-linkage` to exercise only this profile's checks against a live server.
