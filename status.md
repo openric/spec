@@ -9,6 +9,8 @@ permalink: /status/
 
 This page is generated, not written. The specification figures come from the release data in the repository. The reference-service figures are built into the page from the last published probe run, dated below, and your browser then replaces them with the latest run and a live read of the service. Without JavaScript you see the dated snapshot. Nothing below is typed by hand.
 
+For what these figures do and do not mean, and what OpenRiC is ready for, read [what it is ready for, and what it is not](/status/limitations/).
+
 ## Specification
 
 | | |

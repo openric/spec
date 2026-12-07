@@ -27,6 +27,31 @@ title: OpenRiC - Guides
     <h3>Evaluate OpenRiC independently</h3>
     <p>Test the specification from a signed release alone - checksum, signature, fixtures, a minimal server and the probe - with nothing from Heratio or any AHG server.</p>
   </a>
+  <a class="surface-card" href="provenance-custody-and-inference.html">
+    <span class="surface-icon">🧭</span>
+    <h3>Provenance, custody, and what was inferred</h3>
+    <p>Who made the records against who held them, and what a person asserted against what a machine suggested: the RiC-CM relations, how the Workspace keeps them apart, and the gaps that remain.</p>
+  </a>
+  <a class="surface-card" href="migration-compatibility.html">
+    <span class="surface-icon">📦</span>
+    <h3>Migrating legacy description</h3>
+    <p>Which EAD, EAC-CPF, EAC-F, AtoM CSV and RiC-O versions the Workspace reads and writes, how far each is tested, and what is kept, changed, left for a person or lost.</p>
+  </a>
+  <a class="surface-card" href="names-and-historical-dates.html">
+    <span class="surface-icon">📅</span>
+    <h3>Names and historical dates</h3>
+    <p>Keep names and dates as the source gives them, add the normalised form beside them, and avoid merging people, bodies or places that are not the same.</p>
+  </a>
+  <a class="surface-card" href="identifiers-and-stewardship.html">
+    <span class="surface-icon">🔗</span>
+    <h3>Identifiers and who looks after them</h3>
+    <p>Who owns the IRIs you publish, what keeping them means through merges and migrations, and why shared RiC does not make two institutions' agents the same.</p>
+  </a>
+  <a class="surface-card" href="privacy-and-publication.html">
+    <span class="surface-icon">🔒</span>
+    <h3>What is published, and what a graph can give away</h3>
+    <p>Where the Workspace draws the line between staff and public, which disclosure paths are covered by tests and which are not, and what to check before publishing personal information.</p>
+  </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>
     <h3>Viewer guide</h3>
