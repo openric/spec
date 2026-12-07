@@ -19,3 +19,4 @@
 /privacy.html
 /learn/entities/
 /ric-baseline.html
+/guides/provenance-custody-and-inference.html
