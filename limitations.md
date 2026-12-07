@@ -9,7 +9,7 @@ permalink: /status/limitations/
 
 Four claims get run together when people talk about any RiC implementation, ours included. That a system **follows the standard**. That it **passes conformance checks**. That the **software is mature**. That it is **fit to hold an archive's records**. They are different claims, they need different evidence, and a system can make the first two honestly while the last two are still open. This page takes them one at a time.
 
-It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and OpenRiC Workspace v0.0.180. Live figures for the reference service are on [current status](/status/).
+It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and OpenRiC Workspace v0.0.182. Live figures for the reference service are on [current status](/status/).
 
 ## Three things called OpenRiC
 
@@ -66,7 +66,7 @@ We ran the probe from the specification's own repository (revision 5fa8817) agai
 
 That run is a single manual one. The daily probe runs against the reference service only, not the Workspace. What guards the Workspace every day is its own test suite: on every change, CI checks every kind of RiC-O it publishes against the specification's SHACL shapes (pinned at 0.61.0) and fails the build if the validator is missing.
 
-The Workspace does not declare Inferred-Provenance or Round-Trip Editing. Its export of machine-suggested relations does not yet carry every term the Inferred-Provenance profile requires; see [provenance, custody and inference](/guides/provenance-custody-and-inference.html#what-is-not-yet-right).
+The Workspace does not declare Inferred-Provenance or Round-Trip Editing. Its export of machine-suggested relations carries the profile's terms only when the model gave a confidence score; see [provenance, custody and inference](/guides/provenance-custody-and-inference.html#what-is-not-yet-right).
 
 ### Switched off, or waiting on someone else
 
