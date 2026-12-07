@@ -4340,7 +4340,7 @@
    "alias": "held_by",
    "label": "Held By",
    "predicate": "rico:hasOrHadHolder",
-   "ric_cm": "RiC-R039",
+   "ric_cm": "RiC-R039i",
    "ric_cm_name": "has or had holder",
    "status": "RiC-O 1.1"
   },
@@ -4348,7 +4348,7 @@
    "alias": "managed_by",
    "label": "Managed By",
    "predicate": "rico:hasOrHadManager",
-   "ric_cm": "RiC-R038",
+   "ric_cm": "RiC-R038i",
    "ric_cm_name": "has or had manager",
    "status": "RiC-O 1.1"
   },
@@ -4380,7 +4380,7 @@
    "alias": "is_successor_of",
    "label": "Is Successor Of",
    "predicate": "rico:isSuccessorOf",
-   "ric_cm": "RiC-R016",
+   "ric_cm": "RiC-R016i",
    "ric_cm_name": "is successor of",
    "status": "RiC-O 1.1"
   },
@@ -4396,7 +4396,7 @@
    "alias": "follows",
    "label": "Follows",
    "predicate": "rico:followsOrFollowed",
-   "ric_cm": "RiC-R008",
+   "ric_cm": "RiC-R008i",
    "ric_cm_name": "follows or followed",
    "status": "RiC-O 1.1"
   },
@@ -4404,7 +4404,7 @@
    "alias": "performs_function",
    "label": "Performs Function",
    "predicate": "rico:performsOrPerformed",
-   "ric_cm": "RiC-R060",
+   "ric_cm": "RiC-R060i",
    "ric_cm_name": "performs or performed",
    "status": "RiC-O 1.1"
   },
@@ -4412,7 +4412,7 @@
    "alias": "has_mandate",
    "label": "Has Mandate",
    "predicate": "rico:isAssociatedWithRule",
-   "ric_cm": "RiC-R062",
+   "ric_cm": "RiC-R062i",
    "ric_cm_name": "is associated with rule",
    "status": "RiC-O 1.1"
   },
@@ -4420,7 +4420,7 @@
    "alias": "is_regulated_by",
    "label": "Is Regulated By",
    "predicate": "rico:isOrWasRegulatedBy",
-   "ric_cm": "RiC-R063",
+   "ric_cm": "RiC-R063i",
    "ric_cm_name": "is or was regulated by",
    "status": "RiC-O 1.1"
   },
@@ -4444,7 +4444,7 @@
    "alias": "has_or_had_location",
    "label": "Has/Had Location",
    "predicate": "rico:hasOrHadLocation",
-   "ric_cm": "RiC-R075",
+   "ric_cm": "RiC-R075i",
    "ric_cm_name": "has or had location",
    "status": "RiC-O 1.1"
   },
@@ -4460,7 +4460,7 @@
    "alias": "results_from",
    "label": "Results From Activity",
    "predicate": "rico:resultsOrResultedFrom",
-   "ric_cm": "RiC-R061",
+   "ric_cm": "RiC-R061i",
    "ric_cm_name": "results or resulted from",
    "status": "RiC-O 1.1"
   },
@@ -4500,7 +4500,7 @@
    "alias": "is_child_of",
    "label": "Is Child Of",
    "predicate": "rico:isChildOf",
-   "ric_cm": "RiC-R018",
+   "ric_cm": "RiC-R018i",
    "ric_cm_name": "is child of",
    "status": "RiC-O 1.1"
   },
@@ -4532,7 +4532,7 @@
    "alias": "is_copy_of",
    "label": "Is Copy Of",
    "predicate": "rico:isCopyOf",
-   "ric_cm": "RiC-R012",
+   "ric_cm": "RiC-R012i",
    "ric_cm_name": "is copy of",
    "status": "RiC-O 1.1"
   },

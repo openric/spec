@@ -118,7 +118,7 @@ def crosswalk(relations, rico_csv, aliases_json):
         code, inverse = rico.get(pred, (None, False))
         aliases.append({
             'alias': item['code'], 'label': item['label'], 'predicate': pred,
-            'ric_cm': code, 'ric_cm_name': (by_code[code]['inverse'] if inverse else by_code[code]['name']) if code in by_code else None,
+            'ric_cm': (code + ('i' if inverse else '')) if code else None, 'ric_cm_name': (by_code[code]['inverse'] if inverse else by_code[code]['name']) if code in by_code else None,
             'status': 'RiC-O 1.1' if code else ('OpenRiC extension (openricx:)' if pred.startswith('openricx:') else 'RiC-O 1.1 property with no RiC-CM relation'),
         })
     return aliases
