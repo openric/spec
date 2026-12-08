@@ -145,10 +145,10 @@ Test the full conformance probe (`bin/probe --profile=core-discovery`, then each
 
 At ric.theahg.co.za (the openric/service deployment):
 
-- **Store**: Fuseki 5.x with TDB2, 4 GB heap, default G1GC
-- **Triples**: ~3.5 M
+- **Store**: Fuseki 6.3.0 with TDB2, 8 GB heap, default G1GC (since 8 December 2026)
+- **Triples**: about 35,000 in the reference dataset, and about 380,000 across the five datasets the same Fuseki serves
 - **p95 query latency**: ~80 ms for `GET /records/{slug}`, ~220 ms for `GET /graph?uri=&depth=2`
-- **Compaction**: run weekly via cron; takes ~30 s on current store size
+- **Space**: TDB2 does not give back the space of data replaced, so the datasets are reloaded fresh rather than compacted; the reload on 8 December 2026 took the reference dataset from 304 MB to 5.5 MB
 
 This sits comfortably in Fuseki's "no reason to migrate" band. If and when it crosses 50 M triples or the `/graph` p95 climbs past 2 seconds, Oxigraph is the likely first move - same SPARQL surface, roughly 5× faster on our query mix in informal benchmarks, and zero Java ops overhead.
 
