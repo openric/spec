@@ -1,6 +1,6 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-09T17:08:07Z",
+  "run_at": "2026-12-10T18:40:42Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
   "probe_revision": "b327695",
@@ -8,7 +8,7 @@
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T16:59:37Z",
+      "run_at": "2026-12-10T18:32:13Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -118,7 +118,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T16:58:21Z",
+      "run_at": "2026-12-10T18:30:56Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -318,7 +318,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:04:06Z",
+      "run_at": "2026-12-10T18:36:41Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -413,7 +413,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:06:39Z",
+      "run_at": "2026-12-10T18:39:14Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -563,7 +563,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:02:53Z",
+      "run_at": "2026-12-10T18:35:28Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -663,7 +663,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:01:32Z",
+      "run_at": "2026-12-10T18:34:07Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -778,7 +778,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:05:14Z",
+      "run_at": "2026-12-10T18:37:49Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
@@ -858,7 +858,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-09T17:08:07Z",
+      "run_at": "2026-12-10T18:40:42Z",
       "probe_revision": "b327695",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
