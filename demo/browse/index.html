@@ -219,6 +219,9 @@
       padding: 0.6rem 1.5rem; background: #fef2f2;
       border-bottom: 2px solid var(--danger); color: #7f1d1d; font-size: 0.87rem;
     }
+    /* The author display:flex rule must not override the HTML hidden attribute. */
+    .edit-banner[hidden] { display: none; }
+
     .edit-banner strong { color: var(--danger); text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.78rem; }
     .edit-banner button {
       margin-left: auto; padding: 0.3rem 0.8rem; border-radius: 4px;
@@ -647,6 +650,7 @@
     }
     keyInput.addEventListener('input', () => { persist(); syncEditMode(); renderRows(); });
     leaveEdit.addEventListener('click', () => {
+      cancelDelete(); // Close any pending destructive confirmation when leaving edit mode.
       keyInput.value = '';
       persist();
       syncEditMode();
