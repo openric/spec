@@ -528,6 +528,8 @@
     <p class="page-kind">Part of specification v{{ site.data.version.version }}. Earlier versions are preserved as <a href="/spec/versions/">tagged releases</a>.</p>
     {%- elsif page.kind == "current" %}
     <p class="page-kind">Describes the current state. Live figures are on <a href="/status/">current status</a>.</p>
+    {%- elsif page.kind == "proposal" %}
+    <p class="page-kind">Research proposal under independent review. Not part of the OpenRiC specification and not an ICA standard. See <a href="/cdkr/">CDKR</a>.</p>
     {%- elsif page.kind == "record" %}
     <p class="page-kind">Historical record, kept as written. For the current state see <a href="/status/">current status</a>.</p>
     {%- endif %}

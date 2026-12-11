@@ -53,6 +53,10 @@ What is missing is the thing that matters most for a standard: **a second indepe
 
 Other RiC implementations, the ICA-EGAD tooling OpenRiC tracks, and the upstream proposals filed from this project are on [related implementations](/related-implementations.html). Contributions made back to RiC-O - on agent roles in relations, language on relations, SHACL and a PROF profile - are linked from there too.
 
+## Research
+
+[CDKR](/cdkr/) (Contextual Discovery and Knowledge Representation) is a research proposal built on top of RiC: one knowledge graph, many contextual lenses, without duplicating archival descriptions. It is open for critical review, is not part of the specification, and does not require OpenRiC software.
+
 ## Get in touch
 
 Questions about the spec, the API, conformance or modelling go to [Ask a question](/ask/), which reaches the maintainers directly. Anything that belongs in the open goes to [the specification repository](https://github.com/openric/spec).
