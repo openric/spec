@@ -344,6 +344,19 @@
     const searchEl    = $('search');
     const sortEl      = $('sort');
 
+    // Mutable state must exist before restoring the saved catalogue type.
+    // Previously the restore block accessed `state` before its declaration,
+    // aborting the entire script when a previously selected type was saved.
+    const state = {
+      typeId: TYPES[0].id,
+      page: 1,
+      totals: {},
+      items: [],
+      filter: '',
+      sort: 'id-desc',
+      pendingDelete: null,
+    };
+
     // Restore last session
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
@@ -355,17 +368,6 @@
       if (sessionKey) keyInput.value = sessionKey;
       if (saved.type)   state.typeId      = saved.type;
     } catch {}
-
-    // Mutable state
-    const state = {
-      typeId: TYPES[0].id,
-      page: 1,
-      totals: {},        // type → total
-      items: [],         // current page's items (raw)
-      filter: '',
-      sort: 'id-desc',
-      pendingDelete: null, // { id, type, label }
-    };
 
     function escapeHtml(s) {
       return String(s == null ? '' : s)
@@ -646,7 +648,11 @@
     const leaveEdit  = $('leave-edit');
 
     function syncEditMode() {
-      editBanner.hidden = !currentKey();
+      const enabled = Boolean(currentKey());
+      editBanner.hidden = !enabled;
+      // Inline display wins over `.edit-banner { display: flex }` and ensures
+      // the ENTIRE warning block disappears when editing is disabled.
+      editBanner.style.display = enabled ? 'flex' : 'none';
     }
     keyInput.addEventListener('input', () => { persist(); syncEditMode(); renderRows(); });
     leaveEdit.addEventListener('click', () => {
