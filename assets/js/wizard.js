@@ -16,7 +16,7 @@
 (function () {
   "use strict";
 
-  var state = { scenario: null, index: [], byId: {}, current: null, trail: [], captured: {}, nextId: null };
+  var state = { scenario: null, index: [], byId: {}, current: null, trail: [], captured: {}, nextId: null, decisions: {}, edits: {} };
   var root;
 
   function el(tag, attrs, children) {
@@ -128,7 +128,8 @@
   // server, and pretending otherwise would be a lie about live data.
   function goBack() {
     if (state.trail.length < 2) return;
-    state.trail.pop();
+    var departed = state.trail.pop();
+    delete state.decisions[departed];
     state.current = state.trail[state.trail.length - 1];
     renderStep();
     window.scrollTo(0, 0);
@@ -157,6 +158,19 @@
   }
 
   // ---- capture (editable + live create) ---------------------------------
+  // Keep edits by step, not by the transient DOM id (which is reused on each step).
+  function editKey(stepId, idx, field) { return stepId + "/" + idx + "/" + field; }
+  function bodyForStep(step, call, idx) {
+    if (!call.body) return null;
+    var body = JSON.parse(JSON.stringify(call.body));
+    Object.keys(body).forEach(function (field) {
+      var key = editKey(step.id, idx, field);
+      if (Object.prototype.hasOwnProperty.call(state.edits, key)) body[field] = state.edits[key];
+    });
+    // Preserve symbolic aliases in exports; live creation uses buildBody/tok.
+    return body;
+  }
+
   function editableFields(call, idx) {
     if (!call.body) return null;
     var wrap = el("div", { class: "wiz-fields" });
@@ -164,8 +178,8 @@
       if (isAuto(k, call.body[k])) return;
       wrap.appendChild(el("label", { class: "wiz-field" }, [
         el("span", { class: "wiz-field-key", text: k }),
-        el("input", { id: "wiz-in-" + idx + "-" + k, type: "text", value: String(call.body[k]),
-          oninput: function () { paintBodies(state.byId[state.current]); } })
+        el("input", { id: "wiz-in-" + idx + "-" + k, type: "text", value: String(Object.prototype.hasOwnProperty.call(state.edits, editKey(state.current, idx, k)) ? state.edits[editKey(state.current, idx, k)] : call.body[k]),
+          oninput: function () { state.edits[editKey(state.current, idx, k)] = this.value; paintBodies(state.byId[state.current]); } })
       ]));
     });
     return wrap.children.length ? wrap : null;
@@ -275,7 +289,8 @@
     why.appendChild(el("strong", { text: c.label + (c.entity && c.entity !== "—" ? " (" + c.entity + ")" : "") + ": " }));
     why.appendChild(document.createTextNode(c.why));
     holder.innerHTML = "";
-    if (!c.correct) return;
+    if (!c.correct) { delete state.decisions[step.id]; return; }
+    state.decisions[step.id] = { label: c.label, entity: c.entity || null, next: c.next || null };
 
     // Route: choice.next → step.next → next-in-array → outcome.
     state.nextId = c.next || step.next || afterInArray(step.id) || null;
@@ -286,18 +301,139 @@
     ]));
   }
 
+  // ---- complete outcome: the traversed path, not unrelated branches -----
+  function resultData() {
+    var calls = [], nodes = [], edges = [], warnings = [], defined = {};
+    var path = state.trail.filter(function (id) { return !!state.decisions[id]; });
+    path.forEach(function (id) {
+      var step = state.byId[id];
+      (step.capture || []).forEach(function (call, i) {
+        var body = bodyForStep(step, call, i);
+        var op = {
+          step: id, comment: call.comment || "", method: call.method,
+          path: call.path, body: body
+        };
+        if (call.save_as) op.save_as = call.save_as;
+        // Evaluate references BEFORE registering this operation's output.
+        var refs = JSON.stringify(body || {}).match(/\{\{([A-Za-z0-9_]+)\.id\}\}/g) || [];
+        refs.forEach(function (r) {
+          var name = r.substring(2, r.length - 5);
+          if (!defined[name]) warnings.push("Unresolved or forward reference " + r + " in " + id + " (" + call.path + ")");
+        });
+        if (call.save_as) {
+          if (defined[call.save_as]) warnings.push("Duplicate save_as alias: " + call.save_as);
+          defined[call.save_as] = true;
+        }
+        calls.push(op);
+        if (call.path === "/relations") {
+          edges.push({ step: id, relation_type: body && body.relation_type || "unspecified",
+            subject_id: body && body.subject_id || null,
+            object_id: body && body.object_id || null });
+        } else if (call.save_as) {
+          nodes.push({ id: call.save_as, type: call.path.replace(/^\//, ""),
+            title: body && (body.title || body.name || body.label) || call.save_as,
+            created_id: state.captured[call.save_as] != null ? state.captured[call.save_as] : null });
+          // The record-part parent_id is an explicit relationship in the request body.
+          if (body && body.parent_id) edges.push({ step: id, relation_type: "parent_id", subject_id: "{{" + call.save_as + ".id}}", object_id: body.parent_id });
+        }
+      });
+    });
+    return {
+      format: "openric-wizard-result", version: 1,
+      scenario: { id: state.scenario.id || "ai-suggestion", title: state.scenario.title || "",
+        generated: state.scenario.generated === true,
+        standard: "RiC-CM (verify applicable version)" },
+      outcome: state.scenario.outcome || {},
+      decisions: path.map(function (id) { return { step: id, choice: state.decisions[id].label, entity: state.decisions[id].entity }; }),
+      entities: nodes, relationships: edges, operations: calls,
+      warnings: Array.from(new Set(warnings))
+    };
+  }
+
+  function requestText(operations) {
+    return operations.map(function (o) {
+      return (o.comment ? "// " + o.comment + "\n" : "") +
+        o.method + " " + o.path + (o.body ? "\n" + JSON.stringify(o.body, null, 2) : "") +
+        (o.save_as ? "\n// save_as: " + o.save_as : "");
+    }).join("\n\n");
+  }
+
+  function copyAll(text, btn) {
+    var copied = function () { btn.textContent = "Copied ✓"; };
+    if (navigator.clipboard && navigator.clipboard.writeText)
+      navigator.clipboard.writeText(text).then(copied, function () { window.prompt("Copy result:", text); });
+    else window.prompt("Copy result:", text);
+  }
+
+  function downloadResult(text, filename) {
+    var blob = new Blob([text], { type: "application/json;charset=utf-8" });
+    var url = URL.createObjectURL(blob);
+    var a = el("a", { href: url, download: filename });
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 3000);
+  }
+
   function renderOutcome() {
     if (window.openricTrack && state.scenario) window.openricTrack("wizard_completed", state.scenario.id || "(unnamed)");
-    var o = state.scenario.outcome || {};
+    var o = state.scenario.outcome || {}, result = resultData();
+    var json = JSON.stringify(result, null, 2);
+    var requests = requestText(result.operations);
     var links = el("div", { class: "wiz-out-links" });
     (o.links || []).forEach(function (l) { links.appendChild(el("a", { class: "wiz-out-link", href: l.href }, [l.label + " →"])); });
     var built = Object.keys(state.captured).length
       ? el("p", { class: "wiz-built", text: "Created live: " + Object.keys(state.captured).map(function (k) { return k + " #" + state.captured[k]; }).join(" · ") })
       : null;
+    var summary = el("div", { class: "wiz-result-group" }, [
+      el("h3", { text: "Full proposed model" }),
+      el("p", { class: "wiz-hint", text: "Relationship graph/list, not an archival hierarchy. Only operations from the path you completed are included. Uncreated entities retain symbolic IDs." })
+    ]);
+    var entities = el("ul", { class: "wiz-result-list" });
+    result.entities.forEach(function (n) {
+      entities.appendChild(el("li", {}, [el("strong", { text: n.title }),
+        el("span", { text: " — " + n.type + " (" + n.id + ")" + (n.created_id != null ? " · created #" + n.created_id : "") })]));
+    });
+    summary.appendChild(el("h4", { text: "Entities (" + result.entities.length + ")" }));
+    summary.appendChild(result.entities.length ? entities : el("p", { text: "No entity creations on this path." }));
+    var relationships = el("div", { class: "wiz-relationship-list" });
+    var titles = {};
+    result.entities.forEach(function (n) { titles[n.id] = n.title; });
+    var pretty = function (v) {
+      var m = typeof v === "string" && v.match(/^\{\{([A-Za-z0-9_]+)\.id\}\}$/);
+      return m && titles[m[1]] ? titles[m[1]] + " (" + m[1] + ")" : String(v);
+    };
+    result.relationships.forEach(function (r) {
+      relationships.appendChild(el("div", { class: "wiz-relationship" }, [
+        el("span", { class: "wiz-rel-node", text: pretty(r.subject_id) }),
+        el("span", { class: "wiz-rel-type", text: "— " + r.relation_type + " →" }),
+        el("span", { class: "wiz-rel-node", text: pretty(r.object_id) })
+      ]));
+    });
+    summary.appendChild(el("h4", { text: "Explicit relationships (" + result.relationships.length + ")" }));
+    summary.appendChild(result.relationships.length ? relationships : el("p", { text: "No explicit relationship operations on this path." }));
+    if (result.warnings.length) {
+      var warningBox = el("div", { class: "wiz-result-warnings", role: "alert" }, [el("strong", { text: "Check before using this model:" })]);
+      result.warnings.forEach(function (w) { warningBox.appendChild(el("p", { text: w })); });
+      summary.appendChild(warningBox);
+    }
+    var buttons = el("div", { class: "wiz-run-row" }, [
+      el("button", { class: "wiz-btn", onclick: function (e) { copyAll(requests, e.currentTarget); } }, ["Copy all API requests"]),
+      el("button", { class: "wiz-btn", onclick: function (e) { copyAll(json, e.currentTarget); } }, ["Copy complete JSON"]),
+      el("button", { class: "wiz-btn wiz-next", onclick: function () {
+        downloadResult(json, "openric-" + String(state.scenario.id || "wizard").replace(/[^a-z0-9_-]/gi, "-") + "-result.json");
+      } }, ["Download JSON ↓"])
+    ]);
+    var reqDetails = el("details", { class: "wiz-result-details" }, [
+      el("summary", { text: "All API operations (" + result.operations.length + ")" }),
+      el("pre", { class: "wiz-result-code", text: requests || "No operations for the selected path." })
+    ]);
+    var jsonDetails = el("details", { class: "wiz-result-details" }, [
+      el("summary", { text: "Complete JSON result" }),
+      el("pre", { class: "wiz-result-code", text: json })
+    ]);
     swap(el("div", { class: "wiz-panel wiz-outcome" }, [
       el("div", { class: "wiz-verdict", text: o.verdict || "Done." }),
       o.summary ? el("p", { text: o.summary }) : null,
-      built, links,
+      built, summary, buttons, reqDetails, jsonDetails, links,
       el("button", { class: "wiz-btn", onclick: restart }, ["↺ Start over"])
     ]));
   }
@@ -313,10 +449,10 @@
     h.appendChild(node);
   }
 
-  function restart() { state.captured = {}; state.trail = []; goTo(state.scenario.steps[0].id); }
+  function restart() { state.captured = {}; state.trail = []; state.decisions = {}; state.edits = {}; goTo(state.scenario.steps[0].id); }
   function start() {
     if (window.openricTrack && state.scenario) window.openricTrack("wizard_started", state.scenario.id || "(unnamed)");
-    swap(el("div", {}, [])); state.trail = []; goTo(state.scenario.steps[0].id);
+    swap(el("div", {}, [])); state.trail = []; state.decisions = {}; state.edits = {}; goTo(state.scenario.steps[0].id);
   }
 
   // Fetch JSON with an r.ok check (clear errors, not "Unexpected token <")
@@ -377,7 +513,7 @@
         state.scenario = res.j;
         state.byId = {};
         res.j.steps.forEach(function (s) { state.byId[s.id] = s; });
-        state.captured = {}; state.trail = [];
+        state.captured = {}; state.trail = []; state.decisions = {}; state.edits = {};
         msg.textContent = "";
         start();
       } else if (res.status === 503 && res.j && res.j.error === "model_warming" && retried !== true) {
