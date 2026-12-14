@@ -145,7 +145,7 @@ This scenario is illustrative, not a report of a real university dataset or a co
 
 ### 7.1 What was built
 
-OpenRiC Workspace, an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, and the keeping of imported finding aids as documentary evidence in version 0.0.191 (OpenRiC Workspace, 2026). The implementation is partial. It covers the definition, its execution, the result, three representations of it (a graph, a table and a generated inventory) and the provenance that connects them. It does not yet cover temporal or geographical criteria, maps or timelines, the exchange of definitions between systems, or discovery across institutions.
+OpenRiC Workspace, an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, the keeping of imported finding aids as documentary evidence in version 0.0.191, and criteria of time and place in version 0.0.192 (OpenRiC Workspace, 2026). The implementation is partial. It covers the definition, its execution, the result, five representations of it (a graph, a table, a timeline, a map and a generated inventory) and the provenance that connects them. It does not yet cover replay against an earlier state of the catalogue, the exchange of definitions between systems, or discovery across institutions.
 
 | **Artefact**   | **How it was realised**                                                                                                                                                  |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -231,7 +231,7 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.191 [Computer software]; the decision records are ADR 0026, ADR 0027 and ADR 0028. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.191>
+OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.192>
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 
