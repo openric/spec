@@ -8,7 +8,7 @@ kind: proposal
 
 # CDKR research methodology and evaluation framework
 
-**Document 04 \| Version 0.1 \| 11 December 2026**
+**Document 04 \| Version 0.2 \| 14 December 2026**
 
 **Author:** Dr Johan Pieterse (Johannes Jurie Pieterse)  
 **Research affiliation:** The Archive and Heritage Digital Commons Group (Pty) Ltd, South Africa  
@@ -16,13 +16,16 @@ kind: proposal
 **Project:** Contextual Discovery and Knowledge Representation (CDKR)  
 **Reference implementation:** OpenRiC Workspace; OpenRiC code and openric.org belong to Plain Sailing iSystems.  
 **Status:** Proposed research protocol for independent review; no participants recruited, evaluation performed or institutional endorsement obtained.  
+**Changes since version 0.1:** the freeze, the state of the software and the milestones are brought up to date; the research questions, study design, measures and ethics steps are unchanged.  
 **Baseline:** Documents 00 and 01-03 v0.2, with the author’s organisation and service-repository corrections.
 
 ## Executive decision
 
 CDKR should advance only if independent evidence supports a distinctive, valuable archival discovery contract beyond existing semantic query and graph navigation tools. The aim is international scholarly recognition and interoperable adoption, not to declare a new international standard. This protocol defines how to assess theoretical coherence, prior-art distinctiveness, practical utility, security, reproducibility and cross-implementation portability. Negative outcomes will be retained and can lead to revision, narrower scope or withdrawal of the proposal.
 
-The research programme uses design science research (DSR), a structured prior-art review, independent expert critique, technical conformance tests and a mixed-methods comparative study. The current design is sufficiently mature for consultation; it is not sufficiently validated for CDKR v1.0. The OpenRiC feature freeze remains in effect: WP0 security/defect remediation alone is immediately eligible for implementation and release. Research design, non-production synthetic fixtures and independent review may proceed without enabling new Workspace features. WP1-WP9 await the author’s explicit lift of the freeze. The after-the-freeze plan is in the OpenRiC service repository at docs/plans/2026-11-29-after-the-freeze.md; it is not a specification-repository artifact.
+The research programme uses design science research (DSR), a structured prior-art review, independent expert critique, technical conformance tests and a mixed-methods comparative study. The current design is sufficiently mature for consultation; it is not sufficiently validated for CDKR v1.0. The OpenRiC feature freeze was waived for CDKR on 11 December 2026; it still holds for other features of the software.
+
+A first, partial implementation was released in OpenRiC Workspace v0.0.187 on 14 December 2026. It covers the lens definition, its execution, the result, two representations (graph and table) and the provenance that connects them. It does not cover temporal or geographical criteria, maps, timelines or inventories, the freezing and citing of a result, replay against an earlier state of the catalogue, exchange of definitions between systems, or discovery across institutions. It has been tested by its developers on synthetic records only. None of the evaluation described in this protocol has been performed.
 
 ## 1. Research problem and intended contribution
 
@@ -52,8 +55,8 @@ The DSR process is adapted from Peffers et al. (2007) and the FEDS framework of
 |-----------|------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|
 | A         | Problem articulation and documented prior-art search | Search log, screening decisions, evidence extraction and explicit challenge to novelty.                   |
 | B         | Conceptual validation                                | Independently reviewed definitions and worked examples; decision log with dissent.                        |
-| C         | Artificial/formative evaluation                      | Synthetic graph, gold judgments, conformance fixtures, policy and replay tests; no feature-freeze change. |
-| D         | Minimum reference implementation                     | Post-freeze build, pinned revision, baseline parity and security gate passed.                             |
+| C         | Artificial/formative evaluation                      | Synthetic graph, gold judgments, conformance fixtures, policy and replay tests.                           |
+| D         | Minimum reference implementation                     | Partial build released (v0.0.187); pinned revision, baseline parity and security gate still to be shown.  |
 | E         | Controlled human evaluation                          | Approved ethics protocol, counterbalanced experiment, effect sizes and uncertainty.                       |
 | F         | Naturalistic pilots and interoperability             | Independent archive sites and a second implementer; field observations, failures and adoption conditions. |
 | G         | Dissemination and revision                           | Manuscripts, public versioned framework, reproducibility package and governance decisions.                |
@@ -165,7 +168,7 @@ Document 02 A01-A20 remains the normative candidate test catalogue for the resea
 | A08-A10, A16       | Result identity across representations; versioned execution; honest replay limits and partial/federation state.                                           |
 | A18, A20           | Accessible alternatives and legacy endpoint regression.                                                                                                   |
 
-WP0 security remediation is verified separately from CDKR. Use existing authorised read projection and Inferred-Provenance profile, including appropriate checks on unknown confidence or unscored inference. Published-only Fuseki must not receive restricted or unpublished material. Staff discovery must respect the authorised database projection. Test stale graphs, invalidation timing, result exports, share tokens, filenames, response status, counts, timing where feasible and audit logs. Use isolated test data and roles, no production penetration testing. Security is a conjunctive release gate; strong usability results cannot compensate for a failed gate.
+The security remediation that had to come first (WP0) was released in OpenRiC Workspace v0.0.184 and v0.0.185 on 14 December 2026, and is verified separately from CDKR. Use existing authorised read projection and Inferred-Provenance profile, including appropriate checks on unknown confidence or unscored inference. Published-only Fuseki must not receive restricted or unpublished material. Staff discovery must respect the authorised database projection. Test stale graphs, invalidation timing, result exports, share tokens, filenames, response status, counts, timing where feasible and audit logs. Use isolated test data and roles, no production penetration testing. Security is a conjunctive release gate; strong usability results cannot compensate for a failed gate.
 
 ## 11. Ethics, data management and independence
 
@@ -177,7 +180,7 @@ Disclose the author’s relationship to the framework and the OpenRiC project. S
 
 ## 12. Open research and international validation
 
-Preregister the approved study protocol before confirmatory data collection using an appropriate registry such as OSF \[3\]. Deposit a stable, non-sensitive version of the conceptual framework and approved protocol with version-specific identifiers in a suitable repository such as Zenodo \[4\], but check target journal policies before depositing a manuscript/preprint. A DOI establishes citability, not endorsement. Publish only after owner approval and respect the specification site’s automatic publication and feature freeze.
+Preregister the approved study protocol before confirmatory data collection using an appropriate registry such as OSF \[3\]. Deposit a stable, non-sensitive version of the conceptual framework and approved protocol with version-specific identifiers in a suitable repository such as Zenodo \[4\], but check target journal policies before depositing a manuscript/preprint. A DOI establishes citability, not endorsement. Publish only after owner approval and respect the specification site’s automatic publication.
 
 Release a replicable package containing corpus provenance/licence (or synthetic fixture), schema versions, example lenses and expected result/error manifests, reference code commit, configuration, scoring rubric, analysis scripts, de-identified data where lawful, deviation log and negative results. RDA’s 2025 dynamic data citation recommendations support the principle of precise versioned subset citation \[5\]. Retain separate identifiers for live definitions and frozen results, with transparent limitations. Do not promise permanent access or historical replay if source state is unavailable.
 
@@ -190,12 +193,12 @@ Invite at least one independent implementation team to work from the written con
 | M1 (now)                     | Document 04 and conceptual manuscript draft; confirm affiliation, ownership, scope and contact list.                 |
 | M2 (weeks 2-8, indicative)   | Prior-art extension and independent review; revise definitions and record unresolved objections.                     |
 | M3 (months 2-4, conditional) | Ethics, permissions, task bank, synthetic corpus and pilot; preregister confirmatory design.                         |
-| M4 (after freeze)            | Security-tested prototype; comparator parity and conformance fixtures.                                               |
+| M4 (in progress)             | First partial prototype released 14 December 2026; still to do: security-tested prototype, comparator parity and conformance fixtures. |
 | M5 (after M3-M4)             | Controlled user evaluation; publish estimates, uncertainty and negative results.                                     |
 | M6 (conditional)             | Multi-site and cross-implementation validation; independent replication.                                             |
 | M7                           | Submit empirical paper; release stable candidate only after independent evidence and documented governance decision. |
 
-The timelines are indicative, not commitments. If freeze, permissions or ethics gates are not lifted, proceed with scholarship and synthetic specification review only. Formal recognition follows peer-reviewed publication, external replication, credible adoption and transparent governance; none is guaranteed.
+The timelines are indicative, not commitments. If permissions or ethics approval are not obtained, proceed with scholarship and synthetic specification review only. Formal recognition follows peer-reviewed publication, external replication, credible adoption and transparent governance; none is guaranteed.
 
 ## References and source record
 

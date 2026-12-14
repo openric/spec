@@ -235,7 +235,7 @@ OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.187 [Computer softwa
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 
-Pieterse, J. J. (2026b). CDKR research methodology and evaluation framework (Document 04), v0.1. Project research draft, not peer reviewed. <https://openric.org/cdkr/methodology.html>
+Pieterse, J. J. (2026b). CDKR research methodology and evaluation framework (Document 04), v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/methodology.html>
 
 Pieterse, J. J. (2026c). *OpenRiC CDKR Master Document*, v0.2, Parts I and II. Project research draft, not peer reviewed. <https://openric.org/cdkr/framework.html>
 
