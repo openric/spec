@@ -11,7 +11,7 @@ The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the
 
 ## Try one
 
-1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in the Workspace. No account is needed. The demonstration is put back every night, so the list can change or be empty.
+1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in the Workspace. No account is needed. You also reach them from **Contextual lenses (CDKR)** on the catalogue's home page, or by searching for a word in a lens's title, such as "choral". The demonstration is put back every night, so the list can change or be empty.
 2. Choose a lens. It shows its result as a graph, or as a table that a screen reader can follow.
 3. In the table, read the last column. It says what each relation rests on: documented or inferred, accepted or disputed, with its source where one was recorded.
 
