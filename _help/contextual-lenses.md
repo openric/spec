@@ -17,6 +17,12 @@ The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the
 
 A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Making one needs an account; a Workspace that has lenses switched on carries the full guide in its own Help Center.
 
+## Cite a result
+
+A lens asks its question again each time, so its answer can change. To cite one answer, somebody with an account freezes the result. It then has an address of its own and stays as it was found that day. Frozen results offered to the public are listed below the public lenses, each with its citation for a reference manager.
+
+A frozen result copies no description. If something in it is closed to you later, the page says so and shows none of it. If the institution withdraws the result, its address says when and why.
+
 ## Read the result with care
 
 - **"Complete within what you may read"** means no limit stopped the search. It does not mean that nothing else exists: records may be closed to you, and the page does not say so.
@@ -26,7 +32,7 @@ A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Maki
 
 ## What is not there yet
 
-Results cannot yet be shown as a map, a timeline or an inventory, frozen and cited, or exchanged between systems. The terms for describing a lens are still to be agreed in [openric/spec#84](https://github.com/openric/spec/issues/84). Nobody has tested yet whether lenses help researchers more than a good saved search.
+Results cannot yet be shown as a map, a timeline or an inventory, or exchanged between systems. The terms for describing a lens are still to be agreed in [openric/spec#84](https://github.com/openric/spec/issues/84). Nobody has tested yet whether lenses help researchers more than a good saved search.
 
 ## Next
 

@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to v0.0.189. In development; not yet released for use.
+description: What OpenRiC Workspace does today, area by area, as released up to v0.0.190. In development; not yet released for use.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.189 of 14 December 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.190 of 14 December 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -73,7 +73,8 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 ## Discovery and search
 
 - A public catalogue that needs no sign-in, with full-text search and facets, pages for every kind of entity, and the relationship graph around each in 2D or 3D, also given as a list for screen readers and keyboards.
-- Contextual lenses, the first implementation of the [CDKR framework](/cdkr/): a saved question that starts from chosen entities, follows chosen relations up to three steps, and counts only the relations its maker allows. The result shows as a graph or a table, says what each relation rests on, and holds only what its reader may see. A lens is private, shared with the institution, or public; public ones are linked from the catalogue's home page and offered above the results of a search that names them. Experimental: off until an installation names the module. Maps, timelines, inventories and citing a frozen result are not built.
+- Contextual lenses, the first implementation of the [CDKR framework](/cdkr/): a saved question that starts from chosen entities, follows chosen relations up to three steps, and counts only the relations its maker allows. The result shows as a graph or a table, says what each relation rests on, and holds only what its reader may see. A lens is private, shared with the institution, or public; public ones are linked from the catalogue's home page and offered above the results of a search that names them. Experimental: off until an installation names the module. Maps, timelines and inventories are not built.
+- A lens result frozen to be cited: it gets a persistent address, stays as it was found, and is cited in APA, Chicago, MLA, BibTeX, RIS, CSL-JSON or EndNote. It gives nobody a right to read: it is checked each time against what its reader may see that day. A withdrawn one says only when and why. A research project's replication pack holds those its analysis names.
 - A search that finds nothing shows the closest titles, said to be close matches, and a search may be a regular expression, under a time limit; both see only what the words would.
 - Staff search with saved searches and statistics.
 - An assistant in the catalogue that answers from published records only and cites them, and one for staff over what they may read and the help guides (AI, off until switched on). It refuses questions that try to change it, and the public one has a daily limit the institution sets.

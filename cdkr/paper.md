@@ -145,7 +145,7 @@ This scenario is illustrative, not a report of a real university dataset or a co
 
 ### 7.1 What was built
 
-OpenRiC Workspace, an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187 (OpenRiC Workspace, 2026). The implementation is partial. It covers the definition, its execution, the result, two representations of it (a graph and a table) and the provenance that connects them. It does not yet cover temporal or geographical criteria, maps, timelines or generated inventories, the freezing and citing of a result, the exchange of definitions between systems, or discovery across institutions.
+OpenRiC Workspace, an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, and the freezing, citing and withdrawing of a result in version 0.0.190 (OpenRiC Workspace, 2026). The implementation is partial. It covers the definition, its execution, the result, two representations of it (a graph and a table) and the provenance that connects them. It does not yet cover temporal or geographical criteria, maps, timelines or generated inventories, the exchange of definitions between systems, or discovery across institutions.
 
 | **Artefact**   | **How it was realised**                                                                                                                                                  |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -231,7 +231,7 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.187 [Computer software]; the decision record for lenses is ADR 0026. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.187>
+OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.190 [Computer software]; the decision records for lenses are ADR 0026 and ADR 0027. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.190>
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 
