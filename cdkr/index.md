@@ -30,7 +30,7 @@ It is not an ICA standard, it has no ICA endorsement, and it adds no classes to 
 | OpenRiC specification | The open contract on this site for publishing and exchanging RiC data |
 | CDKR | A proposed research framework for contextual discovery over RiC data |
 | Contextual Lens | The central concept within CDKR |
-| OpenRiC Workspace | The intended reference implementation, not a requirement |
+| OpenRiC Workspace | The reference implementation, not a requirement; lenses as graph and table since v0.0.187 |
 
 CDKR is written to be implemented without OpenRiC software. A second, independent implementation is one of the tests it has to pass.
 
