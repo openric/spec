@@ -130,4 +130,4 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 
 ## What it does not do yet
 
-V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, adversarial security tests and content credentials (C2PA); the Heratio migration check and the other collecting domains are parked. Up to and including V1.0 it covers archives only.
+V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, adversarial security tests and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.

@@ -55,7 +55,7 @@ Archival work: accessioning and appraisal, arrangement and description, authorit
 
 Preservation is an integration with a preservation system such as Archivematica, beside the Workspace's own OCFL storage and PREMIS events. Uploading a file and recording its checksum is not described as preservation.
 
-Up to and including V1.0 it covers archives only. It is not a museum, library or gallery management system, nor a general digital asset manager, and Heratio serves those needs today. From V2.0 other collecting domains may be added on the same RiC model, one at a time and only where there is demand. Each needs its own published decision on how that domain maps to RiC-O, CIDOC CRM, Linked Art or BIBFRAME. None of that work changes what V0.1 to V1.0 deliver for archives.
+It is for archives only, and will stay so. It is not a museum, library or gallery management system, nor a general digital asset manager; Heratio serves those needs.
 
 ## How it relates to Heratio
 
