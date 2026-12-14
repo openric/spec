@@ -11,11 +11,11 @@ kind: proposal
 **Johannes Jurie Pieterse (Dr Johan Pieterse)**  
 The Archive and Heritage Digital Commons Group (Pty) Ltd, South Africa  
 ORCID: <https://orcid.org/0000-0002-1670-2416>  
-**Working manuscript, version 0.1, 11 December 2026 - for independent scholarly review; not peer reviewed**
+**Working manuscript, version 0.2, 14 December 2026 - for independent scholarly review; not peer reviewed**
 
 ## Abstract
 
-Archival finding aids mediate access to records by communicating arrangement, scope, provenance and descriptive decisions. Their historical value is unquestioned, but the organisation of descriptive information within a finding aid need not prescribe all subsequent discovery. Records in Contexts (RiC) provides a relational conceptual foundation for representing archival entities and relationships independently of a single descriptive hierarchy. Yet relational representation alone does not specify how a research-oriented selection should be defined, executed under access constraints, cited, reproduced or communicated through alternative representations. This conceptual paper proposes Contextual Discovery and Knowledge Representation (CDKR), an implementation-neutral application architecture in which the Contextual Lens is an identifiable, reusable discovery specification. Drawing upon archival description and Records Continuum scholarship, RDF lenses, contextualised knowledge representation, semantic query systems and dynamic data citation, the framework distinguishes lens definition, authorised execution, identifiable result, representation and provenance. It proposes ten principles governing identity, contextual plurality, evidence, researcher agency, representation independence, reproducibility, semantic integrity, non-duplication, interpretive transparency and responsible discovery. A hypothetical university archive illustrates the distinction between authentic archival relationships and a researcher’s selection. The paper develops falsifiable propositions and a comparative evaluation agenda, including existing RiC graph navigation and Sparnatural, and acknowledges substantial prior art. CDKR is presented as a research proposition, not a validated standard, a new archival ontology or a claim of technological priority. Its distinctiveness and value depend on external assessment and empirical evidence.
+Archival finding aids mediate access to records by communicating arrangement, scope, provenance and descriptive decisions. Their historical value is unquestioned, but the organisation of descriptive information within a finding aid need not prescribe all subsequent discovery. Records in Contexts (RiC) provides a relational conceptual foundation for representing archival entities and relationships independently of a single descriptive hierarchy. Yet relational representation alone does not specify how a research-oriented selection should be defined, executed under access constraints, cited, reproduced or communicated through alternative representations. This conceptual paper proposes Contextual Discovery and Knowledge Representation (CDKR), an implementation-neutral application architecture in which the Contextual Lens is an identifiable, reusable discovery specification. Drawing upon archival description and Records Continuum scholarship, RDF lenses, contextualised knowledge representation, semantic query systems and dynamic data citation, the framework distinguishes lens definition, authorised execution, identifiable result, representation and provenance. It proposes ten principles governing identity, contextual plurality, evidence, researcher agency, representation independence, reproducibility, semantic integrity, non-duplication, interpretive transparency and responsible discovery. A hypothetical university archive illustrates the distinction between authentic archival relationships and a researcher’s selection, and a first partial implementation, demonstrated on synthetic records, shows that the core of the proposal can be built and where building it forced a choice. The paper develops falsifiable propositions and a comparative evaluation agenda, including existing RiC graph navigation and Sparnatural, and acknowledges substantial prior art. CDKR is presented as a research proposition, not a validated standard, a new archival ontology or a claim of technological priority. Its distinctiveness and value depend on external assessment and empirical evidence.
 
 **Keywords:** archival discovery; Records in Contexts; contextual lenses; finding aids; knowledge representation; provenance; reproducibility; archival information systems
 
@@ -33,7 +33,7 @@ The paper asks three connected questions. First, what boundaries must be preserv
 
 ## 2. Method and status of the argument
 
-This is a conceptual design paper, not a report of an implemented or evaluated artifact. The argument develops design principles and an application-level model through a targeted reading of archival, semantic-web and reproducibility literature, supported by a hypothetical archival scenario. Its internal foundation is the author’s CDKR literature review and v0.2 master document (Pieterse, 2026a, 2026c). The literature search has been narrative and purposive; it is not an exhaustive systematic review, and comparative software capabilities have not yet been verified in equivalent deployments. No human participant data, experimental outcomes or independent reviewer endorsements are reported.
+This is a conceptual design paper, not an evaluation. Section 7 describes a first partial implementation, completed on 14 December 2026, as evidence of feasibility only: it was built by the author’s own project, runs on synthetic demonstration records, and has not been used by researchers or assessed by anyone independent of it. The argument develops design principles and an application-level model through a targeted reading of archival, semantic-web and reproducibility literature, supported by a hypothetical archival scenario. Its internal foundation is the author’s CDKR literature review and v0.2 master document (Pieterse, 2026a, 2026c). The literature search has been narrative and purposive; it is not an exhaustive systematic review, and comparative software capabilities have not yet been verified in equivalent deployments. No human participant data, experimental outcomes or independent reviewer endorsements are reported.
 
 The broader research programme adopts design science research as an iterative approach to developing and evaluating artifacts (Peffers et al., 2007; Venable et al., 2016). The companion research methodology and evaluation framework (Pieterse, 2026b) specifies the subsequent independent review, technical tests and comparative study. This distinguishes the present work’s contribution - a definitional and operational proposal - from future claims about usefulness, novelty, conformance or adoption.
 
@@ -139,9 +139,45 @@ In the governance lens, an attributed relationship may indicate that a committee
 
 If the governance researcher saves a lens, the saved definition supports further discovery. If an article cites an earlier selection, the identifiable result manifest can establish what was used and what provenance or replay limitations apply. A later graph update creates a new execution, not a silent change to that earlier research artifact. The researcher can issue a finding aid organised around the governance question without implying that the selected records form a new authentic Record Set.
 
-This scenario is illustrative, not a report of an implemented system, a real university dataset or a completed study.
+This scenario is illustrative, not a report of a real university dataset or a completed study. The next section describes what has been built, on a smaller and also synthetic case.
 
-## 7. A falsifiable validation agenda
+## 7. A first implementation
+
+### 7.1 What was built
+
+OpenRiC Workspace, an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187 (OpenRiC Workspace, 2026). The implementation is partial. It covers the definition, its execution, the result, two representations of it (a graph and a table) and the provenance that connects them. It does not yet cover temporal or geographical criteria, maps, timelines or generated inventories, the freezing and citing of a result, the exchange of definitions between systems, or discovery across institutions.
+
+| **Artefact**   | **How it was realised**                                                                                                                                                  |
+|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Definition     | A document checked against a published JSON Schema: starting entities, RiC-O properties to follow, direction, up to three steps, admitted assertion kinds and review statuses. Revisions are numbered and never altered. |
+| Execution      | One run of one revision for one reader, with its limits, its status and the position of the catalogue’s audit log at that moment.                                        |
+| Result         | A manifest of identifiers and relations, with a statement of completeness and a checksum. It copies no title or description.                                             |
+| Representation | A graph and a table drawn from the same manifest; changing between them does not repeat the selection.                                                                    |
+| Provenance     | For each relation: whether it was documented or inferred, its review status, dates, source and evidence, and for a machine assertion the confidence and the human decision. |
+
+A lens, an execution and a result are application objects. None is written into an archival description, none is asserted to be a Record Set, and none is exported as RiC-O.
+
+### 7.2 One question asked of synthetic records
+
+The demonstration concerns a fictional choral society. Its constitution, its conductor’s position, a member, the function of presenting concerts and its records are separate descriptions joined by relations. A lens begins at the society as a corporate body, follows the properties that express governance together with rico:hasCreator, in either direction and for two steps, and admits only documented relations that are accepted or disputed.
+
+A signed-in member of staff obtained seven entities and seven relations. A member of the public, running the same lens, obtained six and six. The difference is a deed of gift, which the public may not read. The public page does not say that anything was left out, because a notice of omission would itself disclose the existence of the deed. The table shows why each relation was admitted: the conductor’s occupation of the position, for example, is marked probable, dated 1975 to 1994, and attributed to the society’s minute books.
+
+### 7.3 What building it showed
+
+Three decisions had not been settled by the conceptual account.
+
+The first concerns results that outlive permissions. Section 5.4 requires that an earlier identifier should not grant continuing access. The implementation therefore checks every entity and relation of a kept result each time it is opened. If any one of them may no longer be read, the whole result is withheld and the reader is asked to run the lens again. Showing the remainder would have been more convenient, but a gap in something a reader has seen before reveals exactly what was withdrawn. The price is that one withdrawal makes an otherwise harmless result unavailable.
+
+The second concerns the word ‘complete’. No system can tell a reader that a selection is complete without qualification when part of the catalogue may be closed to that reader. The interface says ‘complete within what you may read’, and calls a result partial only when a declared limit stopped the traversal. Whether readers understand that phrase is an empirical question, and the evaluation should ask it.
+
+The third is a limit on reproducibility. Each execution records the position of the audit log, but not the state of the catalogue. The result can be shown again and its integrity checked; the selection cannot be replayed against the catalogue as it stood. The interface states this, as Section 5.4 requires.
+
+### 7.4 What it does not show
+
+The implementation shows that the definition, execution, result and representation can be kept apart in a working system, and that one definition can serve readers with different rights. The developers’ automated tests address the corresponding acceptance criteria of the technical specification. They are not an independent assessment. Nothing here shows that a lens helps a researcher more than a finding aid or a well-configured saved query, that archivists would choose to maintain lenses, or that a second team could build a compatible system from the specification alone. Those are the questions of the next section.
+
+## 8. A falsifiable validation agenda
 
 A conceptual architecture should be judged not by the sophistication of its terminology but by how well it solves a demonstrable problem. The central propositions are:
 
@@ -155,25 +191,27 @@ These propositions are not empirical conclusions. A counterexample demonstrating
 
 The companion research methodology and evaluation framework (Pieterse, 2026b) proposes comparative studies on a shared authorised corpus: conventional hierarchical discovery, existing RiC graph navigation, an existing semantic query interface such as Sparnatural, and the CDKR implementation. Strong baselines should be permitted to retain their available saved query, export and citation features. An additional ablation isolating the lens lifecycle from the interface can help determine whether improvement is due to the conceptual contract or merely the interface. Metrics include evidence-qualified task completion, relevance, source traceability, reproducibility, accessibility, performance and security. Independent data curation, blinded scoring, counterbalanced tasks and multiple institutions are important safeguards against developer bias.
 
-OpenRiC Workspace is an intended reference implementation, not a normative dependency. The existing software includes graph navigation, Sparnatural and other research capabilities, so these are internal comparators and reuse candidates rather than inventions of CDKR. Future feature development is contingent on the project’s freeze and security gates. A truly implementation-neutral architecture should be demonstrable through an independent implementation based on a published contract and shared fixtures.
+OpenRiC Workspace is a reference implementation, not a normative dependency. The software also includes graph navigation, Sparnatural and other research capabilities, so these are internal comparators and reuse candidates rather than inventions of CDKR. A truly implementation-neutral architecture should be demonstrable through an independent implementation based on a published contract and shared fixtures.
 
-## 8. Discussion and limitations
+## 9. Discussion and limitations
 
 The proposed approach shifts emphasis from a description organised primarily for one presentation to knowledge that can support many accountable discovery purposes. It allows archivists to maintain the identity and context of records while giving researchers greater freedom to assemble perspectives. Its promise is not the elimination of archival mediation; lens design, ontology choices, source availability, access policies and interface design all influence discovery. Those influences must be visible and open to critique.
 
 There are substantial unresolved problems. Archival metadata is incomplete, inconsistent and historically situated. A graph may overrepresent entities that are well described and systematically obscure communities or activities that remain undocumented. More edges do not necessarily mean more meaningful knowledge. Providing reusable lenses does not by itself resolve bias, cultural authority, unequal digitisation or language barriers. Nor can secure traversal be assumed from graph technology alone. Performance, accessibility, federation, identity reconciliation and the retention of historical source states may impose difficult trade-offs.
 
+The first implementation carries its own limits. The author proposed the framework, led the development of the software and chose the demonstration, which is small and synthetic. It cannot show how lenses behave over large, uneven or inconsistently described holdings, and it invites the confirmation bias that independent evaluation is meant to correct.
+
 The literature review is targeted, not comprehensive, and includes documentation-level evidence of tools. The proposed contribution may overlap more extensively with implementations or research not yet reviewed. The framework does not establish a new formal archival standard and has not been endorsed by the ICA or EGAD. Its scope is deliberately a design proposition, awaiting scholarly consultation, comparative evaluation and independent implementation. These qualifications should remain visible in international dissemination.
 
-## 9. Conclusion
+## 10. Conclusion
 
 Records in Contexts makes it possible to represent archival knowledge through relationships beyond the structure of a single finding aid. CDKR proposes an application architecture that builds on this possibility by separating discovery definitions, their authorised executions, results, representations and provenance. The proposed Contextual Lens enables researchers to articulate purposes over shared archival knowledge while preserving canonical identity, authentic relationships and evidential responsibility.
 
-The core proposition is that archival discovery instruments should not define the only possible organisation of archival knowledge. Traditional finding aids remain important, both as documentary evidence of archival activity and as contemporary representations, but their structure need not bound every discovery. Whether CDKR contributes a sufficiently distinctive and effective solution remains an open research question. International credibility will depend upon independent criticism, evidence and the ability of others to implement, test and improve the framework.
+The core proposition is that archival discovery instruments should not define the only possible organisation of archival knowledge. Traditional finding aids remain important, both as documentary evidence of archival activity and as contemporary representations, but their structure need not bound every discovery. A first partial implementation suggests that the separation is workable. Whether CDKR contributes a sufficiently distinctive and effective solution remains an open research question. International credibility will depend upon independent criticism, evidence and the ability of others to implement, test and improve the framework.
 
 ## Declarations for author confirmation before submission
 
-The author developed the CDKR proposal as part of the OpenRiC initiative. The research affiliation is The Archive and Heritage Digital Commons Group (Pty) Ltd; OpenRiC code and openric.org belong to Plain Sailing iSystems. Disclose the author’s relevant ownership, commercial, development and governance roles explicitly to the selected journal. Funding, author contributions, correspondence address and competing interests must be confirmed before submission; no assertion of absence is made here. No human participants or empirical data were used in this conceptual manuscript. Human studies will require appropriate ethics review and permissions. The manuscript and related drafts have not been independently peer reviewed. No ICA or third-party endorsement is claimed.
+The author developed the CDKR proposal as part of the OpenRiC initiative. The research affiliation is The Archive and Heritage Digital Commons Group (Pty) Ltd; OpenRiC code and openric.org belong to Plain Sailing iSystems. Disclose the author’s relevant ownership, commercial, development and governance roles explicitly to the selected journal. Funding, author contributions, correspondence address and competing interests must be confirmed before submission; no assertion of absence is made here. The author also led the development of the implementation described in Section 7. Any use of generative artificial intelligence in preparing the manuscript or developing the software must be declared in the form the journal requires. No human participants were involved, and the records in Section 7 are synthetic. Human studies will require appropriate ethics review and permissions. The manuscript and related drafts have not been independently peer reviewed. No ICA or third-party endorsement is claimed.
 
 ## References
 
@@ -193,11 +231,13 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Unpublished project research draft.
+OpenRiC Workspace. (2026). *OpenRiC Workspace*, version 0.0.187 [Computer software]; the decision record for lenses is ADR 0026. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.187>
 
-Pieterse, J. J. (2026b). CDKR research methodology and evaluation framework (Document 04), v0.1. Unpublished project research draft.
+Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 
-Pieterse, J. J. (2026c). *OpenRiC CDKR Master Document*, v0.2. Unpublished project research draft.
+Pieterse, J. J. (2026b). CDKR research methodology and evaluation framework (Document 04), v0.1. Project research draft, not peer reviewed. <https://openric.org/cdkr/methodology.html>
+
+Pieterse, J. J. (2026c). *OpenRiC CDKR Master Document*, v0.2, Parts I and II. Project research draft, not peer reviewed. <https://openric.org/cdkr/framework.html>
 
 Pieterse, J. J. (2026d). Using artificial intelligence to improve access to records of enduring value in South African state-owned companies. *Journal of the South African Society of Archivists*, 59. In press.
 
