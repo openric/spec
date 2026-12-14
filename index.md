@@ -93,6 +93,10 @@ description: An open, free way to describe, explore and share archival records t
   </a>
 </div>
 
+## Research: beyond the finding aid
+
+<p><a href="{{ '/cdkr/' | relative_url }}"><strong>CDKR</strong></a> (Contextual Discovery and Knowledge Representation) is a research proposal built on RiC. It asks how a researcher's question could be saved, run again, cited and checked against the evidence, without copying or changing the archival description. It is open for critical review; it is not part of the OpenRiC specification and not an ICA standard. Archivists can start with <a href="{{ '/cdkr/for-archivists.html' | relative_url }}">CDKR for archivists</a>.</p>
+
 <div class="evidence">
   <h2>Technical state</h2>
   <ul class="evidence-items">
