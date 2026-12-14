@@ -29,6 +29,7 @@ permalink: /search/
     <span><strong>Guide</strong> how-tos and help articles</span>
     <span><strong>Spec</strong> the normative documents and profiles</span>
     <span><strong>Model</strong> RiC itself, the baseline and vocabularies</span>
+    <span><strong>Research</strong> the CDKR proposal, not part of the specification</span>
     <span><strong>About</strong> governance, institutions, related work</span>
   </p>
 

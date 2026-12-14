@@ -1,0 +1,35 @@
+---
+title: Contextual lenses (CDKR)
+category: The model
+order: 9
+summary: What a contextual lens is, how to try one in OpenRiC Workspace, how to read its result, and what it does not do yet. A research proposal, not part of the OpenRiC specification.
+---
+
+A contextual lens is a saved question about how things are connected. Who led this society, under which rules, and what records did it leave? The lens keeps where to start, which relations to follow and how far, so the question can be asked again later, by you or by someone else.
+
+The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the OpenRiC specification**: no profile asks for it, and the reference API does not offer it. One application has built a first, partial version, [OpenRiC Workspace](/application/).
+
+## Try one
+
+1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in the Workspace. No account is needed. The demonstration is put back every night, so the list can change or be empty.
+2. Choose a lens. It shows its result as a graph, or as a table that a screen reader can follow.
+3. In the table, read the last column. It says what each relation rests on: documented or inferred, accepted or disputed, with its source where one was recorded.
+
+A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Making one needs an account; a Workspace that has lenses switched on carries the full guide in its own Help Center.
+
+## Read the result with care
+
+- **"Complete within what you may read"** means no limit stopped the search. It does not mean that nothing else exists: records may be closed to you, and the page does not say so.
+- **Two people can get different results** from the same lens, because each sees only what they may read.
+- **A lens finds only what somebody recorded.** A missing relation may be a gap in the description, not a fact about the past.
+- **A selection is not a record set.** Records brought together by a lens stay in the fonds they belong to.
+
+## What is not there yet
+
+Results cannot yet be shown as a map, a timeline or an inventory, frozen and cited, or exchanged between systems. The terms for describing a lens are still to be agreed in [openric/spec#84](https://github.com/openric/spec/issues/84). Nobody has tested yet whether lenses help researchers more than a good saved search.
+
+## Next
+
+- [CDKR for archivists](/cdkr/for-archivists.html) - the idea in the terms of arrangement and description
+- [The paper](/cdkr/paper.html) - the argument, the first implementation and its limits
+- [SPARQL queries](/help/sparql/) - asking your own questions of RiC data

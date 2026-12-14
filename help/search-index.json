@@ -4,9 +4,10 @@ permalink: /help/search-index.json
 {%- comment -%}
   One search index across the whole site, not just the help centre.
 
-  Four kinds, which become the category shown on each result:
+  Five kinds, which become the category shown on each result:
     Guide - help articles and the guides/ how-tos
     Spec  - the base specification documents and the profiles
+    Research - the CDKR proposal, which is not part of the specification
     Model - pages about RiC itself, the baseline and the vocabularies
     About - governance, institutions, related work, project pages
 
@@ -39,6 +40,8 @@ permalink: /help/search-index.json
     {%- assign kind = "" -%}
     {%- if p.url contains "/spec/" -%}
       {%- assign kind = "Spec" -%}
+    {%- elsif p.url contains "/cdkr/" -%}
+      {%- assign kind = "Research" -%}
     {%- elsif p.url contains "/guides/" -%}
       {%- assign kind = "Guide" -%}
     {%- elsif p.url contains "/vocab/" or p.url contains "/ns/" or p.url == "/ric-baseline.html" or p.url == "/learn.html" -%}

@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to v0.0.160. In development; not yet released for use.
+description: What OpenRiC Workspace does today, area by area, as released up to v0.0.187. In development; not yet released for use.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.160 of 16 November 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.187 of 14 December 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -73,9 +73,12 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 ## Discovery and search
 
 - A public catalogue that needs no sign-in, with full-text search and facets, pages for every kind of entity, and the relationship graph around each in 2D or 3D, also given as a list for screen readers and keyboards.
+- Contextual lenses, the first implementation of the [CDKR framework](/cdkr/): a saved question that starts from chosen entities, follows chosen relations up to three steps, and counts only the relations its maker allows. The result shows as a graph or a table, says what each relation rests on, and holds only what its reader may see. A lens is private, shared with the institution, or public. Experimental: off until an installation names the module. Maps, timelines, inventories and citing a frozen result are not built.
 - A search that finds nothing shows the closest titles, said to be close matches, and a search may be a regular expression, under a time limit; both see only what the words would.
 - Staff search with saved searches and statistics.
 - An assistant in the catalogue that answers from published records only and cites them, and one for staff over what they may read and the help guides (AI, off until switched on). It refuses questions that try to change it, and the public one has a daily limit the institution sets.
+- A graph explorer over what is published, usable by keyboard alone, whose names link to their pages and which says when nothing answers a question.
+- Search totals and facets count only what the reader may read.
 - Usage statistics that keep no visitor's address.
 - Access requests for restricted material, and email delivery that stops writing to addresses that bounced.
 
@@ -117,6 +120,8 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 ## Security and operations
 
 - Roles and permissions per entity, where a denial wins, and accounts that never act on another institution's records.
+- A Content-Security-Policy on every page, a security.txt, outbound calls to public addresses only, and crafted archives and XML refused.
+- A Theme menu on every page: automatic, light or dark.
 - A test that tries every address naming an object as another institution's administrator and as an account with no role, run on every build.
 - A deployment check of the configuration before every release, and a deploy that refuses a release unless every CI job passed on its exact commit and its tag is signed.
 - Every outside program (converters, format identification, text extraction) run under limits of time, memory and file size, and on a server without outside network.
@@ -130,4 +135,4 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 
 ## What it does not do yet
 
-V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, adversarial security tests and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.
+V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.

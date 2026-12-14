@@ -7,7 +7,7 @@ summary: Short definitions of the terms used across OpenRiC - RiC, RiC-CM, RiC-O
 
 **RiC** - Records in Contexts; the ICA's model replacing ISAD(G), ISAAR(CPF), ISDF, ISDIAH.
 
-**RiC-CM** - the RiC *Conceptual Model* (entities + relations). OpenRiC targets **1.0**.
+**RiC-CM** - the RiC *Conceptual Model* (entities + relations). OpenRiC targets **1.0.1**.
 
 **RiC-O** - the RiC *Ontology*; RiC-CM in OWL/RDF. OpenRiC is **RiC-O 1.1**-conformant.
 
@@ -40,6 +40,10 @@ summary: Short definitions of the terms used across OpenRiC - RiC, RiC-CM, RiC-O
 **SHACL** - the shape language used to validate published RiC graphs; in the [Governance profile](/spec/profiles/governance.html) it's a merge gate.
 
 **Instantiation vs Record** - the *content* is the Record; each *carrier* is an Instantiation. A scan is not a new record - it's another Instantiation.
+
+**CDKR** - Contextual Discovery and Knowledge Representation; a [research proposal](/cdkr/) built on RiC. It is not part of the OpenRiC specification and not an ICA standard.
+
+**Contextual Lens** - the central idea of CDKR: a saved question that says where to start, which relations to follow and how far. It selects records; it does not move or change them. See [Contextual lenses](/help/contextual-lenses/).
 
 **JSON-LD / Turtle / RDF-XML** - the interchangeable serialisations RiC data is exported in; they round-trip.
 
