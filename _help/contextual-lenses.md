@@ -12,7 +12,7 @@ The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the
 ## Try one
 
 1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in the Workspace. No account is needed. You also reach them from **Contextual lenses (CDKR)** on the catalogue's home page, or by searching for a word in a lens's title, such as "choral". The demonstration is put back every night, so the list can change or be empty.
-2. Choose a lens. It shows its result as a graph, or as a table that a screen reader can follow.
+2. Choose a lens. It shows its result as a graph, as a table that a screen reader can follow, or as an inventory of the records it selected, to read or print.
 3. In the table, read the last column. It says what each relation rests on: documented or inferred, accepted or disputed, with its source where one was recorded.
 
 A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Making one needs an account; a Workspace that has lenses switched on carries the full guide in its own Help Center.
@@ -32,7 +32,7 @@ A frozen result copies no description. If something in it is closed to you later
 
 ## What is not there yet
 
-Results cannot yet be shown as a map, a timeline or an inventory, or exchanged between systems. The terms for describing a lens are still to be agreed in [openric/spec#84](https://github.com/openric/spec/issues/84). Nobody has tested yet whether lenses help researchers more than a good saved search.
+Results cannot yet be shown as a map or a timeline, or exchanged between systems. The terms for describing a lens are still to be agreed in [openric/spec#84](https://github.com/openric/spec/issues/84). Nobody has tested yet whether lenses help researchers more than a good saved search.
 
 ## Next
 
