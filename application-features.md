@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to v0.0.192. In development; not yet released for use.
+description: What OpenRiC Workspace does today, area by area, as released up to v0.0.193. In development; not yet released for use.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.192 of 14 December 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.193 of 14 December 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -54,6 +54,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - Accessions after the CAAIS profile: intake, checklists, appraisal, valuation, containers, rights and deaccessions, each accession exported as an activity with its donor taking part.
 - Donor agreements with their rights, restrictions, reminders and documents.
 - Provenance and custody history, each step an activity affecting the record.
+- Condition reports on a unit of description or one of its carriers: who examined it and when, its condition, the damage found and where, the treatment advised, photographs, and the date of the next check; earlier reports are kept, and a list shows what is due for a check and what is at risk. For staff only, never public or exported.
 - Workflows and tasks: steps, claiming from the pool, assignment, teams by role, queues, service levels with warnings and escalation, and bulk operations.
 - Rights: RightsStatements.org, Creative Commons, copyright status, PREMIS grants, and Local Contexts Traditional Knowledge and Biocultural Labels, shown in the catalogue and carried in every export.
 - Embargoes on records and their files, with exceptions, warnings before they end and review dates.
