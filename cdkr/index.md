@@ -19,7 +19,7 @@ If you work with arrangement and description and would rather not start with the
 ## A lens in two minutes
 
 <div>
-<video controls preload="none" playsinline width="1280" height="720" poster="/assets/video/openric-lenses.png" style="width: 100%; max-width: 48rem; height: auto" aria-label="Contextual lenses in the OpenRiC Workspace, 1 minute 52 seconds, with captions on screen">
+<video controls preload="none" playsinline width="1280" height="720" poster="/assets/video/openric-lenses.png" style="width: 100%; max-width: 48rem; height: auto" aria-label="Contextual lenses in the OpenRiC Workspace, 2 minutes, with captions on screen">
 <source src="/assets/video/openric-lenses.mp4" type="video/mp4">
 <a href="/assets/video/openric-lenses.mp4">Watch the video (MP4, 3 MB)</a>
 </video>
@@ -28,6 +28,7 @@ If you work with arrangement and description and would rather not start with the
 Who led a choral society, under which rules, and what did it leave behind? The video asks the question of a fictional society in [OpenRiC Workspace](https://workspace.openric.org/discover/lenses), the first partial implementation. It shows that a lens can be built, not that it helps researchers: that is still to be tested.
 
 <details markdown="0"><summary>Read what the video says</summary>
+<p>CDKR, new in the OpenRiC Workspace. Search by thinking outside the box. The box holds the records. The answer is in what connects them.</p>
 <p>Who led this choral society, under which rules, and what did it leave behind? Every archivist gets questions like this. A search box cannot answer them, because the answer is not in one record. It lies in the relations between them.</p>
 <p>So the OpenRiC Workspace now has lenses. You say where to start and which relations to follow, and you keep the question as well as the answer.</p>
 <p>I begin with governance, which fills in most of the form. I give the lens a title, look for the Riverside Choral Society by name, and start from the society itself. I could start from several things at once.</p>
