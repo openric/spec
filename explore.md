@@ -44,9 +44,9 @@ Read-only. Nothing here can change the data.
 
 All three are synthetic demonstration records.
 
-## Archivist workspace - planned
+## Archivist workspace
 
-Describing, arranging, reviewing and publishing records will happen in [OpenRiC Workspace](/application/), an application in development. It does not exist yet. Until it does, archivists can try modelling with the [modelling wizard](/wizard/), which shows the RiC requests a description would produce without saving anything to the public service.
+Describing, arranging, reviewing and publishing records happen in [OpenRiC Workspace](/application/), released as version 1.0.0 and running as a demonstration at [workspace.openric.org](https://workspace.openric.org/discover). Archivists can also try modelling with the [modelling wizard](/wizard/), which shows the RiC requests a description would produce without saving anything to the public service.
 
 ## Developer tools
 
