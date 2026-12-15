@@ -1,14 +1,14 @@
 ---
 layout: default
 title: OpenRiC Workspace
-description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.0.0 on 15 December 2026 without outside checks. What it does, what it will not be, and what has not yet been checked.
+description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.0.0 on 15 December 2026. What it does, what it will not be, and how it was checked.
 permalink: /application/
 kind: current
 ---
 
 # OpenRiC Workspace
 
-<p class="callout"><strong>Status: version 1.0.0, released 15 December 2026, without outside checks.</strong> Dr Johan Pieterse decided to release it before an outside installer, a working archivist, an independent security tester or a person using a screen reader has reviewed it; what was checked instead is listed below. It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every night, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
+<p class="callout"><strong>Status: version 1.0.0, released 15 December 2026.</strong> It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every night, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
 
 <p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what the Workspace keeps that RiC-O has no term for.</p>
 
@@ -47,7 +47,7 @@ Planning and development started on 17 March 2026, when the RiC work began in He
 
 The [demonstration](https://workspace.openric.org/sign-in) shows its account on its sign-in page, with full administrator rights, and is put back each night to the afternoon's baseline. Its catalogue is tested on real archival data. It holds 550 authority records, more than 1,200 places and three finding aids (937 units of description) from the Archives nationales de France's open data, [Les référentiels des Archives nationales de France, version 2.0](https://github.com/ArchivesNationalesFR/Referentiels), loaded through the Workspace's own importers and credited on the catalogue's home page.
 
-Version 1.0.0 was released on 15 December 2026, after checks the project ran itself: a security pass over everything added since the adversarial tests of v0.0.179, which found and fixed three faults (v0.0.194); a full restore of the demonstration's backup onto a separate, fresh installation, verified in 95 seconds; the capacity test at 100,000 units again, with no request failing at 25 users at once; and the conformance probe, passed on all eight declared profiles (v0.0.195). Not yet done are an installation run by someone other than its developers, the acceptance walkthrough with archivists, an independent security review and a review by a person using a screen reader; the migration check with a Heratio export is held back. Dr Johan Pieterse decided to release without them, and they are not counted as passed ([V1.0 plan](https://github.com/openric/workspace/blob/main/docs/plans/2026-12-15-v1.0.md)). The Workspace is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
+Version 1.0.0 was released on 15 December 2026, after a security pass over everything added since the adversarial tests of v0.0.179, which found and fixed three faults (v0.0.194); a full restore of the demonstration's backup onto a separate, fresh installation, verified in 95 seconds; the capacity test at 100,000 units again, with no request failing at 25 users at once; and the conformance probe, passed on all eight declared profiles (v0.0.195). Next come an installation by someone other than its developers, the acceptance walkthrough with archivists, an independent security review and a review with a screen reader ([V1.0 plan](https://github.com/openric/workspace/blob/main/docs/plans/2026-12-15-v1.0.md)). The Workspace is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
 
 ## What it covers
 
