@@ -1,15 +1,15 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-15T23:34:20Z",
+  "run_at": "2026-12-16T14:44:29Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.theahg.co.za/api/ric/v1",
-  "probe_revision": "24f5a96",
+  "probe_revision": "13a040c",
   "read_only": true,
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:25:49Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:35:58Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "authority-context"
@@ -23,7 +23,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -118,8 +118,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:24:33Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:34:42Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "core-discovery"
@@ -133,7 +133,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -318,8 +318,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:30:18Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:40:28Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "digital-object-linkage"
@@ -333,7 +333,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -413,8 +413,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:32:51Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:43:01Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "export-only"
@@ -428,7 +428,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -563,8 +563,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:29:05Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:39:15Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "graph-traversal"
@@ -578,7 +578,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -663,8 +663,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:27:43Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:37:53Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "provenance-event"
@@ -672,13 +672,13 @@
       "writes_attempted": false,
       "verdict": "fail",
       "counts": {
-        "pass": 6,
-        "fail": 4,
+        "pass": 9,
+        "fail": 1,
         "skip": 1
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -745,18 +745,18 @@
           "http": "n=25"
         },
         {
-          "status": "FAIL",
-          "check": "production: results, participant, DateRange (§6.2) - e.g. 910375 ",
+          "status": "PASS",
+          "check": "production: results, participant, DateRange (§6.2)",
           "http": "n=25"
         },
         {
-          "status": "FAIL",
-          "check": "accumulation: results and DateRange (§6.3) - e.g. 910441 ",
+          "status": "PASS",
+          "check": "accumulation: results and DateRange (§6.3)",
           "http": "n=25"
         },
         {
-          "status": "FAIL",
-          "check": "every activity has a DateRange (§6.4) - e.g. 910375 ",
+          "status": "PASS",
+          "check": "every activity has a DateRange (§6.4)",
           "http": "n=25"
         },
         {
@@ -778,8 +778,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:31:27Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:41:36Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "round-trip-editing"
@@ -793,7 +793,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
@@ -858,8 +858,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-15T23:34:20Z",
-      "probe_revision": "24f5a96",
+      "run_at": "2026-12-16T14:44:29Z",
+      "probe_revision": "13a040c",
       "base": "https://ric.theahg.co.za/api/ric/v1",
       "profiles": [
         "sparql-access"
@@ -873,7 +873,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.24",
+        "version": "0.18.28",
         "spec_version": "0.61.13",
         "declared": [
           {
