@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to version 1.0.2.
+description: What OpenRiC Workspace does today, area by area, as released up to version 1.0.3.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>Version 1.0.2, released 15 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.0.2, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.0.3, released 16 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.0.3, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -134,7 +134,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - The public catalogue's lists decided and paged in the database, tested at 100,000 units of description.
 - An install on Ubuntu 24.04 from the git clone in one command, and an install in Docker beside PostgreSQL 16 with pgvector.
 - A backup of the database, the OCFL store, the audit signing key, `.env` and the branding with their digests, and a restore that fails unless the audit chain, the object store and every file's digest verify and the counts match; the restore drill passed on 9 November 2026, and CI builds, starts and backs up the Docker install on every release.
-- A public demonstration that shows its account on the sign-in page, keeps the account from being changed, and is put back each night to the afternoon's baseline.
+- A public demonstration that shows its account on the sign-in page, keeps the account from being changed, and is put back every second Sunday to a fixed baseline.
 
 ## What it does not do yet
 
