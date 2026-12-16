@@ -19,7 +19,7 @@ This page explains what's where, how they talk to each other, and what the bound
 | **[openric.org](https://openric.org)** | Specification, schemas, fixtures, validator | Jekyll site (`github.com/openric/spec`) | CC-BY 4.0 |
 | **[viewer.openric.org](https://viewer.openric.org)** | 2D/3D graph viewer demo | `@openric/viewer` npm package (`github.com/openric/viewer`) | AGPL-3.0 |
 | **[capture.openric.org](https://capture.openric.org)** | Browser-based data-entry client | Pure HTML/JS (`github.com/openric/capture`) | AGPL-3.0 |
-| **[ric.theahg.co.za/api/ric/v1](https://ric.theahg.co.za/api/ric/v1/health)** | Reference API endpoint | Laravel 12, with its own copies of the Heratio packages it uses (`github.com/openric/service`) | AGPL-3.0 |
+| **[ric.theahg.co.za/api/ric/v1](https://ric.theahg.co.za/api/ric/v1/health)** | Reference API endpoint | Laravel 13, with its own copies of the Heratio packages it uses (`github.com/openric/service`) | AGPL-3.0 |
 
 Plus one supporting deployment:
 
@@ -96,7 +96,7 @@ The server URL and the last 20 captures are kept in `localStorage`, which is use
 
 ### ric.theahg.co.za - reference API
 
-Laravel 12 app ([openric/service](https://github.com/openric/service)). It carries its own copies of the Heratio packages it uses (`ahg-ric`, `ahg-api`, `ahg-core`) in `packages/`. A fix made in Heratio does not reach the reference API until it is copied across, and a fix made here does not reach Heratio; the [drift log](drift-log.html) records where the two differ.
+Laravel 13 app ([openric/service](https://github.com/openric/service)). It carries its own copies of the Heratio packages it uses (`ahg-ric`, `ahg-api`, `ahg-core`) in `packages/`. A fix made in Heratio does not reach the reference API until it is copied across, and a fix made here does not reach Heratio; the [drift log](drift-log.html) records where the two differ.
 
 nginx vhost serves:
 
@@ -104,7 +104,7 @@ nginx vhost serves:
 - `/api/ric/v1/*` → Laravel (front-controller routing)
 - back-compat 301s for retired Flask-era paths
 
-Shared MySQL with Heratio, reset nightly from a demonstration snapshot. A database of its own is planned work ([known issue K-9](spec/known-issues.html)).
+Its own MySQL database since 16 December 2026, holding demonstration data; it no longer reads Heratio's database ([known issue K-9](spec/known-issues.html), resolved).
 
 ### heratio.theahg.co.za - operational platform + API client
 
