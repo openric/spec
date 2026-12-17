@@ -4,7 +4,7 @@
   "audience": "Civil registration, parish & institutional registers, minute books, ships' logs",
   "intro": "A register is one bound book full of many entries — baptisms, minutes, log days. The entries aren't separate records floating free; they're components of the volume. This scenario branches on single-volume vs a run of volumes, models the entries as Record Parts, and attaches the creating body.",
   "question": "Is a register volume a Record, and each entry a Record Part? Who is the creator?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -71,7 +71,7 @@
     "verdict": "Volume, entries and creator — one connected book.",
     "summary": "The volume is a Record (or the run a Record Set); the entries you care about are Record Parts with their own dates and named people; and the creating body is a reusable Corporate-Body Agent. The register stops being an opaque book and becomes searchable down to the entry.",
     "links": [
-      { "label": "Record Part (RiC-E05) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E05" },
+      { "label": "Record Part (RiC-E05) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E05" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

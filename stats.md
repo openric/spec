@@ -56,7 +56,7 @@ sitemap: false
 
 <script>
 (function () {
-  var API = "https://ric.theahg.co.za/api/ric/v1/stats";
+  var API = "https://ric.openric.org/api/ric/v1/stats";
   var KEY = "openric_stats_token";
   var days = 30;
 

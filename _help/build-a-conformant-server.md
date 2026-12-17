@@ -25,7 +25,7 @@ BASE=https://your-host/api/ric/v1 ./conformance/probe.sh
 KEY=<write-key> BASE=https://your-host/api/ric/v1 ./conformance/probe.sh   # + write surface
 ```
 
-There's also a Python validator (`validator/`) that checks fixtures against the schemas, and an [API Explorer / OpenAPI](https://ric.theahg.co.za/api/ric/v1/docs) you can diff your server against.
+There's also a Python validator (`validator/`) that checks fixtures against the schemas, and an [API Explorer / OpenAPI](https://ric.openric.org/api/ric/v1/docs) you can diff your server against.
 
 ## Reference implementation
 

@@ -10,7 +10,7 @@ title: OpenRiC - API client guide
     <p class="hero-lede">Every OpenRiC-conformant server exposes the same <code>/api/ric/v1/*</code> surface. This guide shows how to call it from <code>curl</code>, JavaScript, Python, and PHP - enough to build your own capture tool, viewer, analytics pipeline, or integration.</p>
     <div class="hero-cta">
       <a class="btn-primary" href="../spec/viewing-api.html">Full endpoint reference</a>
-      <a class="btn-ghost" href="https://ric.theahg.co.za/api/ric/v1/openapi.json">OpenAPI JSON</a>
+      <a class="btn-ghost" href="https://ric.openric.org/api/ric/v1/openapi.json">OpenAPI JSON</a>
     </div>
   </div>
 </div>
@@ -20,7 +20,7 @@ title: OpenRiC - API client guide
 Every example uses the reference deployment:
 
 ```
-https://ric.theahg.co.za/api/ric/v1
+https://ric.openric.org/api/ric/v1
 ```
 
 Substitute your own server's base for production. All endpoints below hang off that root.
@@ -28,7 +28,7 @@ Substitute your own server's base for production. All endpoints below hang off t
 ## Quick sanity check - `/health`
 
 ```bash
-curl https://ric.theahg.co.za/api/ric/v1/health
+curl https://ric.openric.org/api/ric/v1/health
 # {"status":"ok","service":"RIC-O Linked Data API","version":"1.0"}
 ```
 
@@ -41,13 +41,13 @@ Reads are wide-open. Browser clients can hit these cross-origin without any auth
 ### Fetch a single record
 
 ```bash
-curl https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat
+curl https://ric.openric.org/api/ric/v1/records/egyptian-boat
 ```
 
 ### List records, paginate
 
 ```bash
-curl "https://ric.theahg.co.za/api/ric/v1/records?page=1&per_page=10"
+curl "https://ric.openric.org/api/ric/v1/records?page=1&per_page=10"
 ```
 
 List endpoints follow the `openric:items` / `openric:total` / `openric:next` pattern - see [Viewing API §7](../spec/viewing-api.html#7-pagination).
@@ -55,7 +55,7 @@ List endpoints follow the `openric:items` / `openric:total` / `openric:next` pat
 ### Subgraph - the central endpoint
 
 ```bash
-curl "https://ric.theahg.co.za/api/ric/v1/graph?uri=/informationobject/egyptian-boat&depth=2"
+curl "https://ric.openric.org/api/ric/v1/graph?uri=/informationobject/egyptian-boat&depth=2"
 ```
 
 Returns an `openric:Subgraph` document - `{@type, openric:root, openric:depth, openric:nodes, openric:edges}`. Feed this directly to `@openric/viewer` to render.
@@ -63,13 +63,13 @@ Returns an `openric:Subgraph` document - `{@type, openric:root, openric:depth, o
 ### Search across all entity types
 
 ```bash
-curl "https://ric.theahg.co.za/api/ric/v1/autocomplete?q=egypt&limit=5"
+curl "https://ric.openric.org/api/ric/v1/autocomplete?q=egypt&limit=5"
 ```
 
 ### Vocabulary (type pickers)
 
 ```bash
-curl https://ric.theahg.co.za/api/ric/v1/vocabulary/ric_place_type
+curl https://ric.openric.org/api/ric/v1/vocabulary/ric_place_type
 ```
 
 Drives "Place type" dropdowns - always pull it live; don't bundle a stale copy.
@@ -89,7 +89,7 @@ Alternative header names `X-REST-API-Key` and `Authorization: Bearer <key>` SHOU
 ### Create a Place
 
 ```bash
-curl -X POST https://ric.theahg.co.za/api/ric/v1/places \
+curl -X POST https://ric.openric.org/api/ric/v1/places \
   -H "Content-Type: application/json" \
   -H "X-API-Key: $RIC_KEY" \
   -d '{
@@ -106,7 +106,7 @@ curl -X POST https://ric.theahg.co.za/api/ric/v1/places \
 ### Update (PATCH)
 
 ```bash
-curl -X PATCH https://ric.theahg.co.za/api/ric/v1/places/912500 \
+curl -X PATCH https://ric.openric.org/api/ric/v1/places/912500 \
   -H "Content-Type: application/json" \
   -H "X-API-Key: $RIC_KEY" \
   -d '{"description": "UNESCO World Heritage Site."}'
@@ -117,7 +117,7 @@ curl -X PATCH https://ric.theahg.co.za/api/ric/v1/places/912500 \
 ### Delete
 
 ```bash
-curl -X DELETE https://ric.theahg.co.za/api/ric/v1/places/912500 \
+curl -X DELETE https://ric.openric.org/api/ric/v1/places/912500 \
   -H "X-API-Key: $RIC_KEY"
 # 200 OK
 # {"success":true,"id":912500}
@@ -126,7 +126,7 @@ curl -X DELETE https://ric.theahg.co.za/api/ric/v1/places/912500 \
 ### Create a relation
 
 ```bash
-curl -X POST https://ric.theahg.co.za/api/ric/v1/relations \
+curl -X POST https://ric.openric.org/api/ric/v1/relations \
   -H "Content-Type: application/json" \
   -H "X-API-Key: $RIC_KEY" \
   -d '{
@@ -166,7 +166,7 @@ Common status codes:
 ### JavaScript / browser
 
 ```js
-const API = 'https://ric.theahg.co.za/api/ric/v1';
+const API = 'https://ric.openric.org/api/ric/v1';
 const key = 'YOUR_KEY';
 
 async function createPlace(data) {
@@ -188,7 +188,7 @@ console.log(place.slug);
 ```python
 import requests
 
-API = 'https://ric.theahg.co.za/api/ric/v1'
+API = 'https://ric.openric.org/api/ric/v1'
 KEY = 'YOUR_KEY'
 HEADERS = {'X-API-Key': KEY}
 
@@ -210,7 +210,7 @@ print(place['slug'])
 ```php
 use Illuminate\Support\Facades\Http;
 
-$api = 'https://ric.theahg.co.za/api/ric/v1';
+$api = 'https://ric.openric.org/api/ric/v1';
 $key = env('RIC_API_KEY');
 
 $client = Http::withHeaders(['X-API-Key' => $key])->acceptJson();
@@ -231,7 +231,7 @@ $place = $client->asJson()->post("$api/places", [
 
 ```bash
 export RIC_KEY="..."
-curl -s "https://ric.theahg.co.za/api/ric/v1/places?per_page=1" | jq '."openric:total"'
+curl -s "https://ric.openric.org/api/ric/v1/places?per_page=1" | jq '."openric:total"'
 ```
 
 ## Rate limits

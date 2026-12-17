@@ -22,9 +22,9 @@ A client that wants RiC-O 1.1 alone, with no `openricx:` term, asks for the `ric
 ## The vocabulary endpoints
 
 ```bash
-curl -s "https://ric.theahg.co.za/api/ric/v1/vocabulary"
-curl -s "https://ric.theahg.co.za/api/ric/v1/vocabulary/ric_relation_type"
-curl -s "https://ric.theahg.co.za/api/ric/v1/relation-types"
+curl -s "https://ric.openric.org/api/ric/v1/vocabulary"
+curl -s "https://ric.openric.org/api/ric/v1/vocabulary/ric_relation_type"
+curl -s "https://ric.openric.org/api/ric/v1/relation-types"
 ```
 
 `relation-types` lists every relation code a server accepts (with domain/range metadata) - the source of truth for what you can put in a relation's `relation_type`.

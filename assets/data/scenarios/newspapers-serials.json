@@ -4,7 +4,7 @@
   "audience": "Newspaper libraries, periodical & serial collections",
   "intro": "A serial nests cleanly in RiC: the title is an aggregation of issues, and each issue is made of articles. This scenario branches on a single issue vs the whole run, models articles as Record Parts, and attaches the publisher.",
   "question": "Is a newspaper title a Record Set, each issue a Record, and each article a Record Part?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -71,7 +71,7 @@
     "verdict": "Title, issues, articles and publisher — one serial graph.",
     "summary": "The title is a Record Set; each issue a Record; notable articles are Record Parts; the publisher a reusable Agent. The serial is navigable top-to-bottom and findable by article author and subject — not just by reel or bound volume.",
     "links": [
-      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E03" },
+      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E03" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

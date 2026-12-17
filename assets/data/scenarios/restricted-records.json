@@ -4,7 +4,7 @@
   "audience": "Access officers, archives holding personal, medical, legal or embargoed material",
   "intro": "Access restrictions are usually stored as a status on the record - closed until 2049, or a tick marked confidential. That works until somebody asks why it is closed, under what authority, who may open it, or which other holdings the same instrument affects. This scenario models the restriction as a Rule in its own right, linked to what it governs.",
   "question": "A case file is closed for 75 years. Is that a property of the record, or an entity of its own?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "file",
@@ -67,7 +67,7 @@
     "verdict": "A restriction you can cite, share, and expire.",
     "summary": "The register is a Record. The closure is a Rule with its own identity, linked from all twelve registers it governs rather than copied twelve times. The fact that the material contains personal data sits on the records themselves, so it survives the restriction lapsing. The opening date hangs off this record's application of the Rule, computed from its own last entry. You can now answer what is closed, why, under what authority, until when, and what else the same instrument affects - none of which a closed-until field can tell you.",
     "links": [
-      { "label": "Rule (RiC-E16) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E16" },
+      { "label": "Rule (RiC-E16) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E16" },
       { "label": "Records under a mandate - the companion scenario", "href": "https://openric.org/wizard/?scenario=records-and-mandates" },
       { "label": "The containsPersonalData proposal to ICA-EGAD", "href": "https://github.com/openric/spec/tree/main/docs/upstream-proposals" }
     ]

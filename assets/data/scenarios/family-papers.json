@@ -4,7 +4,7 @@
   "audience": "Personal & family archives, genealogy collections",
   "intro": "Family papers let RiC show off its agent model: a Family is a first-class Agent, its members are People, and kinship is explicit relations between them. This scenario branches on one person's papers vs a whole family's, then wires up the family and a parent–child link.",
   "question": "How do I model a family as a creator, and capture who is related to whom?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -62,7 +62,7 @@
     "verdict": "Family, members and kinship — a real agent network.",
     "summary": "The papers are a Record Set created by a Person or a Family (a first-class Agent); members are People; and kinship (is_child_of, has_family_member) is explicit. Family papers become a navigable network of people and the records they left — RiC's agent model at its most useful.",
     "links": [
-      { "label": "Family (RiC-E10) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E10" },
+      { "label": "Family (RiC-E10) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E10" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

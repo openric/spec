@@ -31,7 +31,7 @@ They are easy to confuse, and they are different things made by different people
 | Standard | Version | What it is | How OpenRiC uses it |
 |---|---|---|---|
 | **RiC-FAD** | 1.0 | Foundational principles for archival description | Assumed. OpenRiC does not restate it. |
-| **RiC-CM** | 1.0.1 | The conceptual model - entities, attributes, relations | The normative conceptual model, and the vocabulary OpenRiC's user-facing labels map back to. The [RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/1.0.1) presents 1.0.1 from reference service v0.18.12 (27 November 2026); see [what 1.0.1 changed](#ric-cm-101-what-changed) below. |
+| **RiC-CM** | 1.0.1 | The conceptual model - entities, attributes, relations | The normative conceptual model, and the vocabulary OpenRiC's user-facing labels map back to. The [RiC-CM navigator](https://ric.openric.org/reference/ric-cm/1.0.1) presents 1.0.1 from reference service v0.18.12 (27 November 2026); see [what 1.0.1 changed](#ric-cm-101-what-changed) below. |
 | **RiC-O** | 1.1 | The OWL ontology - the normative RDF implementation target | **The normative target.** Every IRI OpenRiC emits is a RiC-O 1.1 term, or an [`openricx:`](/ns/ext/v1.html) term where RiC-O 1.1 has no equivalent. |
 | **RiC-AG** | 0.1 | Application guidelines, including crosswalks from the four legacy ICA standards | The upstream authority for the ISAD(G) / ISAAR(CPF) / ISDF / ISDIAH crosswalk. [`spec/mapping.md` §1.2](/spec/mapping.html) defers to it where the two agree. |
 

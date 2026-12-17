@@ -19,7 +19,7 @@ This page explains what's where, how they talk to each other, and what the bound
 | **[openric.org](https://openric.org)** | Specification, schemas, fixtures, validator | Jekyll site (`github.com/openric/spec`) | CC-BY 4.0 |
 | **[viewer.openric.org](https://viewer.openric.org)** | 2D/3D graph viewer demo | `@openric/viewer` npm package (`github.com/openric/viewer`) | AGPL-3.0 |
 | **[capture.openric.org](https://capture.openric.org)** | Browser-based data-entry client | Pure HTML/JS (`github.com/openric/capture`) | AGPL-3.0 |
-| **[ric.theahg.co.za/api/ric/v1](https://ric.theahg.co.za/api/ric/v1/health)** | Reference API endpoint | Laravel 13, with its own copies of the Heratio packages it uses (`github.com/openric/service`) | AGPL-3.0 |
+| **[ric.openric.org/api/ric/v1](https://ric.openric.org/api/ric/v1/health)** | Reference API endpoint | Laravel 13, with its own copies of the Heratio packages it uses (`github.com/openric/service`) | AGPL-3.0 |
 
 Plus one supporting deployment:
 
@@ -50,7 +50,7 @@ Plus one supporting deployment:
   implemented by:         consumed by:       consumed by:
                │               │                │
                ▼               ▼                ▼
-     ric.theahg.co.za  viewer.openric.org  capture.openric.org
+     ric.openric.org  viewer.openric.org  capture.openric.org
      (ref. deployment) (pure-browser)      (pure-browser)
                │
                │ shares MySQL with
@@ -70,13 +70,13 @@ The two applications share a database but not a process. Heratio writes through 
 
 Static Jekyll site, hosted on GitHub Pages. The base spec documents in `spec/`, JSON Schemas in `schemas/`, SHACL in `shapes/`, fixtures in `fixtures/`, validator CLI in `validator/`, conformance probe in `conformance/`, API explorer in `api-explorer/`. Current tagged release: `v{{ site.data.version.version }}` ({{ site.data.version.release_date }}).
 
-The **[live demo](demo/)** is a single HTML page that fetches `/api/ric/v1/graph` from `ric.theahg.co.za` over HTTPS. No server-side code on `openric.org` - proves the spec site is independent of any implementation.
+The **[live demo](demo/)** is a single HTML page that fetches `/api/ric/v1/graph` from `ric.openric.org` over HTTPS. No server-side code on `openric.org` - proves the spec site is independent of any implementation.
 
 ### viewer.openric.org - graph viewer demo
 
 GitHub Pages from `github.com/openric/viewer` (`docs/` branch). Loads `@openric/viewer` from unpkg CDN (the published npm package). Server picker offers:
 
-1. **Reference API** (`ric.theahg.co.za/api/ric/v1`) - a demonstration dataset.
+1. **Reference API** (`ric.openric.org/api/ric/v1`) - a demonstration dataset.
 2. **Static fixtures** - service-worker intercepts `/api/static-ric/*` requests, serves pre-rendered JSON from the spec's conformance fixture pack. Proves the viewer has no Heratio-specific assumptions.
 3. **Custom URL** - paste any OpenRiC-conformant base URL.
 
@@ -94,7 +94,7 @@ On submit, POSTs to `${server}/{type}`. Type pickers are fetched live from `${se
 
 The server URL and the last 20 captures are kept in `localStorage`, which is useful for checking that writes landed. The key is not.
 
-### ric.theahg.co.za - reference API
+### ric.openric.org - reference API
 
 Laravel 13 app ([openric/service](https://github.com/openric/service)). It carries its own copies of the Heratio packages it uses (`ahg-ric`, `ahg-api`, `ahg-core`) in `packages/`. A fix made in Heratio does not reach the reference API until it is copied across, and a fix made here does not reach Heratio; the [drift log](drift-log.html) records where the two differ.
 
@@ -122,10 +122,10 @@ So Heratio is not a pure HTTP client of the reference service: it keeps an in-pr
 
 | From | To | Over | Auth |
 |---|---|---|---|
-| openric.org/demo | ric.theahg.co.za/api/ric/v1 | HTTPS, CORS open for reads | none (reads only) |
-| viewer.openric.org | ric.theahg.co.za/api/ric/v1 | HTTPS, CORS open for reads | none (reads only) |
+| openric.org/demo | ric.openric.org/api/ric/v1 | HTTPS, CORS open for reads | none (reads only) |
+| viewer.openric.org | ric.openric.org/api/ric/v1 | HTTPS, CORS open for reads | none (reads only) |
 | capture.openric.org | any configured server | HTTPS; writes only from allow-listed origins | `X-API-Key` from `sessionStorage` |
-| heratio.theahg.co.za (graph reads) | ric.theahg.co.za/api/ric/v1 | HTTPS | none (reads only) |
+| heratio.theahg.co.za (graph reads) | ric.openric.org/api/ric/v1 | HTTPS | none (reads only) |
 | heratio.theahg.co.za admin writes | Heratio's own `/api/ric/v1/*` routes | in-process, admin session | Heratio login |
 | Heratio DB | RiC service DB | **shared MySQL** | DB user credentials in both apps' `.env` |
 

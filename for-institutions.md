@@ -60,11 +60,11 @@ The spec defines **{{ site.data.profiles | size }} named profiles** - {{ site.da
 | Component | What it is | Status |
 |---|---|---|
 | **Specification** (v{{ site.data.version.version }}) | The base documents, {{ site.data.inventory.schemas }} JSON Schemas, SHACL shapes, {{ site.data.inventory.fixtures }}-case fixture pack | Tagged release, under [openric.org](/spec/) |
-| **Reference API** | Endpoints covering read, write, graph, harvest (OAI-PMH), validation | Live at [ric.theahg.co.za](https://ric.theahg.co.za/api/ric/v1/health) |
+| **Reference API** | Endpoints covering read, write, graph, harvest (OAI-PMH), validation | Live at [ric.openric.org](https://ric.openric.org/api/ric/v1/health) |
 | **Conformance probe** | Pure bash + jq; points at any server, returns pass/fail across every required endpoint | Live at [/conformance/](/conformance/) |
 | **API Explorer** | Interactive Swagger UI - any reviewer can try every endpoint from a browser | Live at [/api-explorer/](/api-explorer/) |
 | **Viewer + Capture** | Two browser-based client apps written against the contract; so far tested against the reference service only | Live at viewer.openric.org + capture.openric.org |
-| **OAI-PMH endpoint** | Standard OAI-PMH 2.0, so a standard harvester should be able to read it; not yet tested against a named national or thematic aggregator | Live at `ric.theahg.co.za/api/ric/v1/oai` |
+| **OAI-PMH endpoint** | Standard OAI-PMH 2.0, so a standard harvester should be able to read it; not yet tested against a named national or thematic aggregator | Live at `ric.openric.org/api/ric/v1/oai` |
 | **Related platform** | Heratio, a GLAM platform from the same maintainers, can read graph data from the API. It still writes through its own copy of the RiC routes on a shared database, so it is not independent proof that the API alone is enough for production. | Live at heratio.theahg.co.za |
 
 ---

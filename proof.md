@@ -13,7 +13,7 @@ kind: current
       OpenRiC is a contract. This page is the evidence that the contract works - a live reference implementation, concrete ISAD(G)&nbsp;→&nbsp;RiC-O mappings, and end-to-end use cases you can follow with <code>curl</code>. Example data is labelled with what kind of evidence it is.
     </p>
     <div class="hero-cta">
-      <a class="btn-primary" href="https://ric.theahg.co.za/api/ric/v1/">Live service root ↗</a>
+      <a class="btn-primary" href="https://ric.openric.org/api/ric/v1/">Live service root ↗</a>
       <a class="btn-ghost" href="{{ '/demo/browse/' | relative_url }}">Browse all records</a>
       <a class="btn-ghost" href="{{ '/api-explorer/' | relative_url }}">Open API Explorer</a>
     </div>
@@ -22,7 +22,7 @@ kind: current
 
 ## Reference implementation
 
-The OpenRiC reference API at <code><a href="https://ric.theahg.co.za/api/ric/v1/">ric.theahg.co.za</a></code> runs on the database of Heratio, the archival platform of The Archive and Heritage Digital Commons Group. Much of what it holds is demonstration material rather than an institution's holdings; the examples on this page say which is which.
+The OpenRiC reference API at <code><a href="https://ric.openric.org/api/ric/v1/">ric.openric.org</a></code> runs on the database of Heratio, the archival platform of The Archive and Heritage Digital Commons Group. Much of what it holds is demonstration material rather than an institution's holdings; the examples on this page say which is which.
 
 How many records, agents, places and other entities it holds right now is on the [current status]({{ '/status/' | relative_url }}) page, read live from the service each time you open it. This page does not repeat the figures, because typed-in counts go out of date.
 
@@ -76,8 +76,8 @@ The list endpoints - <code>/records</code>, <code>/agents</code>, <code>/reposit
   <div class="num">3</div>
   <div>
     <h4>Publishing - JSON-LD over HTTP</h4>
-    <p>The record is live at <a href="https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat"><code>/api/ric/v1/records/egyptian-boat</code></a>, content-negotiated, with an embedded <code>rico:hasOrHadHolder</code> link to its holding repository and a stable <code>@id</code> anyone can follow.</p>
-<pre><code>curl https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat</code></pre>
+    <p>The record is live at <a href="https://ric.openric.org/api/ric/v1/records/egyptian-boat"><code>/api/ric/v1/records/egyptian-boat</code></a>, content-negotiated, with an embedded <code>rico:hasOrHadHolder</code> link to its holding repository and a stable <code>@id</code> anyone can follow.</p>
+<pre><code>curl https://ric.openric.org/api/ric/v1/records/egyptian-boat</code></pre>
   </div>
 </div>
 
@@ -86,7 +86,7 @@ The list endpoints - <code>/records</code>, <code>/agents</code>, <code>/reposit
   <div>
     <h4>Graph traversal</h4>
     <p>A third-party viewer calls <code>/graph?uri=...&depth=2</code> and receives a normalized Subgraph envelope - nodes, edges, canonical <code>rico:*</code> predicates on every edge. The specification requires this shape from every conformant server; so far only the reference service implements graph traversal, so that has not yet been shown on a second one.</p>
-<pre><code>curl "https://ric.theahg.co.za/api/ric/v1/graph?uri=https://ric.theahg.co.za/informationobject/egyptian-boat&amp;depth=2"</code></pre>
+<pre><code>curl "https://ric.openric.org/api/ric/v1/graph?uri=https://w3id.org/openric/informationobject/egyptian-boat&amp;depth=2"</code></pre>
   </div>
 </div>
 
@@ -95,7 +95,7 @@ The list endpoints - <code>/records</code>, <code>/agents</code>, <code>/reposit
   <div>
     <h4>Validation - SHACL</h4>
     <p>A validator (for example <code>openric-validate</code>, shipped in the spec repo) runs the published JSON-LD against the spec's SHACL shapes. Shapes catch missing identifiers, dangling references, and wrong cardinalities before they reach downstream consumers.</p>
-<pre><code>openric-validate --record https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat</code></pre>
+<pre><code>openric-validate --record https://ric.openric.org/api/ric/v1/records/egyptian-boat</code></pre>
   </div>
 </div>
 
@@ -104,7 +104,7 @@ The list endpoints - <code>/records</code>, <code>/agents</code>, <code>/reposit
   <div>
     <h4>Harvesting - OAI-PMH</h4>
     <p>An aggregator (think Europeana, DPLA, a national portal) harvests the record via OAI-PMH <code>/oai</code>, with metadata prefixes <code>oai_dc</code> and <code>rico_ld</code>. No bespoke integration - it is the same verb set every OpenRiC server speaks.</p>
-<pre><code>curl "https://ric.theahg.co.za/api/ric/v1/oai?verb=ListRecords&amp;metadataPrefix=rico_ld"</code></pre>
+<pre><code>curl "https://ric.openric.org/api/ric/v1/oai?verb=ListRecords&amp;metadataPrefix=rico_ld"</code></pre>
   </div>
 </div>
 
@@ -112,7 +112,7 @@ The list endpoints - <code>/records</code>, <code>/agents</code>, <code>/reposit
   <div class="num">7</div>
   <div>
     <h4>Embedding</h4>
-    <p>A research institution drops the viewer component into their own portal and points it at <code>ric.theahg.co.za</code> - or at their own conformant server. Same embed, different backend; that is the interoperability dividend.</p>
+    <p>A research institution drops the viewer component into their own portal and points it at <code>ric.openric.org</code> - or at their own conformant server. Same embed, different backend; that is the interoperability dividend.</p>
   </div>
 </div>
 
@@ -127,55 +127,55 @@ Each card links to a real JSON-LD document served by the reference API. Open any
     <span class="type">rico:Record</span>
     <h4>Egyptian Boat</h4>
     <p>Identifier <code>BM-125320</code>. Synthetic demonstration record - see the label above.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat"><code>/records/egyptian-boat</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/records/egyptian-boat"><code>/records/egyptian-boat</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Record</span>
     <h4>Gilded dining suite</h4>
     <p>Identifier <code>OPENRIC-DEMO-3D-1</code>. A glTF 3D model attached as an instantiation. The model and the image it was generated from are AI-generated; it depicts no real object.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/records/gilded-dining-suite-ai-generated-3d-model"><code>/records/gilded-dining-suite-ai-generated-3d-model</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/records/gilded-dining-suite-ai-generated-3d-model"><code>/records/gilded-dining-suite-ai-generated-3d-model</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Agent</span>
     <h4>Person agent</h4>
     <p>Minimal <code>rico:Person</code> - name, culture, stable @id. Canonical in <a href="{{ '/fixtures/agent-person-simple/' | relative_url }}">agent-person-simple</a>.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/agents/ludwig-van-beethoven"><code>/agents/ludwig-van-beethoven</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/agents/ludwig-van-beethoven"><code>/agents/ludwig-van-beethoven</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:CorporateBody</span>
     <h4>Meridian Museum of Antiquities</h4>
     <p>ISDIAH repository holding the demonstration record above. Holdings linked via <code>rico:isOrWasHolderOf</code>. A fictional institution.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/repositories/meridian-museum-of-antiquities"><code>/repositories/meridian-museum-of-antiquities</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/repositories/meridian-museum-of-antiquities"><code>/repositories/meridian-museum-of-antiquities</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Place</span>
     <h4>Egypt</h4>
     <p>A place entity; it appears in the Egyptian Boat record's graph.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/places"><code>/places</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/places"><code>/places</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Activity</span>
     <h4>Production event</h4>
     <p>Creation event linking a record to its creator agent plus a date range. See <a href="{{ '/fixtures/activity-production/' | relative_url }}">activity-production</a>.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/activities"><code>/activities</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/activities"><code>/activities</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Rule</span>
     <h4>Egyptian Antiquities Law</h4>
     <p>Law 117/1983 - a <code>rico:Rule</code> governing an activity. Demonstrates mandate + legal-context chaining.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/rules"><code>/rules</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/rules"><code>/rules</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">rico:Instantiation</span>
     <h4>TIFF digital object</h4>
     <p>Derivative instantiation of a physical record - MIME, byte count, checksum, IIIF manifest link where present.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/instantiations"><code>/instantiations</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/instantiations"><code>/instantiations</code></a></p>
   </div>
   <div class="entity-card">
     <span class="type">openricx:Function</span>
     <h4>ISDF function</h4>
     <p>Function / activity-context description - used to model why a record was created and by which business process.</p>
-    <p><a href="https://ric.theahg.co.za/api/ric/v1/functions"><code>/functions</code></a></p>
+    <p><a href="https://ric.openric.org/api/ric/v1/functions"><code>/functions</code></a></p>
   </div>
 </div>
 

@@ -1,1 +1,1 @@
-https://ric.theahg.co.za/api/ric/v1/records/kc4x-45tz-em84
+https://ric.openric.org/api/ric/v1/records/kc4x-45tz-em84

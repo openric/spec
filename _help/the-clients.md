@@ -15,7 +15,7 @@ A 2D + 3D graph renderer. Point it at a server, click any node (record, agent, a
 
 A pure-browser data-entry client. Paste a server URL + API key, then create entities and relations directly from the browser. Good for quick authority/instantiation entry without a full admin UI.
 
-## RiC-CM navigator - [ric.theahg.co.za/reference/ric-cm](https://ric.theahg.co.za/reference/ric-cm/)
+## RiC-CM navigator - [ric.openric.org/reference/ric-cm](https://ric.openric.org/reference/ric-cm/)
 
 The conceptual model itself, browsable: every entity, attribute and relation, with **declared vs inherited** clearly separated, and stable, citable, versioned URLs (e.g. `/reference/ric-cm/1.0/entities/RiC-E05`). The reference for "what does this entity actually carry?"
 

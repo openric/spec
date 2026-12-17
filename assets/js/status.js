@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var API = "https://ric.theahg.co.za/api/ric/v1";
+  var API = "https://ric.openric.org/api/ric/v1";
   var HOLDINGS = [
     ["records", "Records"],
     ["agents", "Agents"],

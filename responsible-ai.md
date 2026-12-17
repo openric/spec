@@ -34,6 +34,6 @@ An AI-derived assertion in OpenRiC is not a separate file or a vendor's format. 
 
 ## What is direction, not fact
 
-- The Inferred-Provenance profile is a draft. The reference service at ric.theahg.co.za does not yet emit its markers; the Workspace does.
+- The Inferred-Provenance profile is a draft. The reference service at ric.openric.org does not yet emit its markers; the Workspace does.
 - OpenRiC is maintained by one organisation today. Principle 11's "collectively governed tools" is a direction for it, not a description of it; the [governance](/governance.html) page sets out the roadmap from a single maintainer to more stewards.
 - The statement's other principles (community, equity of access, environmental impact, labour, fiscal responsibility) are mostly about institutional choices that a data specification cannot make. An installation of the Workspace reaches models only through one configured AI gateway, which is where an institution decides which models it uses and where they run.

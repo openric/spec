@@ -27,7 +27,7 @@ That's it. No framework, no build step, no signup, no API key for the public ser
 OpenRiC reads are public. The reference service allows 60 requests a minute per address and answers more with `429 Too Many Requests`; send a `User-Agent` that names your client, because Python's default user agents are currently refused there (see the [drift log](/drift-log.html)). Confirm the reference server is up:
 
 ```bash
-curl -s https://ric.theahg.co.za/api/ric/v1/health | jq
+curl -s https://ric.openric.org/api/ric/v1/health | jq
 ```
 
 You should see `{"status":"ok", ...}`. The service description at `/` names the service's version and the specification version it verifies against.
@@ -35,7 +35,7 @@ You should see `{"status":"ok", ...}`. The service description at `/` names the 
 Now fetch the first place:
 
 ```bash
-curl -s "https://ric.theahg.co.za/api/ric/v1/places?limit=1" | jq '."openric:items"[0]'
+curl -s "https://ric.openric.org/api/ric/v1/places?limit=1" | jq '."openric:items"[0]'
 ```
 
 That's a `rico:Place` in JSON-LD. Every list endpoint takes `?limit=` and `?page=`. Every show endpoint returns full RiC-O serialization. No key needed.
@@ -44,16 +44,16 @@ Other read endpoints to try:
 
 ```bash
 # All agents (persons, corporate bodies, families)
-curl -s "https://ric.theahg.co.za/api/ric/v1/agents?limit=5" | jq
+curl -s "https://ric.openric.org/api/ric/v1/agents?limit=5" | jq
 
 # Subgraph walk - seeds the viewer
-curl -s "https://ric.theahg.co.za/api/ric/v1/graph?uri=https://ric.theahg.co.za/informationobject/egyptian-boat&depth=2" | jq
+curl -s "https://ric.openric.org/api/ric/v1/graph?uri=https://w3id.org/openric/informationobject/egyptian-boat&depth=2" | jq
 
 # Harvester entrypoint (OAI-PMH v2.0, XML)
-curl -s "https://ric.theahg.co.za/api/ric/v1/oai?verb=Identify"
+curl -s "https://ric.openric.org/api/ric/v1/oai?verb=Identify"
 ```
 
-The full catalogue is in the [API Explorer](https://ric.theahg.co.za/api/ric/v1/docs) - `Try it out` works on every endpoint.
+The full catalogue is in the [API Explorer](https://ric.openric.org/api/ric/v1/docs) - `Try it out` works on every endpoint.
 
 ---
 
@@ -155,7 +155,7 @@ BASE=$OPENRIC_BASE bash conformance/probe.sh --profile=core-discovery
 And this checks the public reference service, still read-only:
 
 ```bash
-BASE=https://ric.theahg.co.za/api/ric/v1 bash conformance/probe.sh --profile=core-discovery
+BASE=https://ric.openric.org/api/ric/v1 bash conformance/probe.sh --profile=core-discovery
 ```
 
 You'll get a pass, fail or skip line per check. Exit code 0 means every check for that profile passed. Add `KEY=...` only for a server whose data you may change; it then also runs the write, update and delete cycle. The [status page](/status/) shows the daily read-only run against the reference service.
@@ -183,7 +183,7 @@ Drop two script tags into any HTML page:
 <div id="v" style="width:100%;height:500px;background:#111;"></div>
 <script type="module">
   import { init2D } from '@openric/viewer';
-  const base = 'https://ric.theahg.co.za/api/ric/v1';
+  const base = 'https://ric.openric.org/api/ric/v1';
   const graph = await fetch(`${base}/graph?uri=${base.replace('/api/ric/v1','')}/informationobject/egyptian-boat&depth=2`).then(r=>r.json());
   init2D(document.getElementById('v'), graph, {
     onNodeClick: n => console.log('clicked', n),
@@ -200,14 +200,14 @@ No build step, no framework. Swap `init2D` for `init3D` if you want the 3-dimens
 If you're an OAI harvester (ArchiveSpace, DPLA hub, institutional repository aggregator), point your harvester at:
 
 ```
-https://ric.theahg.co.za/api/ric/v1/oai
+https://ric.openric.org/api/ric/v1/oai
 ```
 
 Supports both `oai_dc` (Dublin Core) and `rico_ld` (RiC-O JSON-LD wrapped in CDATA) metadata prefixes. Records are segmented into sets by top-level fonds.
 
 ```bash
-curl -s 'https://ric.theahg.co.za/api/ric/v1/oai?verb=ListMetadataFormats'
-curl -s 'https://ric.theahg.co.za/api/ric/v1/oai?verb=ListRecords&metadataPrefix=oai_dc'
+curl -s 'https://ric.openric.org/api/ric/v1/oai?verb=ListMetadataFormats'
+curl -s 'https://ric.openric.org/api/ric/v1/oai?verb=ListRecords&metadataPrefix=oai_dc'
 ```
 
 ---

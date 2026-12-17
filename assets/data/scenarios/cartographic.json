@@ -4,7 +4,7 @@
   "audience": "Map libraries, cadastral and survey archives",
   "intro": "Maps come as single sheets or as series, and they are always about a place. This scenario branches on sheet-vs-series, attaches the surveyor or cartographer, and — the move people most often miss — links the map to the area it covers as a first-class Place.",
   "question": "Is a map sheet a Record and a series a Record Set? How do I record the cartographer and the area covered?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "Map, maker and place — all linked.",
     "summary": "The sheet is a Record (or the series a Record Set); the surveyor is a reusable Agent; and the covered area is a first-class Place. That last link is what turns a map catalogue into something you can search by place — and connect to every other record about the same area.",
     "links": [
-      { "label": "Place (RiC-E22) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E22" },
+      { "label": "Place (RiC-E22) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E22" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

@@ -4,7 +4,7 @@
   "audience": "Language documentation, oral-history and ethnographic archives",
   "intro": "Linguistic fieldwork produces a network, not a list: recording sessions, the speakers consulted, the audio captured, and the transcripts derived from it. This scenario walks the core modelling decisions and creates each entity live, so you can see how RiC links the event, the people, the content and its renderings.",
   "question": "How do I model linguistic fieldwork in RiC — the recording session, the speakers, the audio recordings, and their transcripts — so the relationships between them are explicit?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "session",
@@ -161,7 +161,7 @@
     "verdict": "Your fieldwork is now a graph, not a folder.",
     "summary": "The session is an Activity; each recording is a Record produced in it; the speaker is a reusable Agent linked to the recordings they feature in; and the transcript is a Record Part of its recording. Every relationship is explicit and queryable — you can now ask 'every recording featuring this speaker' or 'everything from this session'.",
     "links": [
-      { "label": "Explore Agent, Activity and Record in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities" },
+      { "label": "Explore Agent, Activity and Record in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

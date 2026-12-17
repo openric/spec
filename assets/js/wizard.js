@@ -212,7 +212,7 @@
   // Anonymous saving on the public reference service was switched off on
   // 14 October 2026: it wrote into a production database. The wizard no longer
   // sends creates there; anyone running their own server still can.
-  var REFERENCE_SERVER = "ric.theahg.co.za";
+  var REFERENCE_SERVER = "ric.openric.org";
 
   function copyRequests(step, btn) {
     var text = step.capture.map(function (c, idx) { return preText(c, idx); }).join("\n\n");

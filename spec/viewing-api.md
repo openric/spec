@@ -15,7 +15,7 @@ The Viewing API defines a **REST + JSON-LD** contract that any OpenRiC-conforman
 
 Design inspiration: the [IIIF Presentation API](https://iiif.io/api/presentation/3.0/). The server decides what to surface; the viewer decides how to render it. The contract between them is narrow and stable.
 
-The reference implementation is [openric/service](https://github.com/openric/service), at `ric.theahg.co.za`. Where this spec and the reference implementation diverge, this spec is authoritative, and the divergence is listed in the [drift log](../drift-log.html).
+The reference implementation is [openric/service](https://github.com/openric/service), at `ric.openric.org`. Where this spec and the reference implementation diverge, this spec is authoritative, and the divergence is listed in the [drift log](../drift-log.html).
 
 ## 2. Conformance levels
 

@@ -4,7 +4,7 @@
   "audience": "Oral history projects, community archives, memory institutions",
   "intro": "An oral history interview has two people behind it — the narrator who tells the story and the interviewer who elicits it — plus a recording. This scenario branches on single-interview vs project, then attaches both people as Agents and the audio as an Instantiation.",
   "question": "Is an interview a Record? How do I record both the narrator and the interviewer, and the audio file?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -85,7 +85,7 @@
     "verdict": "Testimony, both voices, and the recording — linked.",
     "summary": "The interview is a Record (or the project a Record Set); narrator and interviewer are both reusable Agents related by has_creator; and the audio is an Instantiation. You can now find every interview a narrator gave, everything an interviewer recorded, and every carrier of a given testimony.",
     "links": [
-      { "label": "Agent (RiC-E07) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E07" },
+      { "label": "Agent (RiC-E07) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E07" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

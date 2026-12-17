@@ -4,7 +4,7 @@
   "audience": "Government & regulated-sector records, recordkeeping & retention",
   "intro": "Records are often created and kept because a rule says so — a statute, a regulation, a retention schedule. RiC models that governing rule as a first-class Rule entity, so you can see which records a regulation covers and why they exist. This scenario branches single-file vs series, attaches the agency, and links the governing Rule.",
   "question": "How do I record the law or retention rule that governs a set of records?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "Records, creator and the rule that governs them.",
     "summary": "The file is a Record (or the series a Record Set); the agency is its creating Agent; and the governing statute/retention schedule is a first-class Rule linked by is_regulated_by. This is RiC's recordkeeping strength — the authority and retention basis for records is explicit and queryable, not buried in a schedule spreadsheet.",
     "links": [
-      { "label": "Rule (RiC-E16) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E16" },
+      { "label": "Rule (RiC-E16) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E16" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

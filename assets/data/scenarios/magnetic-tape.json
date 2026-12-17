@@ -4,7 +4,7 @@
   "audience": "Ethnographic / audiovisual archives, fieldwork collections",
   "intro": "A question that comes up on the Records in Contexts users forum: an ethnographic magnetic tape holds several tracks, and the tracks have mixed provenance — different creators, places, dates and topics. Should the tape be a Record and each track a Record Part? This wizard walks the decision step by step, explains why each option fits or doesn't, and — with an API key — builds the model live against the OpenRiC reference server.",
   "question": "From a RiC perspective, is it appropriate to use the Record entity for the magnetic tape as a whole and the Record Part entity for each track, since the tracks often have mixed provenance (different agents, places, dates, topics)?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "tape-whole",
@@ -162,7 +162,7 @@
     "verdict": "Yes — Valentin's instinct is right.",
     "summary": "The tape is a Record; each track is a Record Part bound to it by the part/whole link; each track's own creator, place, date and subject are relations on that part; and the physical reel is an Instantiation. That structure captures mixed per-track provenance without flattening the tape into unrelated items.",
     "links": [
-      { "label": "Inspect Record Part (RiC-E05) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E05" },
+      { "label": "Inspect Record Part (RiC-E05) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E05" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" },
       { "label": "Read the ISAD(G) → RiC-O mapping", "href": "/spec/mapping.html" }
     ]

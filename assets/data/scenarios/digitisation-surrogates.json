@@ -4,7 +4,7 @@
   "audience": "Preservation & digitisation programmes, reformatting projects",
   "intro": "Digitisation tempts people to create a new record for every copy. RiC says otherwise: the content is one Record, and the original, the microfilm and the digital scan are all Instantiations of it — with derivation links between them. This scenario models that surrogate chain.",
   "question": "Is a digital scan a new Record, or an Instantiation of the same Record? How do I link surrogates?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "doc",
@@ -63,7 +63,7 @@
     "verdict": "One Record, many carriers, lineage intact.",
     "summary": "The document is a single Record; the original, microfilm and digital scan are Instantiations of it; and has_derived_instantiation captures which surrogate came from which. Reformatting no longer fragments the description into duplicate records — it enriches one record with a traceable carrier chain.",
     "links": [
-      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E06" },
+      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E06" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

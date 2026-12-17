@@ -13,7 +13,7 @@ Open the **[modelling wizard](/wizard/)**, pick a scenario (or describe your own
 
 ## 2. Explore the model
 
-Open the **[RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/)** and click into an entity (say [Record Part](https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E05)). Note the **declared vs inherited** attributes and relations.
+Open the **[RiC-CM navigator](https://ric.openric.org/reference/ric-cm/)** and click into an entity (say [Record Part](https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E05)). Note the **declared vs inherited** attributes and relations.
 
 ## 3. Walk the live graph
 
@@ -22,8 +22,8 @@ Open the **[viewer](https://viewer.openric.org/)** against a demonstration archi
 ## 4. Call the API
 
 ```bash
-curl -s https://ric.theahg.co.za/api/ric/v1/records | head
-curl -s https://ric.theahg.co.za/api/ric/v1/health
+curl -s https://ric.openric.org/api/ric/v1/records | head
+curl -s https://ric.openric.org/api/ric/v1/health
 ```
 
 Every read endpoint returns `application/ld+json`. See [Using the API](/help/using-the-api/).
@@ -31,7 +31,7 @@ Every read endpoint returns `application/ld+json`. See [Using the API](/help/usi
 ## 5. Probe a server for conformance
 
 ```bash
-BASE=https://ric.theahg.co.za/api/ric/v1 ./conformance/probe.sh
+BASE=https://ric.openric.org/api/ric/v1 ./conformance/probe.sh
 ```
 
 Pure bash + jq; points at any OpenRiC server and reports pass/fail across every required endpoint. See [Conformance & profiles](/help/conformance-and-profiles/).

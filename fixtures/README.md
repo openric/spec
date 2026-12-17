@@ -72,7 +72,7 @@ from, and CI fails if one does not (`validator/tests/test_manifest.py`):
 
 ## Current fixtures
 
-The reference host is `https://ric.theahg.co.za/api/ric/v1/` (OpenRiC reference
+The reference host is `https://ric.openric.org/api/ric/v1/` (OpenRiC reference
 implementation, extracted from Heratio). Every `source-url.txt` points there.
 
 | # | Case | Status | Purpose |

@@ -25,7 +25,7 @@ OpenRiC is an **open, royalty-free contract** that lets any archival system publ
 ## How to evaluate it
 
 1. Read this and [What is OpenRiC?](/help/what-is-openric/).
-2. Browse the live [reference deployment](https://ric.theahg.co.za/) and the [viewer](https://viewer.openric.org/).
+2. Browse the live [reference deployment](https://ric.openric.org/) and the [viewer](https://viewer.openric.org/).
 3. Have a developer run the [conformance probe](/help/conformance-and-profiles/) against a prototype.
 
 ## In a procurement conversation

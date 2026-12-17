@@ -47,7 +47,7 @@ Response: `application/json`, shields.io schema version 1.
 ## Embedding — README example
 
 ```markdown
-![Core Discovery](https://img.shields.io/endpoint?url=https%3A%2F%2Fric.theahg.co.za%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery)
+![Core Discovery](https://img.shields.io/endpoint?url=https%3A%2F%2Fric.openric.org%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery)
 ```
 
 Renders as a live badge that updates whenever the server's declaration changes — no CI, no manual version bumps.
@@ -55,7 +55,7 @@ Renders as a live badge that updates whenever the server's declaration changes �
 ### With a link
 
 ```markdown
-[![Core Discovery](https://img.shields.io/endpoint?url=https%3A%2F%2Fric.theahg.co.za%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery)](https://openric.org/spec/profiles/core-discovery.html)
+[![Core Discovery](https://img.shields.io/endpoint?url=https%3A%2F%2Fric.openric.org%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery)](https://openric.org/spec/profiles/core-discovery.html)
 ```
 
 The badge links back to the profile documentation.
@@ -63,8 +63,8 @@ The badge links back to the profile documentation.
 ## Live example — the reference server
 
 <p>
-  <a href="https://openric.org/spec/profiles/core-discovery.html"><img alt="Core Discovery" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fric.theahg.co.za%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery"></a>
-  <a href="https://openric.org/spec/"><img alt="OpenRiC" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fric.theahg.co.za%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge"></a>
+  <a href="https://openric.org/spec/profiles/core-discovery.html"><img alt="Core Discovery" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fric.openric.org%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge%3Fprofile%3Dcore-discovery"></a>
+  <a href="https://openric.org/spec/"><img alt="OpenRiC" src="https://img.shields.io/endpoint?url=https%3A%2F%2Fric.openric.org%2Fapi%2Fric%2Fv1%2Fconformance%2Fbadge"></a>
 </p>
 
 ## Building the shields.io URL

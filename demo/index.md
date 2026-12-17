@@ -7,13 +7,13 @@ title: OpenRiC - Live Demo
 
 # Live Demo
 
-This page runs **inside your browser** and fetches live RiC-O data from the reference API at [`ric.theahg.co.za/api/ric/v1`](https://ric.theahg.co.za/api/ric/v1/health) over the OpenRiC Viewing API. Nothing on `openric.org` proxies or caches - the spec site and the API are genuinely independent. That is the point.
+This page runs **inside your browser** and fetches live RiC-O data from the reference API at [`ric.openric.org/api/ric/v1`](https://ric.openric.org/api/ric/v1/health) over the OpenRiC Viewing API. Nothing on `openric.org` proxies or caches - the spec site and the API are genuinely independent. That is the point.
 
 > **Prefer a catalogue view?** [/demo/browse/](browse/) renders the same data as a responsive card grid with per-type filters - useful for evaluating the shape of a dataset before drilling into the graph.
 
 {% include evidence.html kind="demonstration" %}
 
-> **About the reference backend.** [`ric.theahg.co.za/api/ric/v1`](https://ric.theahg.co.za/) is a standalone Laravel service backed by [Heratio](https://heratio.theahg.co.za)'s archival database. The data is a demonstration set, reset every night. Heratio shares the database and writes through its own routes; see [Architecture](../architecture.html).
+> **About the reference backend.** [`ric.openric.org/api/ric/v1`](https://ric.openric.org/) is a standalone Laravel service backed by [Heratio](https://heratio.theahg.co.za)'s archival database. The data is a demonstration set, reset every night. Heratio shares the database and writes through its own routes; see [Architecture](../architecture.html).
 
 <div class="demo-controls">
   <label for="demo-example">Try:</label>
@@ -60,7 +60,7 @@ This page runs **inside your browser** and fetches live RiC-O data from the refe
 
 ### What the demo proves
 
-- The **spec** (served by openric.org) and the **reference API** (served by ric.theahg.co.za) live on separate infrastructure.
+- The **spec** (served by openric.org) and the **reference API** (served by ric.openric.org) live on separate infrastructure.
 - The viewer is ported straight from Heratio's UI and re-used here with a one-line adapter from `openric:Subgraph` → viewer's `{nodes, edges}`. Any other server implementing the OpenRiC Viewing API can swap in - same viewer, different backend.
 - Every edge carries a canonical `rico:*` predicate as per [Graph Primitives §3.3](../spec/graph-primitives.html#33-edge).
 
@@ -80,7 +80,7 @@ This page runs **inside your browser** and fetches live RiC-O data from the refe
 (function () {
   'use strict';
 
-  var API_BASE = 'https://ric.theahg.co.za/api/ric/v1';
+  var API_BASE = 'https://ric.openric.org/api/ric/v1';
 
   var exampleSelect = document.getElementById('demo-example');
   var uriInput      = document.getElementById('demo-uri');
@@ -130,7 +130,7 @@ This page runs **inside your browser** and fetches live RiC-O data from the refe
     var id = data.id || '';
     var atomUrl = data.atomUrl || '';
     var type = data.type || '';
-    var apiBase = 'https://ric.theahg.co.za/api/ric/v1';
+    var apiBase = 'https://ric.openric.org/api/ric/v1';
 
     // Slug-based endpoints - pull slug from atomUrl.
     var slug = atomUrl ? atomUrl.replace(/^\/+/, '').split('/').pop() : '';

@@ -4,7 +4,7 @@
   "audience": "Architectural archives, built-environment & estates records",
   "intro": "Architectural records are about a place — the building. This scenario branches on a single drawing vs a project drawing set, attaches the architect, and links the drawing to the building it depicts as a first-class Place, so the archive is searchable by site.",
   "question": "Is a drawing a Record and a drawing set a Record Set? How do I record the architect and the building?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "Drawing, architect and building — searchable by site.",
     "summary": "The drawing is a Record (or the set a Record Set); the architect is a reusable Agent; and the building is a first-class Place linked by has_or_had_location. The archive becomes searchable by building — and every drawing, photo and report about that site links together.",
     "links": [
-      { "label": "Place (RiC-E22) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E22" },
+      { "label": "Place (RiC-E22) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E22" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

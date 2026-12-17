@@ -2,7 +2,7 @@
   "schema": "openric-conformance-run/1",
   "run_at": "2026-12-16T14:44:29Z",
   "implementation": "OpenRiC reference service",
-  "base": "https://ric.theahg.co.za/api/ric/v1",
+  "base": "https://ric.openric.org/api/ric/v1",
   "probe_revision": "13a040c",
   "read_only": true,
   "runs": [

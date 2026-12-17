@@ -40,10 +40,10 @@ A server advertises its profiles in the service description at `GET /api/ric/v1/
 The conformance probe is pure bash + jq - point it at any server:
 
 ```bash
-BASE=https://ric.theahg.co.za/api/ric/v1 ./conformance/probe.sh
+BASE=https://ric.openric.org/api/ric/v1 ./conformance/probe.sh
 # → one PASS, FAIL or SKIP line per check, then a summary
 # Scope to one profile:
-BASE=https://ric.theahg.co.za/api/ric/v1 ./conformance/probe.sh --profile=core-discovery
+BASE=https://ric.openric.org/api/ric/v1 ./conformance/probe.sh --profile=core-discovery
 ```
 
 It checks every documented endpoint and reports pass/fail; exit code 0 = conformant. With a `KEY=` it also exercises the write surface, so only add a key for a server whose data you may change - never the public reference service.

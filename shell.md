@@ -12,7 +12,7 @@ OpenRiC is four independently deployed surfaces:
 | Surface | Product label | Deployed from |
 |---|---|---|
 | openric.org | Explore | `openric/spec`, GitHub Pages |
-| ric.theahg.co.za | Model Reference, API | Laravel, self-hosted |
+| ric.openric.org | Model Reference, API | Laravel, self-hosted |
 | viewer.openric.org | Graph Explorer | `openric/viewer`, GitHub Pages |
 | capture.openric.org | Editor | `openric/capture`, GitHub Pages |
 

@@ -5,19 +5,19 @@ order: 1
 summary: How to read RiC data over HTTP - list and fetch entities, the JSON-LD shape, pagination, autocomplete, the graph and hierarchy endpoints, and RFC 7807 errors. With curl samples.
 ---
 
-The OpenRiC reference API is at **`https://ric.theahg.co.za/api/ric/v1`**. Reads are public; every response is `application/ld+json`.
+The OpenRiC reference API is at **`https://ric.openric.org/api/ric/v1`**. Reads are public; every response is `application/ld+json`.
 
 ## List and fetch
 
 ```bash
 # List records (paginated)
-curl -s "https://ric.theahg.co.za/api/ric/v1/records?limit=20"
+curl -s "https://ric.openric.org/api/ric/v1/records?limit=20"
 
 # One record by slug
-curl -s "https://ric.theahg.co.za/api/ric/v1/records/kc4x-45tz-em84"
+curl -s "https://ric.openric.org/api/ric/v1/records/kc4x-45tz-em84"
 
 # The same shape for agents, places, activities, instantiations, rules, functions, repositories
-curl -s "https://ric.theahg.co.za/api/ric/v1/agents"
+curl -s "https://ric.openric.org/api/ric/v1/agents"
 ```
 
 A single entity comes back as RiC-O JSON-LD:
@@ -25,7 +25,7 @@ A single entity comes back as RiC-O JSON-LD:
 ```json
 {
   "@context": "https://openric.org/ns/ext/v1#",
-  "@id": "https://ric.theahg.co.za/ric/record/kc4x-45tz-em84",
+  "@id": "https://w3id.org/openric/informationobject/kc4x-45tz-em84",
   "@type": "rico:Record",
   "rico:title": "Field recording - Reel 12",
   "rico:hasOrHadHolder": { "@id": "...", "@type": "rico:CorporateBody" }
@@ -37,7 +37,7 @@ The `@type` reflects the level - `rico:Record`, `rico:RecordSet`, or `rico:Recor
 ## Search & autocomplete
 
 ```bash
-curl -s "https://ric.theahg.co.za/api/ric/v1/autocomplete?q=egypt&limit=5"
+curl -s "https://ric.openric.org/api/ric/v1/autocomplete?q=egypt&limit=5"
 ```
 
 Returns a flat list of `{id, label, type}` across all entity types.
@@ -46,11 +46,11 @@ Returns a flat list of `{id, label, type}` across all entity types.
 
 ```bash
 # Neighbourhood of an entity, to a depth
-curl -s "https://ric.theahg.co.za/api/ric/v1/graph?uri=<entity-iri>&depth=1"
+curl -s "https://ric.openric.org/api/ric/v1/graph?uri=<entity-iri>&depth=1"
 # Relations of one entity
-curl -s "https://ric.theahg.co.za/api/ric/v1/relations-for/912150"
+curl -s "https://ric.openric.org/api/ric/v1/relations-for/912150"
 # Hierarchy (parent/children/siblings)
-curl -s "https://ric.theahg.co.za/api/ric/v1/hierarchy/912150"
+curl -s "https://ric.openric.org/api/ric/v1/hierarchy/912150"
 ```
 
 ## OpenRiC or plain RiC-O
@@ -59,11 +59,11 @@ Every answer is in the OpenRiC profile unless you ask for another: RiC-O 1.1 wit
 
 ```bash
 # By the query parameter (a token or the profile's URI)
-curl -s "https://ric.theahg.co.za/api/ric/v1/records?limit=1&_profile=rico"
+curl -s "https://ric.openric.org/api/ric/v1/records?limit=1&_profile=rico"
 # Or by the header, with q-values if you accept more than one
-curl -s -H "Accept-Profile: <https://www.ica.org/standards/RiC/ontology>" "https://ric.theahg.co.za/api/ric/v1/records?limit=1"
+curl -s -H "Accept-Profile: <https://www.ica.org/standards/RiC/ontology>" "https://ric.openric.org/api/ric/v1/records?limit=1"
 # The profiles on offer, each with its ontology, SHACL shapes and guidance
-curl -s "https://ric.theahg.co.za/api/ric/v1/records?_profile=alt"
+curl -s "https://ric.openric.org/api/ric/v1/records?_profile=alt"
 ```
 
 The answer names the profile it gave in `Content-Profile`, and lists the other one in a `Link` header (`rel="alternate"`). Turtle and RDF/XML are given in the OpenRiC profile only, and say so.

@@ -16,7 +16,7 @@
  */
 (function () {
   "use strict";
-  var API = "https://ric.theahg.co.za/api/ric/v1/track";
+  var API = "https://ric.openric.org/api/ric/v1/track";
 
   function track(event, label) {
     try {

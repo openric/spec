@@ -18,13 +18,13 @@ pip install -e ".[dev]"
 ### Validate one record response
 
 ```bash
-openric-validate --record https://ric.theahg.co.za/api/ric/v1/records/my-fonds-slug
+openric-validate --record https://ric.openric.org/api/ric/v1/records/my-fonds-slug
 ```
 
 ### Validate a full server (coming soon)
 
 ```bash
-openric-validate https://ric.theahg.co.za/api/ric/v1 --level=L3
+openric-validate https://ric.openric.org/api/ric/v1 --level=L3
 ```
 
 ### Output formats

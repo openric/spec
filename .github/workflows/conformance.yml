@@ -49,7 +49,7 @@ jobs:
       - name: Probe each profile
         env:
           KEY: ""
-          BASE: https://ric.theahg.co.za/api/ric/v1
+          BASE: https://ric.openric.org/api/ric/v1
         run: |
           mkdir -p out
           export PROBE_REVISION="$(git rev-parse --short HEAD)"
@@ -107,7 +107,7 @@ jobs:
       # the service does not declare, such as Provenance & Event, is reported but never fails the run.
       - name: Every declared profile passes
         run: |
-          declared=$(curl -s --max-time 30 -H 'Accept: application/json' https://ric.theahg.co.za/api/ric/v1/ | jq -r '.openric_conformance.profiles[]?.id')
+          declared=$(curl -s --max-time 30 -H 'Accept: application/json' https://ric.openric.org/api/ric/v1/ | jq -r '.openric_conformance.profiles[]?.id')
           test -n "$declared" || { echo "the service description declares no profile, or did not answer"; exit 1; }
           bad=0
           for p in $declared; do

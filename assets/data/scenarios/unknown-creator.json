@@ -4,7 +4,7 @@
   "audience": "Any archive holding pre-modern, orphaned or unattributed material",
   "intro": "Most modelling examples assume you know who made the thing. Across real holdings you very often do not - and that is the normal case, not a failure of cataloguing. This scenario is about describing a record honestly when the creator is unknown, without inventing an agent to fill the gap and without losing the creation event itself.",
   "question": "A photograph has no attribution. Do I create an 'Unknown' creator, attribute it to the donor, or leave it blank?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "item",
@@ -72,8 +72,8 @@
     "verdict": "Everything known recorded; nothing unknown invented.",
     "summary": "The photograph is a Record. A creation Activity carries the date and place with no performer attached, because none is known. The date is a qualified range rather than a false precision. The depositing family is recorded as provenance, which is what it actually is. Nothing here asserts a fact the archive cannot support - and if the photographer is identified in ten years, the attribution attaches to an Activity that is already there waiting for it.",
     "links": [
-      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E15" },
-      { "label": "Date (RiC-E18) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E18" },
+      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E15" },
+      { "label": "Date (RiC-E18) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E18" },
       { "label": "Why the reference service does not yet claim Provenance & Event", "href": "https://openric.org/drift-log.html" }
     ]
   }

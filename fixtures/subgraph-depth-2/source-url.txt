@@ -1,1 +1,1 @@
-https://ric.theahg.co.za/api/ric/v1/graph?uri=https://ric.theahg.co.za/informationobject/egyptian-boat&depth=2
+https://ric.openric.org/api/ric/v1/graph?uri=https://w3id.org/openric/informationobject/egyptian-boat&depth=2

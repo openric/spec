@@ -12,9 +12,9 @@ backend breaks the recording - check the links the morning you record.
 | Item | Value |
 |---|---|
 | Subject | Model funeral boat, ancient Egypt, identifier `BM-125320` - a synthetic demonstration record; the 3D model is credited below |
-| Record | `https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat` |
+| Record | `https://ric.openric.org/api/ric/v1/records/egyptian-boat` |
 | Graph | `https://viewer.openric.org/?start=/informationobject/egyptian-boat` |
-| Turtle | `https://ric.theahg.co.za/api/ric/v1/records/egyptian-boat/export?format=ttl` |
+| Turtle | `https://ric.openric.org/api/ric/v1/records/egyptian-boat/export?format=ttl` |
 | Browser | 1280x720 minimum, zoom 125% so text is legible at small sizes |
 | Audio | Voice-over recorded separately and laid over. Live narration while clicking always runs long. |
 

@@ -48,7 +48,7 @@
 
 set -u
 
-BASE="${BASE:-https://ric.theahg.co.za/api/ric/v1}"
+BASE="${BASE:-https://ric.openric.org/api/ric/v1}"
 KEY="${KEY:-}"
 VERBOSE="${VERBOSE:-0}"
 PROFILE="${PROFILE:-}"

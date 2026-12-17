@@ -17,7 +17,7 @@ title: OpenRiC - Capture guide
 
 ## What you need
 
-1. **A server URL.** The base of an OpenRiC API - e.g. `https://ric.theahg.co.za/api/ric/v1`. The reference API is pre-filled as a default.
+1. **A server URL.** The base of an OpenRiC API - e.g. `https://ric.openric.org/api/ric/v1`. The reference API is pre-filled as a default.
 2. **An API key with `write` scope.** The server operator gives you one. See [Getting a key](#getting-a-key) below.
 3. A modern browser. The tool uses `fetch()`, `sessionStorage`, `localStorage` and ES6 - works everywhere current.
 
@@ -32,9 +32,9 @@ On success, the entity appears in the **Recent captures** log at the bottom (las
 
 ## Getting a key
 
-The tool doesn't issue keys - the server operator does. For the reference instance at `ric.theahg.co.za`:
+The tool doesn't issue keys - the server operator does. For the reference instance at `ric.openric.org`:
 
-- Keys for the reference instance are issued for agreed testing only, through the form at [`/api/ric/v1/keys/request`](https://ric.theahg.co.za/api/ric/v1/keys/request); say briefly what you need to test. Its data is a demonstration set, reset nightly. For practice, point Capture at your own copy of the reference implementation instead.
+- Keys for the reference instance are issued for agreed testing only, through the form at [`/api/ric/v1/keys/request`](https://ric.openric.org/api/ric/v1/keys/request); say briefly what you need to test. Its data is a demonstration set, reset nightly. For practice, point Capture at your own copy of the reference implementation instead.
 
 For your own server, see the reference implementation's mint command:
 

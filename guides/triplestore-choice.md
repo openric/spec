@@ -38,7 +38,7 @@ What counts as "large" depends on your write-read mix. For the archival read-hea
 | 50-200 M | A national archive's public tier | Virtuoso, GraphDB Enterprise, Stardog |
 | 200 M+ | Federated / aggregator tier | Virtuoso, QLever, custom clusters |
 
-OpenRiC's reference deployment at ric.theahg.co.za currently runs under 5 million triples on Fuseki with default JVM settings - well inside the comfortable band, no tuning needed.
+OpenRiC's reference deployment at ric.openric.org currently runs under 5 million triples on Fuseki with default JVM settings - well inside the comfortable band, no tuning needed.
 
 ## The options in detail
 
@@ -143,7 +143,7 @@ Test the full conformance probe (`bin/probe --profile=core-discovery`, then each
 
 ## What the reference implementation actually does
 
-At ric.theahg.co.za (the openric/service deployment):
+At ric.openric.org (the openric/service deployment):
 
 - **Store**: Fuseki 5.x with TDB2, 4 GB heap, default G1GC
 - **Triples**: ~3.5 M

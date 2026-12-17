@@ -58,7 +58,7 @@ gh repo edit openric/capture \
 # service (once public)
 gh repo edit openric/service \
   --description "Reference implementation of the OpenRiC viewing + write API. Laravel. ~40 endpoints across read, write, graph, harvest (OAI-PMH), validation." \
-  --homepage "https://ric.theahg.co.za" \
+  --homepage "https://ric.openric.org" \
   --add-topic openric \
   --add-topic reference-implementation \
   --add-topic laravel \

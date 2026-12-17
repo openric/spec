@@ -27,7 +27,7 @@ The same site has free courses on [ISAD(G)](https://learn.theahg.co.za/course/vi
     <p>Describe what you actually have and the wizard works through the decisions with you, saying <em>why</em> each entity fits or does not, and building the model as it goes. Twenty-one worked scenarios, including an unknown creator, a chain of custody and a closed record.</p>
     <span class="task-card-go">Open the wizard →</span>
   </a>
-  <a class="task-card" href="https://ric.theahg.co.za/reference/ric-cm/">
+  <a class="task-card" href="https://ric.openric.org/reference/ric-cm/">
     <div class="task-card-icon">🗂</div>
     <div class="task-card-title">The model, entity by entity</div>
     <p>Every RiC-CM entity, attribute and relation, navigable. The reference when you know roughly what you are looking for and need the precise definition.</p>
@@ -53,7 +53,7 @@ These are the distinctions that cost the most time. Each is a real decision, not
 | Agent or Corporate Body? | Agent is the umbrella. Person, Family and Corporate Body are its kinds - describe the kind you actually have. |
 | Record or Instantiation? | The Record is the intellectual thing; the Instantiation is a physical or digital manifestation of it. One record, many instantiations. |
 
-The [model navigator](https://ric.theahg.co.za/reference/ric-cm/) carries the formal definitions, and the [mapping specification](/spec/mapping.html) says how each maps from the legacy ICA standards.
+The [model navigator](https://ric.openric.org/reference/ric-cm/) carries the formal definitions, and the [mapping specification](/spec/mapping.html) says how each maps from the legacy ICA standards.
 
 ## The standards underneath
 

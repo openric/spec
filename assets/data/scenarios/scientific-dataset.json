@@ -4,7 +4,7 @@
   "audience": "Research-data repositories, scientific & university archives",
   "intro": "Research data only makes sense alongside the study that produced it. This scenario branches on a single dataset vs a data collection, attaches the research team, and models the study as an Activity the data results from — the provenance link that makes a dataset reusable rather than orphaned.",
   "question": "Is a dataset a Record? How do I link it to the team and the study that produced it?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -73,7 +73,7 @@
     "verdict": "Dataset, team and study — reusable provenance.",
     "summary": "The dataset is a Record (or the collection a Record Set); the team is a reusable Agent; and the study is an Activity linking data→study→team via results_from and performed_by. That chain is what lets others trust and reuse the data — and find everything a study or group produced.",
     "links": [
-      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E15" },
+      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E15" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

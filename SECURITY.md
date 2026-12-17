@@ -2,7 +2,7 @@
 
 If you find a security problem in anything OpenRiC publishes, please tell us privately first.
 
-**What is covered:** the specification site (openric.org), the reference service (ric.theahg.co.za), the graph viewer (viewer.openric.org), the capture client (capture.openric.org), and the code in the openric repositories on GitHub.
+**What is covered:** the specification site (openric.org), the reference service (ric.openric.org), the graph viewer (viewer.openric.org), the capture client (capture.openric.org), and the code in the openric repositories on GitHub.
 
 **How to report:**
 
