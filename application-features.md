@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to version 1.0.3.
+description: What OpenRiC Workspace does today, area by area, as released up to version 1.1.0.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>Version 1.0.3, released 16 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.0.3, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.1.0, released 17 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.1.0, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -127,6 +127,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - A Theme menu on every page: automatic, light or dark.
 - A test that tries every address naming an object as another institution's administrator and as an account with no role, run on every build.
 - A deployment check of the configuration before every release, and a deploy that refuses a release unless every CI job passed on its exact commit and its tag is signed.
+- An error log for operators: every fault met on a page, in a background job or a scheduled command, kept and counted until it is resolved, its open count shown on the Operations page and in the monitoring figures.
 - Every outside program (converters, format identification, text extraction) run under limits of time, memory and file size, and on a server without outside network.
 - Accessibility checked against WCAG 2.2 AA on seventeen public and staff pages, and the demonstration's main steps by keyboard alone, on every release.
 - Experimental modules off until an installation names them; what is supported is listed with why.

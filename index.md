@@ -12,8 +12,8 @@ description: An open, free way to describe, explore and share archival records t
       OpenRiC connects archival records to the people and organisations behind them, the activities that created them, and the places and dates that tie them together - so those connections can be followed across tools and institutions instead of living in one catalogue.
     </p>
     <div class="hero-split">
-      <strong>OpenRiC is a specification, not an application.</strong> <a href="{{ '/application/' | relative_url }}">OpenRiC Workspace</a>, an archival application built on it, is released as version 1.0.3; see its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.<br>
-      <a class="hero-split-cta" href="{{ '/application/' | relative_url }}">OpenRiC Workspace 1.0.3 →</a>
+      <strong>OpenRiC is a specification, not an application.</strong> <a href="{{ '/application/' | relative_url }}">OpenRiC Workspace</a>, an archival application built on it, is released as version 1.1.0; see its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.<br>
+      <a class="hero-split-cta" href="{{ '/application/' | relative_url }}">OpenRiC Workspace 1.1.0 →</a>
     </div>
     <div class="hero-cta">
       <a class="btn-primary" href="{{ '/demo/browse/' | relative_url }}">Explore the demonstration records →</a>

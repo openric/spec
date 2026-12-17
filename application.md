@@ -1,14 +1,14 @@
 ---
 layout: default
 title: OpenRiC Workspace
-description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.0.3 on 16 December 2026. What it does, what it will not be, and how it was checked.
+description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.1.0 on 17 December 2026. What it does, what it will not be, and how it was checked.
 permalink: /application/
 kind: current
 ---
 
 # OpenRiC Workspace
 
-<p class="callout"><strong>Status: version 1.0.3, released 16 December 2026.</strong> It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
+<p class="callout"><strong>Status: version 1.1.0, released 17 December 2026.</strong> It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
 
 <p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what the Workspace keeps that RiC-O has no term for.</p>
 
