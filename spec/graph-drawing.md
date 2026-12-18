@@ -7,6 +7,8 @@ title: Drawing a RiC graph - shapes, colours, lines and icons
 
 **Status:** Informative. Added on 18 December 2026.
 
+**The aim: one universal set of graph shapes and icons for RiC.** OpenRiC proposes these shapes, colours, line styles and icons as a common visual language for every graph of Records in Contexts, whoever builds the software: archives, vendors, researchers and the ICA's own tools alike. A person should be a hexagon and a repository an octagon in every RiC graph, as a road sign means the same thing in every town. We invite every RiC implementer to adopt it and to [tell us](/review/) where it does not fit their records.
+
 This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. The [OpenRiC Workspace](https://workspace.openric.org) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
 
 ## 1. Rules
