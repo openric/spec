@@ -186,4 +186,37 @@ for path in ("shapes/openric.shacl.ttl", "shapes/profiles/always-on.shacl.ttl"):
     found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in report.subjects(None, SH.ValidationResult)
              if shape_of(report, r) == "DocumentaryFormTypeDomainShape"}
     check(f"{path}: a documentary form type on a record set is a Warning, on a record or record part nothing", found == {("series", "Warning")}, str(sorted(found)))
+# The forms deprecated in v0.61.0 get a Warning naming v0.63.0 (docs/plans 2026-11-24); their right forms get none.
+OLD = """
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix ex: <https://example.org/> .
+ex:archive a rico:CorporateBody ; rico:name "An archive" ; rico:conditionsOfAccess "By appointment" .
+ex:fn a rico:Activity ; rico:name "Licensing" ; rico:classification "F-12" .
+ex:office a rico:CorporateBody ; rico:name "An office" ; rico:authorizingMandate ex:act .
+ex:act a rico:Mandate ; rico:name "Act 3 of 1902" .
+ex:file a rico:Record ; rico:title "A file" ; rico:conditionsOfAccess "Open" ; rico:classification "12/3" .
+ex:board a rico:CorporateBody ; rico:name "A board" ; rico:authorizingMandate "Act 3 of 1902" .
+"""
+data = Graph().parse(data=OLD, format="turtle")
+for path in ("shapes/openric.shacl.ttl", "shapes/profiles/always-on.shacl.ttl"):
+    shapes = Graph().parse(ROOT / path, format="turtle")
+    _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
+    found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in report.subjects(None, SH.ValidationResult)
+             if "removed in v0.63.0" in str(report.value(r, SH.resultMessage))}
+    check(f"{path}: the three deprecated forms are Warnings, the right forms nothing", found == {("archive", "Warning"), ("fn", "Warning"), ("office", "Warning")}, str(sorted(found)))
+# 'Should have' shapes report absence (after-the-freeze item 18): a record set with no identifier or scope and content.
+BARE = """
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix ex: <https://example.org/> .
+ex:bare a rico:RecordSet ; rico:title "Bare" .
+ex:full a rico:RecordSet ; rico:title "Full" ; rico:identifier "F1" ; rico:scopeAndContent "Minutes" .
+"""
+data = Graph().parse(data=BARE, format="turtle")
+for path in ("shapes/openric.shacl.ttl", "shapes/profiles/core-discovery.shacl.ttl"):
+    shapes = Graph().parse(ROOT / path, format="turtle")
+    _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
+    found = {(local(report.value(r, SH.focusNode)), str(report.value(r, SH.resultMessage))) for r in report.subjects(None, SH.ValidationResult)
+             if "should have an identifier" in str(report.value(r, SH.resultMessage)) or "should have scope" in str(report.value(r, SH.resultMessage))}
+    check(f"{path}: a record set missing its identifier and scope and content is told so, a full one is not",
+          {f for f, _ in found} == {"bare"} and len(found) == 2, str(sorted(found)))
 sys.exit(1 if failed else 0)
