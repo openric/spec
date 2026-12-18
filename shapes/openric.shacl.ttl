@@ -562,29 +562,29 @@
     sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordPart ] ) ;
     sh:message "rico:hasDocumentaryFormType applies to a Record or Record Part (RiC-O 1.1 domain), not to this node" .
 
-# The three forms deprecated in v0.61.0 (docs: the RiC-AG disposition table, D-1 to D-3). Servers still send them beside
-# the new forms under v0.62.0; they are removed in v0.63.0, when these Warnings become Violations.
+# The three forms deprecated in v0.61.0 (the RiC-AG disposition table, D-1 to D-3), Warnings in v0.62.0, removed in v0.63.0:
+# a server that still sends one fails.
 :ConditionsOfAccessDomainShape a sh:NodeShape ;
     sh:targetSubjectsOf rico:conditionsOfAccess ;
-    sh:name "Conditions of access domain (deprecated form)" ;
-    sh:severity sh:Warning ;
+    sh:name "Conditions of access domain (removed form)" ;
+    sh:severity sh:Violation ;
     sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] [ sh:class rico:Instantiation ] ) ;
-    sh:message "rico:conditionsOfAccess applies to a Record Resource or Instantiation; on a repository use rico:isOrWasRegulatedBy a rico:Rule of type access-rule. Deprecated in v0.61.0, removed in v0.63.0" .
+    sh:message "rico:conditionsOfAccess applies to a Record Resource or Instantiation; on a repository use rico:isOrWasRegulatedBy a rico:Rule of type access-rule. Removed in v0.63.0 (deprecated in v0.61.0)" .
 
 :ClassificationDomainShape a sh:NodeShape ;
     sh:targetSubjectsOf rico:classification ;
-    sh:name "Classification domain (deprecated form)" ;
-    sh:severity sh:Warning ;
+    sh:name "Classification domain (removed form)" ;
+    sh:severity sh:Violation ;
     sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordSet ] [ sh:class rico:RecordPart ] [ sh:class rico:RecordResource ] ) ;
-    sh:message "rico:classification applies to a Record Resource; on a function use rico:hasActivityType a rico:ActivityType. Deprecated in v0.61.0, removed in v0.63.0" .
+    sh:message "rico:classification applies to a Record Resource; on a function use rico:hasActivityType a rico:ActivityType. Removed in v0.63.0 (deprecated in v0.61.0)" .
 
 :AuthorizingMandateTextShape a sh:NodeShape ;
     sh:targetSubjectsOf rico:authorizingMandate ;
-    sh:name "Authorizing mandate as text (deprecated form)" ;
-    sh:severity sh:Warning ;
+    sh:name "Authorizing mandate as text (removed form)" ;
+    sh:severity sh:Violation ;
     sh:property [
         sh:path rico:authorizingMandate ;
         sh:nodeKind sh:Literal ;
-        sh:severity sh:Warning ;
-        sh:message "rico:authorizingMandate is text; link a rico:Mandate by rico:authorizedBy. A node here is deprecated in v0.61.0, removed in v0.63.0"
+        sh:severity sh:Violation ;
+        sh:message "rico:authorizingMandate is text; link a rico:Mandate by rico:authorizedBy. A node here was removed in v0.63.0 (deprecated in v0.61.0)"
     ] .
