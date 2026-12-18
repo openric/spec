@@ -74,8 +74,9 @@
     sh:name "Creator Kind" ;
     sh:severity sh:Info ;
     sh:sparql [
-        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody or Family) where it is known" ;
+        sh:message "Creator is typed only rico:Agent; give its kind (Person, CorporateBody, Family, Group or Position) where it is known" ;
         sh:select """
+            PREFIX rico: <https://www.ica.org/standards/RiC/ontology#>
             SELECT $this WHERE {
                 $this a rico:Agent .
                 FILTER NOT EXISTS {
