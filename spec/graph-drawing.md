@@ -57,7 +57,7 @@ In 3D, stated relations may carry a moving particle along the line; derived link
 
 ## 4. Three dimensions
 
-A 3D viewer keeps the same colours and turns each shape into a solid: round rectangle into a box, hexagon into a hexagonal prism, ellipse into a cylinder, octagon into an octagonal prism, pentagon into a pentagonal prism, diamond into an octahedron, triangle into a three-sided cone, barrel into a barrel, and tag into a dodecahedron. A sphere is the fallback.
+A 3D viewer keeps the same colours. It may turn each shape into a solid, as Heratio's RiC explorer does: round rectangle into a box, hexagon into a hexagonal prism, ellipse into a cylinder, octagon into an octagonal prism, pentagon into a pentagonal prism, diamond into an octahedron, triangle into a three-sided cone, barrel into a barrel, and tag into a dodecahedron, with a sphere as the fallback. @openric/viewer 0.5.0 does not do this yet: in 3D it draws each node as its name on a tag of the node's colour.
 
 ## 5. Icons
 
