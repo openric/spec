@@ -93,7 +93,6 @@ No institution keeps its records in the Workspace in production. There has been 
 | Learn RiC, or see it working | Go ahead. The [free courses](/learn.html), the [entity reference](/learn/entities/) and both demonstrations exist for this. |
 | Evaluate the specification or build your own server | Go ahead, and please tell us what breaks. The [independent evaluation guide](/guides/evaluate-independently.html) needs nothing from AHG. |
 | Pilot the Workspace with real records | Talk to us first. Run it beside your existing system, not in place of it, and keep your current system as the record of truth until the pilot ends. |
-| Make the Workspace your only system of record | Not yet. That needs a pilot with real records and the staff-side performance work above. |
 
 : Readiness by purpose, December 2026
 
