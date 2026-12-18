@@ -93,17 +93,17 @@ If you harvest from a Workspace or another OpenRiC server:
 - a relation with it came from a model, and a person has accepted it, or it would not have been published; `openricx:confidence` and `openricx:inferenceReceipt` give the model's score and the record of its call, where there is one;
 - `rico:relationCertainty "disputed"` means people disagree, and you should read both sides before relying on it;
 - `"possible"` or `"probable"` is the describer's own caution, not a sign of machine involvement, and "uncertain" is not the same as "unchecked": a Possible link has been looked at by a person, who judged the evidence weak;
-- all of this sits on the relation node. Since Workspace v0.0.182 only an accepted, certain relation is also written as a direct property such as `rico:hasCreator`, so a direct property alone is a settled link.
+- all of this sits on the relation node. Only an accepted, certain relation is also written as a direct property such as `rico:hasCreator`, so a direct property alone is a settled link.
 
 ## What is not yet right
 
 We would rather list these than have you find them.
 
-1. **A model that gives no confidence leaves its relation without the full set of markers.** Since Workspace v0.0.182 (7 December 2026), a relation a model asserted carries, on its relation node, `openricx:assertionStatus "inferred"` and `openricx:confidence` with the model's score, `openricx:inferenceReceipt` with the id of the model's call in the Workspace's log of inferences, and `openricx:humanConfirmed true` once a person has accepted it. The [profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) asks for the status and the score together, and some models give no score. For those the Workspace writes only `prov:wasGeneratedBy`, which still keeps the guarantee in section 2. This is why the Workspace does not yet declare the profile.
+1. **A model that gives no confidence leaves its relation without the full set of markers.** A relation a model asserted carries, on its relation node, `openricx:assertionStatus "inferred"` and `openricx:confidence` with the model's score, `openricx:inferenceReceipt` with the id of the model's call in the Workspace's log of inferences, and `openricx:humanConfirmed true` once a person has accepted it. The [profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) asks for the status and the score together, and some models give no score. For those the Workspace writes only `prov:wasGeneratedBy`, which still keeps the guarantee in section 2. This is why the Workspace does not yet declare the profile.
 2. **The Workspace does not write `rico:hasOrganicProvenance`.** Creation and accumulation cover most cases. A consumer that queries only for organic provenance will find nothing.
 3. **The reference service's `has_provenance` code sends the broader property**, as described above. This waits on a decision, because changing what an existing code sends changes data that clients already hold.
 
-Two earlier defects were fixed in Workspace v0.0.182. A disputed, Possible or Probable relation used to be written as a plain direct property, such as `rico:hasCreator`, as well as on its relation node, so a consumer reading only direct properties took it as fact. It is now written on its relation node only, and the Workspace's RiC-O import reads it from there. And a person's acceptance of a model's suggestion is now exported, as above.
+A disputed, Possible or Probable relation is written on its relation node only, never as a plain direct property, and the Workspace's RiC-O import reads it from there.
 
 ## Further reading
 

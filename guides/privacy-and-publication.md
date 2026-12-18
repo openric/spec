@@ -49,7 +49,7 @@ These are run on every change, and the build fails if one does.
 | A visitor opening an unpublished or embargoed record by its address, in the catalogue, the API, OAI-PMH and IIIF | the public access matrix |
 | Any list, search, autocomplete, dataset, changelog, OAI-PMH harvest or IIIF collection naming an unpublished or embargoed record, by title, ID or IRI | the public access matrix |
 | An unpublished unit appearing in the hierarchy, a record set's order, or a rule's list of what it regulates | the API and graph profile tests |
-| A relation to a closed entity, from both ends: a published record linked to an unpublished person, and a published person linked to an unpublished record, in the record, the agent and the graph | the relations scenario test (since v0.0.182) |
+| A relation to a closed entity, from both ends: a published record linked to an unpublished person, and a published person linked to an unpublished record, in the record, the agent and the graph | the relations scenario test |
 | The SPARQL store holding anything not published | the SPARQL sync test |
 | Search by meaning ("ways in") naming an unpublished record | the search by meaning test |
 | The SQL that decides public lists giving a different answer from the per-entity check, over every rule above | a test that compares the two |

@@ -9,13 +9,13 @@ permalink: /status/limitations/
 
 Four claims get run together when people talk about any RiC implementation, ours included. That a system **follows the standard**. That it **passes conformance checks**. That the **software is mature**. That it is **fit to hold an archive's records**. They are different claims, they need different evidence, and a system can make the first two honestly while the last two are still open. This page takes them one at a time.
 
-It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and OpenRiC Workspace v0.0.182. Live figures for the reference service are on [current status](/status/).
+It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and brought up to date on 18 December 2026, when the Workspace was at 1.2.3. The probe figures below are from 7 December. Live figures for the reference service are on [current status](/status/).
 
 ## Three things called OpenRiC
 
 **The specification** is the contract: how RiC-O 1.1 is served over HTTP, in profiles that a server declares and a probe tests. It is free to implement and published under CC BY 4.0.
 
-**The reference service** at ric.openric.org shows the specification working. It reads from a database it shares with Heratio, AHG's GLAM platform, and that database holds demonstration data and is reset every night ([known issue K-9](/spec/known-issues.html)). It is not a product and does not keep anyone's records.
+**The reference service** at ric.openric.org shows the specification working. Since 16 December 2026 it has its own database, separate from Heratio, AHG's GLAM platform, and that database holds demonstration data. It is not a product and does not keep anyone's records.
 
 **The OpenRiC Workspace** is a separate application for archives starting fresh: description, accessions, rights, preservation and the rest, stored natively as RiC. It has its own database and shares nothing with Heratio at run time. The demonstration at workspace.openric.org holds seeded test data, not an institution's records.
 
@@ -84,7 +84,7 @@ A capacity test on 9 November 2026 loaded 100,000 units of description, 10,000 a
 
 ### What has not happened yet
 
-No institution keeps its records in the Workspace in production. There has been no pilot with real records, so backup and restore have been drilled only on demonstration data. Its accessibility is checked on every release with axe-core at WCAG 2.2 AA, keyboard tests and a reflow test at 320 pixels, and it has a public accessibility statement. It has not had a full audit with people who use assistive technology.
+No institution keeps its records in the Workspace in production. There has been no pilot with real records, so backup and restore have been drilled only on demonstration data. Its accessibility is checked on every release with axe-core at WCAG 2.2 AA, keyboard tests and a reflow test at 320 pixels, and it has a public accessibility statement.
 
 ## Evaluate, pilot or deploy
 
@@ -93,7 +93,7 @@ No institution keeps its records in the Workspace in production. There has been 
 | Learn RiC, or see it working | Go ahead. The [free courses](/learn.html), the [entity reference](/learn/entities/) and both demonstrations exist for this. |
 | Evaluate the specification or build your own server | Go ahead, and please tell us what breaks. The [independent evaluation guide](/guides/evaluate-independently.html) needs nothing from AHG. |
 | Pilot the Workspace with real records | Talk to us first. Run it beside your existing system, not in place of it, and keep your current system as the record of truth until the pilot ends. |
-| Make the Workspace your only system of record | Not yet. That needs a pilot, an outside review and the staff-side performance work above. |
+| Make the Workspace your only system of record | Not yet. That needs a pilot with real records and the staff-side performance work above. |
 
 : Readiness by purpose, December 2026
 
