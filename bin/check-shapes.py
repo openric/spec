@@ -186,7 +186,7 @@ for path in ("shapes/openric.shacl.ttl", "shapes/profiles/always-on.shacl.ttl"):
     found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in report.subjects(None, SH.ValidationResult)
              if shape_of(report, r) == "DocumentaryFormTypeDomainShape"}
     check(f"{path}: a documentary form type on a record set is a Warning, on a record or record part nothing", found == {("series", "Warning")}, str(sorted(found)))
-# The forms deprecated in v0.61.0 get a Warning naming v0.63.0 (docs/plans 2026-11-24); their right forms get none.
+# The forms deprecated in v0.61.0 and removed in v0.63.0 are Violations (docs/plans 2026-11-24); their right forms get none.
 OLD = """
 @prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
 @prefix ex: <https://example.org/> .
@@ -202,8 +202,8 @@ for path in ("shapes/openric.shacl.ttl", "shapes/profiles/always-on.shacl.ttl"):
     shapes = Graph().parse(ROOT / path, format="turtle")
     _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
     found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in report.subjects(None, SH.ValidationResult)
-             if "removed in v0.63.0" in str(report.value(r, SH.resultMessage))}
-    check(f"{path}: the three deprecated forms are Warnings, the right forms nothing", found == {("archive", "Warning"), ("fn", "Warning"), ("office", "Warning")}, str(sorted(found)))
+             if "removed in v0.63.0" in str(report.value(r, SH.resultMessage)).lower()}
+    check(f"{path}: the three removed forms are Violations, the right forms nothing", found == {("archive", "Violation"), ("fn", "Violation"), ("office", "Violation")}, str(sorted(found)))
 # 'Should have' shapes report absence (after-the-freeze item 18): a record set with no identifier or scope and content.
 BARE = """
 @prefix rico: <https://www.ica.org/standards/RiC/ontology#> .

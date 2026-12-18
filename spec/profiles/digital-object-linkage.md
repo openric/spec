@@ -127,7 +127,7 @@ A Function is an ISDF business function - a recurring organisational activity-cl
 
 **Required:** `@id`, `@type: "openricx:Function"`, AND one of `rico:name` / `rico:hasOrHadName`.
 
-**Recommended (SHACL Info severity):** `rico:history`, `rico:hasActivityType` to a `rico:ActivityType` node carrying the ISDF classification code as `rico:name` (`rico:classification`, which RiC-O 1.1 allows only on a Record Resource, is deprecated here from spec v0.61.0). Functions without either are accepted but carry no actionable semantics.
+**Recommended (SHACL Info severity):** `rico:history`, `rico:hasActivityType` to a `rico:ActivityType` node carrying the ISDF classification code as `rico:name` (`rico:classification`, which RiC-O 1.1 allows only on a Record Resource, was deprecated here in spec v0.61.0 and removed in v0.63.0). Functions without either are accepted but carry no actionable semantics.
 
 ### 3.3 List envelopes
 

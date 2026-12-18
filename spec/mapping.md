@@ -306,7 +306,7 @@ Dates are emitted as `openricx:DateRange` objects:
 | 5.2.3 Places | `rico:isAssociatedWithPlace` → `rico:Place` |
 | 5.2.4 Legal status | `rico:hasOrHadLegalStatus` → a `rico:LegalStatus` node carrying the status as `rico:name` (an object property; not a plain string) |
 | 5.2.5 Functions, occupations, activities | `rico:performsOrPerformed` → `openricx:Function` (interim, see §6.4); for a person, `rico:hasOrHadOccupationOfType` → a SKOS Concept of `rico:OccupationType` (RiC-O 1.1, domain `rico:Person`); for other agents, or an occupation held only as text, `openricx:hasOccupation`. RiC user group #20 (Aaron Hope, Florence Clavaud) endorses SKOS individuals of `OccupationType`; the fuller expansion is an `Activity` typed by an OccupationType IRI per §6.5 |
-| 5.2.6 Mandates / sources of authority | As text, `rico:authorizingMandate` (a datatype property). To a `rico:Mandate` entity, `rico:authorizedBy` (corrected in v0.61.0; a node on `rico:authorizingMandate` is deprecated, a SHACL Warning from v0.62.0, and removed in v0.63.0) |
+| 5.2.6 Mandates / sources of authority | As text, `rico:authorizingMandate` (a datatype property). To a `rico:Mandate` entity, `rico:authorizedBy` (corrected in v0.61.0; a node on `rico:authorizingMandate` was deprecated in v0.61.0 and removed in v0.63.0, a SHACL Violation) |
 | 5.2.7 Internal structures / genealogy | `openricx:hasInternalStructure` |
 | 5.2.8 General context | `openricx:generalContext` |
 | 5.3.x Relationships | `isOrWas...Of` property family (e.g. `rico:isOrWasOwnerOf`, `rico:isOrWasHolderOf`) - see §8 |
@@ -333,7 +333,7 @@ Dates are emitted as `openricx:DateRange` objects:
 | 5.3.7 Archival and other holdings | `rico:isOrWasHolderOf` → `rico:RecordSet` / `rico:Record` |
 | 5.3.8 Finding aids | `rico:isOrWasDescribedBy` → finding-aid Record with `rico:hasDocumentaryFormType <…#FindingAid>` |
 | 5.4.1 Opening times | `openricx:openingHours` |
-| 5.4.2 Conditions and requirements for access | `rico:isOrWasRegulatedBy` → `rico:Rule` with `rico:title`, `rico:hasOrHadRuleType` → [`access-rule`](/vocab/rule-type/access-rule) and the text in `rico:generalDescription`. `rico:conditionsOfAccess` applies only to a Record Resource or Instantiation; on a repository it is deprecated in v0.61.0, a SHACL Warning from v0.62.0, and removed in v0.63.0 |
+| 5.4.2 Conditions and requirements for access | `rico:isOrWasRegulatedBy` → `rico:Rule` with `rico:title`, `rico:hasOrHadRuleType` → [`access-rule`](/vocab/rule-type/access-rule) and the text in `rico:generalDescription`. `rico:conditionsOfAccess` applies only to a Record Resource or Instantiation; on a repository it was deprecated in v0.61.0 and removed in v0.63.0, a SHACL Violation |
 | 5.4.3 Accessibility | `openricx:accessibility` |
 | 5.2.3 Contact persons | A post: the repository `rico:hasOrHadPosition` → `rico:Position`, which `rico:isOrWasOccupiedBy` → `rico:Person`. A name with no post, and telephone and email: `openricx:contact` → `openricx:ContactPoint` |
 | 5.5.1 Research services | `rico:performsOrPerformed` → `rico:Activity`, or text in `rico:generalDescription` |
@@ -369,7 +369,7 @@ OpenRiC serves functions as `openricx:Function` (§6.4). RiC-AG maps ISDF to `ri
 | 5.1.2 Authorised form(s) of name | `rico:name` |
 | 5.1.3 Parallel form(s) of name | `openricx:alternativeForm` |
 | 5.1.4 Other form(s) of name | `openricx:otherName` |
-| 5.1.5 Classification | `rico:hasActivityType` → a `rico:ActivityType` node carrying the code as `rico:name`, as RiC-AG maps it. `rico:classification` applies only to a Record Resource; on a function it is deprecated in v0.61.0, a SHACL Warning from v0.62.0, and removed in v0.63.0 |
+| 5.1.5 Classification | `rico:hasActivityType` → a `rico:ActivityType` node carrying the code as `rico:name`, as RiC-AG maps it. `rico:classification` applies only to a Record Resource; on a function it was deprecated in v0.61.0 and removed in v0.63.0, a SHACL Violation |
 | 5.2.1 Dates | `rico:hasBeginningDate` / `rico:hasEndDate` → `rico:Date`; free text in `rico:date` |
 | 5.2.2 Description | `rico:generalDescription` |
 | 5.2.3 History | `rico:history` |
@@ -598,6 +598,7 @@ This pattern keeps the OpenRiC HTTP/API layer cleanly separated from the canonic
 
 | Version | Date | Notes |
 |---|---|---|
+| v0.63.0 | 2026-12-18 | The three forms deprecated in v0.61.0 are removed: `rico:conditionsOfAccess` on a repository, `rico:classification` on a function, and a node on `rico:authorizingMandate` are SHACL Violations, and the repository and agent schemas no longer take them. Servers send only the forms that replaced them. |
 | v0.62.0 | 2026-12-18 | A creator may be any agent class, `rico:Agent` when its kind is not known, with an Info asking for the kind (openric/spec#79 part 2). A record's parent by `rico:isOrWasPartOf` is deprecated; the reference service and the `subgraph-depth-1` and `subgraph-depth-2` fixtures give it as `rico:isOrWasIncludedIn` (#79). A Warning for `rico:hasDocumentaryFormType` outside its RiC-O domain, and a row for genre access points (#78) The three forms deprecated in v0.61.0 (`rico:conditionsOfAccess` on a repository, `rico:classification` on a function, a node on `rico:authorizingMandate`) now raise a SHACL Warning and are removed in v0.63.0. A record set's identifier and scope and content, and an activity's type, now report when they are missing (`sh:minCount 1`), at their existing Warning and Info severities. |
 | v0.61.5 | 2026-11-27 | §1.3 cites RiC-CM 1.0.1, the baseline named on the [RiC baseline page](../ric-baseline.html) since 8 November 2026, where the table still said 1.0. Checked change by change: no row changes (RiC-R079's wider domain is mapped by no row and is known issue K-15; the inverses of RiC-R080 to RiC-R086 were already specified). |
 | v0.58.0 | 2026-11-16 | 7.3 Names as entities: the kind of a name by `openricx:hasNameType` and the name-type vocabulary, and a translation by `openricx:isTranslationOf`. 7.7 The text of an instantiation: `openricx:transcript` and `openricx:alternativeText`. |
