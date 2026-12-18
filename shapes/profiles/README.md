@@ -6,7 +6,7 @@ The shapes in this directory are the **OpenRiC SHACL shapes decomposed by confor
 
 | File | Loads with | Shapes |
 |---|---|---|
-| [`always-on.shacl.ttl`](always-on.shacl.ttl) | every profile | `DateRangeShape`, `DocumentaryFormTypeDomainShape` |
+| [`always-on.shacl.ttl`](always-on.shacl.ttl) | every profile | `DateRangeShape`, `DocumentaryFormTypeDomainShape`, `ConditionsOfAccessDomainShape`, `ClassificationDomainShape`, `AuthorizingMandateTextShape` |
 | [`core-discovery.shacl.ttl`](core-discovery.shacl.ttl) | `--profile=core-discovery` | `RecordSetShape`, `RecordShape`, `PersonShape`, `CorporateBodyShape`, `FamilyShape`, `AgentNameShape`, `RepositoryShape` |
 | [`authority-context.shacl.ttl`](authority-context.shacl.ttl) | `--profile=authority-context` | `ProductionShape`, `AccumulationShape`, `ActivityShape`, `PlaceShape`, `PlaceNameShape`, `RuleShape` |
 | [`digital-object-linkage.shacl.ttl`](digital-object-linkage.shacl.ttl) | `--profile=digital-object-linkage` | `InstantiationShape`, `FunctionShape` |
