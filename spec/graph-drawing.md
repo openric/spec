@@ -59,7 +59,7 @@ In 3D, stated relations may carry a moving particle along the line; derived link
 
 ## 4. Three dimensions
 
-A 3D viewer keeps the same colours. It may turn each shape into a solid, as Heratio's RiC explorer does: round rectangle into a box, hexagon into a hexagonal prism, ellipse into a cylinder, octagon into an octagonal prism, pentagon into a pentagonal prism, diamond into an octahedron, triangle into a three-sided cone, barrel into a barrel, and tag into a dodecahedron, with a sphere as the fallback. @openric/viewer 0.5.0 does not do this yet: in 3D it draws each node as its name on a tag of the node's colour.
+A 3D viewer keeps the same colours and turns each shape into a solid: round rectangle into a box, hexagon into a hexagonal prism, octagon into an octagonal prism, pentagon into a pentagonal prism, diamond into an octahedron, triangle into a three-sided cone, barrel into a barrel, tag into a dodecahedron, and ellipse and anything else into a sphere. The entity in focus is larger, with white edges; derived links stay dashed. @openric/viewer draws these from 0.6.0, after Heratio's RiC explorer.
 
 ## 5. Icons
 
@@ -69,7 +69,7 @@ Icons become useful where one class covers things a reader wants told apart, for
 
 ## 6. Where it is implemented
 
-- [@openric/viewer](https://github.com/openric/viewer) 0.5.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links. A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
+- [@openric/viewer](https://github.com/openric/viewer) 0.6.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links, and the 3D solids (`shapeGeometry`). A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
 - [OpenRiC Workspace](https://workspace.openric.org) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
 - Heratio: the RiC explorer and the record page's graph panel, apart from the holder's octagon.
 
