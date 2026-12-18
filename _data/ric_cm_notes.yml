@@ -1,0 +1,104 @@
+# OpenRiC's plain-language notes on the RiC-CM 1.0.1 entities, shown beside
+# the quoted definitions on /learn/entities/. This is OpenRiC's wording, not
+# ICA-EGAD's, and it has not yet been reviewed by practising archivists outside
+# the project. Keyed by entity code. "avoid" names the neighbour people confuse
+# it with. Keep to RiC-CM: no attribute or relation that the standard lacks.
+
+RiC-E01:
+  plain: The root of the model. Every other entity is a kind of Thing, which is why Name, Identifier and General Description, and relations such as "is related to", apply everywhere.
+  use: You will rarely describe something as a plain Thing. It matters because it explains what every entity inherits.
+  avoid: Do not use Thing as a catch-all for something you have not yet decided how to model; decide first.
+
+RiC-E02:
+  plain: The umbrella for the three kinds of recorded information an archive describes - record sets, records and record parts. It replaces ISAD(G)'s "unit of description".
+  use: You describe one of its three kinds, never a bare Record Resource. Most of the attributes archivists know from ISAD(G) sit here and are inherited by all three.
+  avoid: It is not a level of arrangement. Fonds, series and file are not RiC-CM entities; they are kinds of Record Set.
+
+RiC-E03:
+  plain: A group of records brought together by an agent for a reason - a fonds, a series, a file, a collection. Its identity comes from its members.
+  use: Use it whenever you describe an aggregation. Say which kind it is with Record Set Type, and link it to the records in it.
+  avoid: A Record Set that sits under another in a catalogue is not a subclass of it. Arrangement is a relation (has or had part / includes), not inheritance.
+  workspace: {label: "the Smuts funeral scrapbook, a Record Set in Workspace", url: "https://workspace.openric.org/discover/records/01a1f4da-cb39-7308-81a3-b88da21e921c"}
+
+RiC-E04:
+  plain: One unit of recorded content - a letter, a photograph, a deed, an email. Its identity comes from the record itself, and it must have been instantiated at least once.
+  use: Use it for the item you would cite on its own. A record can contain other records and can have parts.
+  avoid: The physical or digital copy is an Instantiation, not the Record. One record can have many instantiations.
+  workspace: {label: "page 1 of the Smuts scrapbook, a Record", url: "https://workspace.openric.org/discover/records/01a1f4da-cba3-739d-b65c-eced7038ee1a"}
+
+RiC-E05:
+  plain: A component of a record that has its own content but is part of the record's completeness - a seal on a deed, an attachment to an email.
+  use: Use it when the part needs its own description or relations, such as its own author.
+  avoid: Do not use it for a record inside a record set; that is a Record. A part has no existence as a record on its own.
+
+RiC-E06:
+  plain: The record made concrete on a carrier - the paper, the microfilm, the TIFF scan, the born-digital file. It is how the content travels through time and space.
+  use: Use one per carrier you hold or know of, and link each to its record. A scan derived from a paper original is usually a second instantiation of the same record.
+  avoid: A new instantiation is not automatically a new record. Whether a derived copy is a new record depends on its context, as RiC-CM says.
+  workspace: {label: "the photograph of that page, an Instantiation", url: "https://workspace.openric.org/api/ric/v1/instantiations/01a1f4da-cbe7-7050-862d-930cd98c6191"}
+
+RiC-E07:
+  plain: Anything that acts - a person, a group, a position or a mechanism. Agents create, receive, hold and manage records and perform activities.
+  use: Describe the specific kind you have. Agent itself is the umbrella that explains what all four inherit.
+  avoid: Agent is not the same as Corporate Body. Families, positions and mechanisms are agents too.
+
+RiC-E08:
+  plain: An individual human being.
+  use: Use it for any named or identifiable individual who acts in relation to records, including authors, senders, addressees and holders.
+  avoid: A person acting in an official role may be better linked through a Position, so the role outlives the holder.
+
+RiC-E09:
+  plain: Two or more agents acting together as one. Family and Corporate Body are its two kinds.
+  use: Use the specific kind where you can. RiC-CM allows a group that is neither; its own example is the electorate of an election.
+  avoid: A group of records is a Record Set, not a Group.
+
+RiC-E10:
+  plain: People related by birth, marriage, adoption, civil union or similar bonds, acting together as an agent.
+  use: Use it when a family creates or accumulates records as a family, as with many private archives.
+  avoid: Do not create a Family just to connect two relatives; a relation between two Persons may be enough.
+
+RiC-E11:
+  plain: An organised group with a recognised identity that acts as an agent - a ministry, a company, a club, a congregation.
+  use: Use it for the bodies ISAAR(CPF) called corporate bodies. Its history, mandates and changes over time can each be related.
+  avoid: A department's functions are Activities or a Rule, not attributes of the body.
+
+RiC-E12:
+  plain: The functional role of a person within a group, which exists whether or not anyone holds it - Town Clerk, Archivist, Registrar.
+  use: Use it when records are created in an office's name and the office outlasts the people in it.
+  avoid: Do not use it for a job title held by one person once; a relation between the Person and the group may be enough.
+
+RiC-E13:
+  plain: A process or system made by a person or group that performs an activity - software that generates records, a sensor, an automated workflow.
+  use: Use it when a machine or system, not a person, is responsible for creating or changing records.
+  avoid: A mechanism acts on rules set by the agent that designed it. When a person merely used a tool, the person is still the agent.
+
+RiC-E14:
+  plain: Something that happens in time and space. Activity is its kind that is done for a purpose.
+  use: Use it for happenings that are not done by an agent for a purpose, such as a fire or a flood that affected records.
+  avoid: If an agent did it for a reason, it is an Activity.
+
+RiC-E15:
+  plain: Something done by an agent for a purpose - a function, a business process, a transaction, a single act such as issuing a licence.
+  use: Use it to say what records result from and who performed the work. RiC-CM uses Activity for what ISDF called a function; in a corporate or government setting an activity may also be called a function.
+  avoid: Do not confuse it with a Rule. The licensing regulation is a Rule; issuing licence 4021 is an Activity.
+  workspace: {label: "the state funeral of General Smuts, an Activity", url: "https://workspace.openric.org/api/ric/v1/activities/01a1f4db-0889-7205-8683-81591e19c61e"}
+
+RiC-E16:
+  plain: Conditions that govern the existence, responsibility or authority of an agent, or how an activity is done - a law, a policy, a procedure, a retention schedule.
+  use: Use it for anything that regulates agents, activities or records, and link it to what it regulates.
+  avoid: A rule that delegates authority to an agent is a Mandate, its narrower kind.
+
+RiC-E17:
+  plain: A rule by which one agent gives responsibility or authority to another - an act establishing a department, a delegation of powers.
+  use: Use it when the point of the rule is to empower an agent to perform activities.
+  avoid: A general policy that empowers no one in particular is a Rule, not a Mandate.
+
+RiC-E18:
+  plain: Chronological information that helps identify or place an entity in time. RiC-CM makes dates entities so they can be shared and related, not only typed into a field.
+  use: Use it when a date needs to be identified, qualified (approximate, uncertain) or linked to several entities.
+  avoid: Do not invent precision. Keep the date as written in Expressed Date, and say it is approximate or uncertain with Date Qualifier.
+
+RiC-E22:
+  plain: A bounded, named geographic area - a jurisdiction, a man-made structure such as a building, or a natural feature. Places are historical; they begin, end and change their boundaries.
+  use: Use it for places that records are about, were created in or are associated with, for a jurisdiction an agent has authority in, and for an agent's location.
+  avoid: Do not make a new Place for every boundary change or later name; one Place can carry its history, dates and coordinates.

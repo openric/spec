@@ -42,6 +42,7 @@ Worth stating plainly, because an access contract is easy to mistake for a land 
 - **Wikidata** owns shared external identity. OpenRiC reconciles against it rather than competing with it.
 - **The standards you already run.** ISAD(G), ISAAR(CPF), ISDF and ISDIAH description maps forward; it does not have to be rewritten first.
 - **Your catalogue.** OpenRiC is a contract over data, not a system to migrate into.
+- **Other ways of applying RiC.** RiC-O is one technical implementation of RiC-CM, and OpenRiC's profiles are one set of exchange conventions. A system can apply RiC-CM with a relational database, as OpenRiC Workspace does, provided its meaning stays faithful. [RiC-CM, RiC-O and other implementations](/ric-baseline.html#ric-cm-ric-o-and-other-implementations) explains the difference.
 
 ## Honest state of things
 

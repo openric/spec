@@ -74,6 +74,7 @@ The scattering of the ashes shows the rule at its strictest. No source we hold d
 **Where you might decide differently.**
 - The Star is recorded as the creator of page 1 because it is named there, but it created the *cutting*. Whoever pasted it in made the page, and that person is unknown. This sits awkwardly with example 1, which treats the page as the compiler's deliberate whole. Describing each cutting as its own Record would put the newspaper's authorship where it belongs.
 - You could publish the scattering with a broad date such as "after 16 September 1950". That is true, and it would make the event visible. We held back because the range would have no closing date to rest on.
+- RiC-CM 1.0.1 would call the death an Event (RiC-E14), not an Activity: no agent did it for a purpose, and RiC-CM keeps Activity for purposeful acts. We recorded it as an Activity because Workspace has no Event kind; RiC-O 1.1 has `rico:Event`, and a stricter description would use it.
 - The funeral's five named participants come from captions and reports. A stricter description would record each one's role, or cite the page that names them as evidence on the relation.
 
 **How far to trust these relations.** The 166 relations to people, places and events were proposed from the pages' text and a research note. For this demonstration they were accepted in two batches, 54 and then 112, and were not checked one by one against their sources. The Workspace shows them as accepted; read them as a worked illustration, and check a relation before you cite it.
