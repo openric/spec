@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.62.0 - 2026-12-18
+
+Creator kinds, a record's parent as included in, the documentary form domain, Warnings for the forms deprecated in v0.61.0 (#79, #78)
+
+Approved by: Dr Johan Pieterse, 2026-12-18
+
 ## v0.61.13 - 2026-12-04
 
 Defect: three shape faults found with the sample data of Kuboyama's Records in Contexts: An Introduction - RuleShape accepts a rule with only a title (a missing rule type is a Warning); RepositoryShape checks the holders, not the records; the 24 'should' shapes that could never report now have sh:minCount 1 at their Warning or Info severity; the shapes check fails on a message-only shape and tests that every 'should' shape fires

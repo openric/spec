@@ -1,9 +1,9 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-16T14:44:29Z",
+  "run_at": "2026-12-18T10:00:30Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.openric.org/api/ric/v1",
-  "probe_revision": "13a040c",
+  "probe_revision": "b2640fd",
   "read_only": true,
   "runs": [
     {
@@ -18,17 +18,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -38,7 +38,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -52,13 +52,18 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:35:58Z",
+      "run_at": "2026-12-18T09:51:13Z",
       "results": []
     },
     {
@@ -73,17 +78,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -93,7 +98,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -107,13 +112,18 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:34:42Z",
+      "run_at": "2026-12-18T09:49:54Z",
       "results": []
     },
     {
@@ -128,17 +138,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -148,7 +158,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -162,13 +172,18 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:40:28Z",
+      "run_at": "2026-12-18T09:56:22Z",
       "results": []
     },
     {
@@ -183,17 +198,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -203,7 +218,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -217,93 +232,43 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:43:01Z",
+      "run_at": "2026-12-18T09:58:59Z",
       "results": []
     },
     {
       "profiles": [
         "graph-traversal"
       ],
-      "verdict": "pass",
-      "counts": {
-        "pass": 8,
-        "fail": 0,
-        "skip": 0
-      },
-      "service": {
-        "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
-        "spec_version": "0.61.13",
-        "declared": [
-          {
-            "id": "core-discovery",
-            "version": "0.7.1",
-            "conformance": "full"
-          },
-          {
-            "id": "authority-context",
-            "version": "0.5.0",
-            "conformance": "full"
-          },
-          {
-            "id": "graph-traversal",
-            "version": "0.7.1",
-            "conformance": "full"
-          },
-          {
-            "id": "digital-object-linkage",
-            "version": "0.8.0",
-            "conformance": "full"
-          },
-          {
-            "id": "round-trip-editing",
-            "version": "0.7.0",
-            "conformance": "full"
-          },
-          {
-            "id": "export-only",
-            "version": "0.10.0",
-            "conformance": "full"
-          },
-          {
-            "id": "sparql-access",
-            "version": "0.1.0",
-            "conformance": "full"
-          }
-        ]
-      },
-      "run_at": "2026-12-16T14:39:15Z",
-      "results": []
-    },
-    {
-      "profiles": [
-        "provenance-event"
-      ],
       "verdict": "fail",
       "counts": {
-        "pass": 9,
+        "pass": 6,
         "fail": 1,
         "skip": 1
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -313,7 +278,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -327,19 +292,90 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:37:53Z",
+      "run_at": "2026-12-18T09:55:08Z",
       "results": [
         {
           "status": "FAIL",
-          "check": "GET / declares provenance-event",
-          "http": "200"
+          "check": "graph root is the seed's API @id (invariant 7)",
+          "http": "https://w3id.org/openric/default/place/912324"
         },
+        {
+          "status": "SKIP (no record or agent node the API serves)",
+          "check": "a record or agent node dereferences to itself (invariant 7)",
+          "http": "--"
+        }
+      ]
+    },
+    {
+      "profiles": [
+        "provenance-event"
+      ],
+      "verdict": "pass-with-skips",
+      "counts": {
+        "pass": 10,
+        "fail": 0,
+        "skip": 1
+      },
+      "service": {
+        "name": "RIC-O Linked Data API",
+        "version": "0.18.31",
+        "spec_version": "0.61.13",
+        "declared": [
+          {
+            "id": "core-discovery",
+            "version": "0.7.2",
+            "conformance": "full"
+          },
+          {
+            "id": "authority-context",
+            "version": "0.5.1",
+            "conformance": "full"
+          },
+          {
+            "id": "graph-traversal",
+            "version": "0.7.1",
+            "conformance": "full"
+          },
+          {
+            "id": "digital-object-linkage",
+            "version": "0.8.1",
+            "conformance": "full"
+          },
+          {
+            "id": "round-trip-editing",
+            "version": "0.7.0",
+            "conformance": "full"
+          },
+          {
+            "id": "export-only",
+            "version": "0.10.0",
+            "conformance": "full"
+          },
+          {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
+            "id": "sparql-access",
+            "version": "0.1.0",
+            "conformance": "full"
+          }
+        ]
+      },
+      "run_at": "2026-12-18T09:53:11Z",
+      "results": [
         {
           "status": "SKIP (needs a graph walk)",
           "check": "activity reachable from a record (§6.7)",
@@ -359,17 +395,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -379,7 +415,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -393,13 +429,18 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:41:36Z",
+      "run_at": "2026-12-18T09:57:31Z",
       "results": [
         {
           "status": "SKIP",
@@ -420,17 +461,17 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.28",
+        "version": "0.18.31",
         "spec_version": "0.61.13",
         "declared": [
           {
             "id": "core-discovery",
-            "version": "0.7.1",
+            "version": "0.7.2",
             "conformance": "full"
           },
           {
             "id": "authority-context",
-            "version": "0.5.0",
+            "version": "0.5.1",
             "conformance": "full"
           },
           {
@@ -440,7 +481,7 @@
           },
           {
             "id": "digital-object-linkage",
-            "version": "0.8.0",
+            "version": "0.8.1",
             "conformance": "full"
           },
           {
@@ -454,13 +495,18 @@
             "conformance": "full"
           },
           {
+            "id": "provenance-event",
+            "version": "0.10.1",
+            "conformance": "full"
+          },
+          {
             "id": "sparql-access",
             "version": "0.1.0",
             "conformance": "full"
           }
         ]
       },
-      "run_at": "2026-12-16T14:44:29Z",
+      "run_at": "2026-12-18T10:00:30Z",
       "results": []
     }
   ]

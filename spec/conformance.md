@@ -7,7 +7,7 @@ kind: spec
 
 # OpenRiC Conformance
 
-**Last revised in:** v0.54.0
+**Last revised in:** v0.62.0
 
 ---
 

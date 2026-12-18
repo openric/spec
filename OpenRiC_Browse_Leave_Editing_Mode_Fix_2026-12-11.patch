@@ -1,0 +1,21 @@
+diff --git a/demo/browse/index.html b/demo/browse/index.html
+--- a/demo/browse/index.html
++++ b/demo/browse/index.html
+@@ -198,6 +198,9 @@
+     .edit-banner {
+       display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+       padding: 0.6rem 1.5rem; background: #fef2f2;
+       border-bottom: 2px solid var(--danger); color: #7f1d1d; font-size: 0.87rem;
+     }
++    /* The author display:flex rule must not override the HTML hidden attribute. */
++    .edit-banner[hidden] { display: none; }
++
+     .edit-banner strong { color: var(--danger); text-transform: uppercase; letter-spacing: 0.04em; font-size: 0.78rem; }
+@@ -595,6 +598,7 @@
+     }
+     keyInput.addEventListener('input', () => { persist(); syncEditMode(); renderRows(); });
+     leaveEdit.addEventListener('click', () => {
++      cancelDelete(); // Close any pending destructive confirmation when leaving edit mode.
+       keyInput.value = '';
+       persist();
+       syncEditMode();

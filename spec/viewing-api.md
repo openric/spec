@@ -5,7 +5,7 @@ title: OpenRiC Viewing API
 
 # OpenRiC Viewing API
 
-**Last revised in:** v0.61.10
+**Last revised in:** v0.62.0
 
 ---
 

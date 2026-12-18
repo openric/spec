@@ -5,7 +5,7 @@ title: OpenRiC Graph Primitives
 
 # OpenRiC Graph Primitives
 
-**Last revised in:** v0.51.0
+**Last revised in:** v0.62.0
 
 ---
 
