@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to version 1.2.4.
+description: What OpenRiC Workspace does today, area by area, as released up to version 1.3.0.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>Version 1.2.4, released 18 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.2.4, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.3.0, released 18 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.3.0, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -44,7 +44,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - RiC-native forms, with ISAD(G), ISAAR(CPF), ISDIAH, DACS, RAD, Dublin Core and MODS layouts kept as labelled compatibility views.
 - A hierarchy tree beside every unit, inventories, finding aids and print views.
 - Review and publication per value and per language, publish gates, and publish readiness.
-- The institution's own fields on its entities, and form templates that show only the fields a kind of work needs.
+- The institution's own fields on its entities, and form templates that show only the fields a kind of work needs, exported and imported as JSON between installations.
 - Duplicate descriptions found by rules, compared and merged.
 - A dashboard of the work waiting as staff home, status badges and a summary at the top of each record, and a footer and catalogue colour each institution sets on the web.
 - An interface in English and Afrikaans, with French, Dutch, German, Portuguese, Spanish and the languages of Southern Africa in part, taken from PSIS's and Heratio's translations; an institution offers any language that has a translation file.
@@ -58,6 +58,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - Workflows and tasks: steps, claiming from the pool, assignment, teams by role, queues, service levels with warnings and escalation, and bulk operations.
 - Rights: RightsStatements.org, Creative Commons, copyright status, PREMIS grants, and Local Contexts Traditional Knowledge and Biocultural Labels, shown in the catalogue and carried in every export.
 - Embargoes on records and their files, with exceptions, warnings before they end and review dates.
+- A community's consent to a record, granted, refused or withdrawn, with warnings before it ends; once it no longer stands the record is withheld by an embargo until consent is recorded again.
 - Retention schedules and disposal classes, reviews, a disposal workflow with separation of duties, and destruction that keeps the description as evidence and issues a certificate that verifies.
 - Records management: a file plan whose nodes may be the institution's functions and activities, each record placed in one; file plans imported from spreadsheets, folder listings and EAD; e-mail captured from .eml and Outlook .msg files and declared as records; classification rules; record declaration that keeps a declared record from deletion outside its disposal; vital records; compliance assessments against ISO 15489, ISO 16175, MoReq2010, DoD 5015.2, ISO 30300 and ISO 23081.
 - POPIA governance: Information Officers, the processing register, impact assessments, consent, data subject and PAIA requests, complaints and security compromises; scanning records for personal information, redaction for the public, and screening before files are released.
