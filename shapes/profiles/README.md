@@ -6,11 +6,11 @@ The shapes in this directory are the **OpenRiC SHACL shapes decomposed by confor
 
 | File | Loads with | Shapes |
 |---|---|---|
-| [`always-on.shacl.ttl`](always-on.shacl.ttl) | every profile | `DateRangeShape` |
+| [`always-on.shacl.ttl`](always-on.shacl.ttl) | every profile | `DateRangeShape`, `DocumentaryFormTypeDomainShape` |
 | [`core-discovery.shacl.ttl`](core-discovery.shacl.ttl) | `--profile=core-discovery` | `RecordSetShape`, `RecordShape`, `PersonShape`, `CorporateBodyShape`, `FamilyShape`, `AgentNameShape`, `RepositoryShape` |
 | [`authority-context.shacl.ttl`](authority-context.shacl.ttl) | `--profile=authority-context` | `ProductionShape`, `AccumulationShape`, `ActivityShape`, `PlaceShape`, `PlaceNameShape`, `RuleShape` |
 | [`digital-object-linkage.shacl.ttl`](digital-object-linkage.shacl.ttl) | `--profile=digital-object-linkage` | `InstantiationShape`, `FunctionShape` |
-| [`graph-traversal.shacl.ttl`](graph-traversal.shacl.ttl) | `--profile=graph-traversal` | `RelationConsistencyShape`, `CreatorLinkShape`, `InstantiationLinkedFromRecordShape`, `OrphanedRecordShape`, `UnlinkedAgentShape`, `DuplicateIdentifierShape` |
+| [`graph-traversal.shacl.ttl`](graph-traversal.shacl.ttl) | `--profile=graph-traversal` | `RelationConsistencyShape`, `CreatorLinkShape`, `CreatorKindShape`, `InstantiationLinkedFromRecordShape`, `OrphanedRecordShape`, `UnlinkedAgentShape`, `DuplicateIdentifierShape` |
 
 The file naming matches the profile ids declared in `openric_conformance.profiles[].id` and accepted by `probe.sh --profile=<id>`.
 

@@ -150,4 +150,40 @@ for path in ("shapes/openric.shacl.ttl", "shapes/profiles/authority-context.shac
     if (ROOT / path).read_text().count(":RepositoryShape a"):
         repo = {local(report.value(r, SH.focusNode)) for r in results if shape_of(report, r) == "RepositoryShape"}
         check(f"{path}: RepositoryShape checks the holders, not the record", repo == {"holder", "keeper"}, str(sorted(repo)))
+# openric/spec#79 part 2: a creator of any agent class passes, one typed only rico:Agent gets an Info asking for its kind,
+# and a creator that is no agent is still a Violation.
+CREATORS = """
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix ex: <https://example.org/> .
+ex:a a rico:Record ; rico:title "By a person" ; rico:hasCreator ex:person .
+ex:b a rico:Record ; rico:title "By an agent of unknown kind" ; rico:hasCreator ex:unknown .
+ex:c a rico:Record ; rico:title "By a place" ; rico:hasCreator ex:place .
+ex:person a rico:Person ; rico:name "A person" .
+ex:unknown a rico:Agent ; rico:name "Kind not known" .
+ex:place a rico:Place ; rico:name "Not an agent" .
+"""
+data = Graph().parse(data=CREATORS, format="turtle")
+for path in ("shapes/openric.shacl.ttl", "shapes/profiles/graph-traversal.shacl.ttl"):
+    shapes = Graph().parse(ROOT / path, format="turtle")
+    _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
+    results = [r for r in report.subjects(None, SH.ValidationResult) if shape_of(report, r) in ("CreatorLinkShape", "CreatorKindShape")]
+    found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in results}
+    check(f"{path}: a creator of unknown kind gets an Info, a record whose creator is a place a Violation, a person nothing",
+          found == {("unknown", "Info"), ("c", "Violation")}, str(sorted(found)))
+# openric/spec#78: a documentary form type on a Record Set gets a Warning; on a Record or Record Part nothing.
+FORMS = """
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix ex: <https://example.org/> .
+ex:series a rico:RecordSet ; rico:title "Woodblock prints" ; rico:hasDocumentaryFormType ex:prints .
+ex:print a rico:Record ; rico:title "A print" ; rico:hasDocumentaryFormType ex:prints .
+ex:sheet a rico:RecordPart ; rico:title "A sheet" ; rico:hasDocumentaryFormType ex:prints .
+ex:prints a rico:DocumentaryFormType ; rico:name "Woodblock prints" .
+"""
+data = Graph().parse(data=FORMS, format="turtle")
+for path in ("shapes/openric.shacl.ttl", "shapes/profiles/always-on.shacl.ttl"):
+    shapes = Graph().parse(ROOT / path, format="turtle")
+    _, report, _ = pyshacl.validate(data, shacl_graph=shapes, inference="none")
+    found = {(local(report.value(r, SH.focusNode)), local(report.value(r, SH.resultSeverity))) for r in report.subjects(None, SH.ValidationResult)
+             if shape_of(report, r) == "DocumentaryFormTypeDomainShape"}
+    check(f"{path}: a documentary form type on a record set is a Warning, on a record or record part nothing", found == {("series", "Warning")}, str(sorted(found)))
 sys.exit(1 if failed else 0)
