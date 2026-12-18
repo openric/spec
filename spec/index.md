@@ -71,6 +71,7 @@ The previous "v0.1.0 frozen" / "v0.2.0 pending" framing referenced the original 
 
 ## See also
 
+- [Drawing a RiC graph](graph-drawing.html) - shapes, colours, lines and icons for RiC graphs (informative)
 - [Architecture](../architecture.html) - how the four public OpenRiC deployments fit together
 - [Guides](../guides/) - user-facing how-tos for the viewer and capture client
 - [Review OpenRiC](/review/) - the single way in for feedback: mappings, interoperability or archival usability, each with a question, an example and where to reply

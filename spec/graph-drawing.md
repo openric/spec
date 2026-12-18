@@ -1,0 +1,74 @@
+---
+layout: default
+title: Drawing a RiC graph - shapes, colours, lines and icons
+---
+
+# Drawing a RiC graph
+
+**Status:** Informative. Added on 18 December 2026.
+
+This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. The [OpenRiC Workspace](https://workspace.openric.org) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
+
+## 1. Rules
+
+1. **Shape and colour by RiC-O class.** Every node has a shape as well as a colour, taken from the table below by its `type`. A reader who cannot tell the colours apart can still tell the kinds apart ([WCAG 2.2](https://www.w3.org/TR/WCAG22/) success criterion 1.4.1, Use of Color).
+2. **Colour is never the only signal.** The shape, the label and the key carry the kind too.
+3. **A key is always shown**, naming each shape and colour that appears in the drawing.
+4. **Lines are named.** A relation stated in the description is a solid line with an arrow, labelled with the relation's name.
+5. **Derived links are dashed.** A link the software draws because two records share something (a creator, a holder, a place or a date), rather than because a description states it, is a dashed, faint line with no arrow. A reader should never mistake it for a stated relation.
+6. **The entity in focus is larger** than the others.
+7. **A picture for everyone.** Where the drawing needs JavaScript, the same graph is also available as a static picture or a list, with the same shapes and line styles.
+
+## 2. Shapes and colours
+
+Colours are given for a dark ground (the Workspace draws on `#0f2328`, Heratio on `#1a1a2e`) with white labels.
+
+| RiC-O class | Shape | Colour | Optional icon (Lucide) |
+|---|---|---|---|
+| `rico:RecordSet` | round rectangle | `#4ecdc4` | `folder` |
+| `rico:Record` | round rectangle | `#45b7d1` | `file-text` |
+| `rico:RecordPart` | round rectangle | `#96ceb4` | `file` |
+| `rico:Instantiation` | round rectangle | `#17a2b8` | `image` |
+| `rico:Person` | hexagon | `#dc3545` | `user` |
+| `rico:Family` | hexagon | `#e83e8c` | `users` |
+| `rico:CorporateBody` | ellipse | `#ffc107` | `building-2` |
+| a corporate body in the holder role (`openric:role = "repository"`) | octagon | `#ffc107` | `landmark` |
+| `rico:Place` | pentagon | `#fd7e14` | `map-pin` |
+| `rico:Date`, `rico:DateRange`, `rico:SingleDate` | diamond | `#74b816` | `calendar` |
+| `rico:Activity` and its kinds: production, accumulation, custody, transfer, publication, reproduction | triangle | `#6f42c1`; accumulation `#5f27cd`; custody, transfer, publication and reproduction `#7d5fff` | `workflow` |
+| `rico:Rule` | barrel | `#8e44ad` | `scale` |
+| `rico:Mechanism` | barrel | `#e74c3c` | `wrench` |
+| `openricx:Function` | barrel | `#6c757d` | `briefcase` |
+| `rico:Thing`, `rico:Concept`, `rico:DocumentaryFormType`, `rico:CarrierType`, `rico:ContentType` | tag | `#20c997` | `tag` |
+| anything else | ellipse | `#6c757d` | none |
+
+**The holder.** A repository is not a class of its own in RiC-O: it is a corporate body that holds records. Where a server marks that role ([Graph Primitives §5](graph-primitives.html)), a viewer draws it as an octagon, so the keeper of a record stands out from the bodies that made it.
+
+**Contrast.** Against the dark ground, most colours reach the 3:1 that WCAG 2.2 asks of graphical objects (success criterion 1.4.11). The activity purples (`#6f42c1`, `#5f27cd`) and the rule purple (`#8e44ad`) do not, at 2.1 to 2.8:1. For those kinds the shape and the label carry the meaning, which is one reason the shapes are part of the convention. A viewer on a light ground should check every colour again.
+
+## 3. Lines
+
+| Line | Style | Arrow | Label |
+|---|---|---|---|
+| A relation stated in a description | solid | yes, towards the target | the relation's name, e.g. *is or was held by* |
+| A derived "shares its context" link | dashed, `#9ca3af`, about 75% opacity | no | optional, what is shared |
+
+In 3D, stated relations may carry a moving particle along the line; derived links do not.
+
+## 4. Three dimensions
+
+A 3D viewer keeps the same colours and turns each shape into a solid: round rectangle into a box, hexagon into a hexagonal prism, ellipse into a cylinder, octagon into an octagonal prism, pentagon into a pentagonal prism, diamond into an octahedron, triangle into a three-sided cone, barrel into a barrel, and tag into a dodecahedron. A sphere is the fallback.
+
+## 5. Icons
+
+Icons inside the shapes are optional. Neither the Workspace nor Heratio uses them today; the shape and colour already carry the kind. A viewer that adds icons should take them from one open set, so that graphs from different software agree. The table above names icons from [Lucide](https://lucide.dev) (ISC licence), which sits with both open-source and AGPL software. An icon is an addition to the shape, never a replacement for it.
+
+Icons become useful where one class covers things a reader wants told apart, for instance a museum object and an archival file, which are both records in RiC-O.
+
+## 6. Where it is implemented
+
+- [@openric/viewer](https://github.com/openric/viewer) 0.5.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links. A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
+- [OpenRiC Workspace](https://workspace.openric.org) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
+- Heratio: the RiC explorer and the record page's graph panel, apart from the holder's octagon.
+
+Changes to this convention are proposed like any other change to the specification, through [Review OpenRiC](/review/).
