@@ -268,7 +268,8 @@ A server that emits a container as `rico:Thing` with `openric:localType`, as thi
 | 3.7.2 Rules or conventions | `rico:isOrWasRegulatedBy` → `rico:Rule` | Links to the ISAD/RAD/DACS rule; `dcterms:conformsTo` MAY also be sent |
 | 3.7.3 Dates of description | `openricx:hasDateRangeSet` (descriptive) | Distinct from record dates |
 | *(Subjects / access points)* | `rico:hasOrHadSubject` | |
-| *(Parent)* | `rico:isOrWasIncludedIn`, and `rico:isDirectlyIncludedIn` beside it | Written on the child, so a store with no reasoner holds the hierarchy; `rico:isDirectlyIncludedIn` is RiC-O 1.1's direct form, which a path query follows (`?r rico:isDirectlyIncludedIn+ <fonds>`). Inverse: `rico:includesOrIncluded` |
+| *(Genre access points)* | On a Record or Record Part, `rico:hasDocumentaryFormType` | RiC-O 1.1 gives the property no other domain, so a Record Set's genre is not sent with it (a Warning from v0.62.0, openric/spec#78). State the genre on the member Records where they are described; until they are, keep it out of the RDF and say so in the set's `rico:generalDescription` |
+| *(Parent)* | `rico:isOrWasIncludedIn`, and `rico:isDirectlyIncludedIn` beside it | Written on the child, so a store with no reasoner holds the hierarchy; `rico:isDirectlyIncludedIn` is RiC-O 1.1's direct form, which a path query follows (`?r rico:isDirectlyIncludedIn+ <fonds>`). Inverse: `rico:includesOrIncluded`. A record's parent by `rico:isOrWasPartOf` is deprecated from v0.62.0 (openric/spec#79): the shapes still accept it until it is removed in a later minor release. A place's parent stays `rico:isOrWasPartOf` |
 | *(Children)* | `rico:includesOrIncluded` | |
 | *(Repository)* | `rico:hasOrHadHolder` → `rico:CorporateBody` | |
 
@@ -597,6 +598,7 @@ This pattern keeps the OpenRiC HTTP/API layer cleanly separated from the canonic
 
 | Version | Date | Notes |
 |---|---|---|
+| v0.62.0 | 2026-12-18 | A creator may be any agent class, `rico:Agent` when its kind is not known, with an Info asking for the kind (openric/spec#79 part 2). A record's parent by `rico:isOrWasPartOf` is deprecated; the reference service and the `subgraph-depth-1` and `subgraph-depth-2` fixtures give it as `rico:isOrWasIncludedIn` (#79). A Warning for `rico:hasDocumentaryFormType` outside its RiC-O domain, and a row for genre access points (#78) |
 | v0.61.5 | 2026-11-27 | §1.3 cites RiC-CM 1.0.1, the baseline named on the [RiC baseline page](../ric-baseline.html) since 8 November 2026, where the table still said 1.0. Checked change by change: no row changes (RiC-R079's wider domain is mapped by no row and is known issue K-15; the inverses of RiC-R080 to RiC-R086 were already specified). |
 | v0.58.0 | 2026-11-16 | 7.3 Names as entities: the kind of a name by `openricx:hasNameType` and the name-type vocabulary, and a translation by `openricx:isTranslationOf`. 7.7 The text of an instantiation: `openricx:transcript` and `openricx:alternativeText`. |
 | v0.55.0 | 2026-10-20 | 6.6 Physical storage: a container is an `openricx:Container` with an `openricx:ContainerType`, what it holds points to it with `openricx:isOrWasStoredIn`, and it is placed in a `rico:Place` with `rico:hasOrHadLocation`; shelves, strongrooms and buildings are places. `rico:Thing` with `openric:localType` stays conformant. |

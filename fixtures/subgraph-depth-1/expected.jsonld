@@ -188,8 +188,8 @@
         {
             "source": "https://ric.theahg.co.za/informationobject/egyptian-boat",
             "target": "https://ric.theahg.co.za/informationobject/format-test-archive",
-            "predicate": "rico:isOrWasPartOf",
-            "label": "part of"
+            "predicate": "rico:isOrWasIncludedIn",
+            "label": "included in"
         },
         {
             "source": "https://ric.theahg.co.za/informationobject/egyptian-boat",

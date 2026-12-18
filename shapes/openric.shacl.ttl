@@ -549,3 +549,12 @@
 # They require the full RiC-O graph to be loaded and produce false positives
 # on single-entity API responses. Load them only when validating a whole
 # triple store.
+
+# openric/spec#78: RiC-O 1.1 gives rico:hasDocumentaryFormType the domain Record or Record Part. On anything else, a Record
+# Set above all, it is outside the ontology. A Warning from v0.62.0; a Violation after the deprecation period.
+:DocumentaryFormTypeDomainShape a sh:NodeShape ;
+    sh:targetSubjectsOf rico:hasDocumentaryFormType ;
+    sh:name "Documentary form type domain" ;
+    sh:severity sh:Warning ;
+    sh:or ( [ sh:class rico:Record ] [ sh:class rico:RecordPart ] ) ;
+    sh:message "rico:hasDocumentaryFormType applies to a Record or Record Part (RiC-O 1.1 domain), not to this node" .
