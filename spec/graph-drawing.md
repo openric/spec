@@ -25,20 +25,20 @@ This page is a drawing convention, not a conformance requirement. A server is co
 
 Colours are given for a dark ground (the Workspace draws on `#0f2328`, Heratio on `#1a1a2e`) with white labels.
 
-| RiC-O class | Shape | Colour | Optional icon (Lucide) |
+| RiC-O class | Shape | Colour | Icon (Phosphor, Fill weight) |
 |---|---|---|---|
-| `rico:RecordSet` | round rectangle | `#4ecdc4` | `folder` |
+| `rico:RecordSet` | round rectangle | `#4ecdc4` | `archive` |
 | `rico:Record` | round rectangle | `#45b7d1` | `file-text` |
 | `rico:RecordPart` | round rectangle | `#96ceb4` | `file` |
 | `rico:Instantiation` | round rectangle | `#17a2b8` | `image` |
-| `rico:Person` | hexagon | `#dc3545` | `user` |
-| `rico:Family` | hexagon | `#e83e8c` | `users` |
-| `rico:CorporateBody` | ellipse | `#ffc107` | `building-2` |
-| a corporate body in the holder role (`openric:role = "repository"`) | octagon | `#ffc107` | `landmark` |
+| `rico:Person` | hexagon | `#dc3545` | `user-circle` |
+| `rico:Family` | hexagon | `#e83e8c` | `users-three` |
+| `rico:CorporateBody` | ellipse | `#ffc107` | `buildings` |
+| a corporate body in the holder role (`openric:role = "repository"`) | octagon | `#ffc107` | `bank` |
 | `rico:Place` | pentagon | `#fd7e14` | `map-pin` |
-| `rico:Date`, `rico:DateRange`, `rico:SingleDate` | diamond | `#74b816` | `calendar` |
-| `rico:Activity` and its kinds: production, accumulation, custody, transfer, publication, reproduction | triangle | `#6f42c1`; accumulation `#5f27cd`; custody, transfer, publication and reproduction `#7d5fff` | `workflow` |
-| `rico:Rule` | barrel | `#8e44ad` | `scale` |
+| `rico:Date`, `rico:DateRange`, `rico:SingleDate` | diamond | `#74b816` | `calendar-blank` |
+| `rico:Activity` and its kinds: production, accumulation, custody, transfer, publication, reproduction | triangle | `#6f42c1`; accumulation `#5f27cd`; custody, transfer, publication and reproduction `#7d5fff` | `pen-nib` |
+| `rico:Rule` | barrel | `#8e44ad` | `scales` |
 | `rico:Mechanism` | barrel | `#e74c3c` | `wrench` |
 | `openricx:Function` | barrel | `#6c757d` | `briefcase` |
 | `rico:Thing`, `rico:Concept`, `rico:DocumentaryFormType`, `rico:CarrierType`, `rico:ContentType` | tag | `#20c997` | `tag` |
@@ -63,9 +63,11 @@ A 3D viewer keeps the same colours and turns each shape into a solid: round rect
 
 ## 5. Icons
 
-Icons inside the shapes are optional. Neither the Workspace nor Heratio uses them today; the shape and colour already carry the kind. A viewer that adds icons should take them from one open set, so that graphs from different software agree. The table above names icons from [Lucide](https://lucide.dev) (ISC licence), which sits with both open-source and AGPL software. An icon is an addition to the shape, never a replacement for it.
+The icon set is [Phosphor](https://phosphoricons.com), in its Fill weight (MIT licence, so no credit is needed on screen). Dr Johan Pieterse chose it on 18 December 2026 from six open sets compared side by side, because one even set covers every RiC kind: a profile for a person, three figures for a family, an archive box for a record set, a bank for the repository, a pen nib for an activity, scales for a rule. The table above names the icon for each kind.
 
-Icons become useful where one class covers things a reader wants told apart, for instance a museum object and an archival file, which are both records in RiC-O.
+An icon sits inside the shape, never in place of it: the shape and colour still carry the kind for anyone who cannot see the icon. On the light fills (the yellows, the record teals, the date green and the place orange) the icon is drawn dark, `#0f2328`; on the others, white, so that it keeps 3:1 contrast. Icons are optional for a viewer, but a viewer that shows them uses these.
+
+Icons help most where one class covers things a reader wants told apart, for instance a museum object and an archival file, which are both records in RiC-O; a viewer may then pick a more specific Phosphor icon for the record's form, as long as its shape stays the record's.
 
 ## 6. Where it is implemented
 
