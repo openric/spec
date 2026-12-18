@@ -6,6 +6,12 @@ Newest first. From the release after v0.43.14, `bin/release` writes each entry, 
 
 Removes the three forms deprecated in v0.61.0: rico:conditionsOfAccess on a repository, rico:classification on a function and a node on rico:authorizingMandate are Violations
 
+Migration notes, for servers and clients:
+
+- Servers: a repository's access conditions go out only as rico:isOrWasRegulatedBy a rico:Rule of type access-rule, the text in rico:generalDescription; a function's classification only as rico:hasActivityType a rico:ActivityType with the code as rico:name; a Mandate entity only by rico:authorizedBy, and rico:authorizingMandate only as text. The old forms now fail the shapes, and the repository and agent schemas refuse them.
+- Clients: nothing to change if you read the forms introduced in v0.61.0. A reader that takes files written before v0.63.0 may go on reading the old forms.
+- The reference service stopped sending the old forms in v0.19.3 and OpenRiC Workspace in 1.3.1, both before this release.
+
 Approved by: Dr Johan Pieterse, 2026-12-18
 
 ## v0.62.0 - 2026-12-18
