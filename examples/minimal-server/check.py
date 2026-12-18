@@ -17,7 +17,7 @@ Read-only. Exits non-zero if anything fails.
 Against a public server, pace the requests: the reference service allows 60 a
 minute, and a full check makes about a hundred.
 
-    BASE=https://ric.theahg.co.za/api/ric/v1 PAUSE=1.1 python3 examples/minimal-server/check.py
+    BASE=https://ric.openric.org/api/ric/v1 PAUSE=1.1 python3 examples/minimal-server/check.py
 """
 
 import json

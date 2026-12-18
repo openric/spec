@@ -76,7 +76,7 @@ Consumers MUST read this field before issuing any requests that depend on a spec
 The `conformance/probe.sh` script (shipped in this repo) supports profile-scoped testing:
 
 ```bash
-BASE=https://ric.theahg.co.za/api/ric/v1 bash conformance/probe.sh --profile=core-discovery
+BASE=https://ric.openric.org/api/ric/v1 bash conformance/probe.sh --profile=core-discovery
 ```
 
 The probe reads the server's declared profiles at `GET /`, runs the endpoint-specific checks for each, and emits a pass/fail report per profile per endpoint. A server that declares a profile but fails any of its required endpoints fails conformance for that profile, regardless of what it does elsewhere.

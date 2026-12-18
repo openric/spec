@@ -8,7 +8,7 @@
  *
  * WHY THIS EXISTS
  * OpenRiC is four independently deployed surfaces - openric.org, the reference
- * API at ric.theahg.co.za, viewer.openric.org and capture.openric.org. That
+ * API at ric.openric.org, viewer.openric.org and capture.openric.org. That
  * modularity is one of the project's strongest technical claims and is not
  * being given up. But a visitor should not have to reason about it, and until
  * now each surface had its own header, its own type stack and its own idea of

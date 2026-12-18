@@ -20,7 +20,7 @@ RiC describes archival material as **entities** joined by **relations**. Get the
 | **Instantiation** | RiC-E06 | A carrier of a record - the paper, the file, the print, the scan |
 | **Rule** | RiC-E16 | A mandate, statute or retention policy governing records |
 
-Browse every entity, attribute and relation in the **[RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/)** - it shows **declared vs inherited** members so you always know where an attribute comes from.
+Browse every entity, attribute and relation in the **[RiC-CM navigator](https://ric.openric.org/reference/ric-cm/)** - it shows **declared vs inherited** members so you always know where an attribute comes from.
 
 ## Record vs Record Set vs Record Part
 

@@ -1,6 +1,6 @@
 {
   "voice": "en_US-ljspeech-high",
-  "_note": "Narration for the OpenRiC five-minute demonstration. Ids match the marks in record.js exactly; a mark without an entry fails the build, which is the behaviour we want. Written as normal prose - pronunciation rules (RiC as Rick, RiC-O as Rick Oh, glTF, BM-125320) live in speak.py, not here, so this stays readable for whoever edits it next. Reflects the state of openric.org, viewer.openric.org and ric.theahg.co.za on 28 September 2026, after two incoherent activity rows were removed.",
+  "_note": "Narration for the OpenRiC five-minute demonstration. Ids match the marks in record.js exactly; a mark without an entry fails the build, which is the behaviour we want. Written as normal prose - pronunciation rules (RiC as Rick, RiC-O as Rick Oh, glTF, BM-125320) live in speak.py, not here, so this stays readable for whoever edits it next. Reflects the state of openric.org, viewer.openric.org and ric.openric.org on 28 September 2026, after two incoherent activity rows were removed.",
   "scenes": [
     {
       "id": "01-title",

@@ -4,7 +4,7 @@
   "audience": "Film archives, broadcast & audiovisual collections",
   "intro": "A film exists once intellectually but in many physical elements — camera negative, viewing print, digital master. The key RiC move is to keep the work as one Record and model each element as an Instantiation, so they're comparable and none is mistaken for a separate film. This scenario branches single-film vs collection, attaches the makers, then captures the elements.",
   "question": "Is a film a Record, and the negative, print and digital master all Instantiations of it? Who are the creators?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "One work, its makers, and every surviving element.",
     "summary": "The film is a Record (or the collection a Record Set); directors and studios are reusable Agents; and the negative, print and digital master are Instantiations of the one Record. You can now answer 'which elements of this film survive, and in what condition' — and find everything a studio produced.",
     "links": [
-      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E06" },
+      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E06" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

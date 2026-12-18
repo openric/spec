@@ -63,7 +63,7 @@ permalink: /ask/
 
 <script>
 (function () {
-  var API = "https://ric.theahg.co.za/api/ric/v1/ask";
+  var API = "https://ric.openric.org/api/ric/v1/ask";
   var form = document.getElementById("ask-form");
   var btn = document.getElementById("ask-submit");
   var msg = document.getElementById("ask-msg");

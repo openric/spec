@@ -24,7 +24,7 @@ Before you start, two things about what you are reviewing. OpenRiC is an indepen
 **Five minutes.** Open one demonstration record as the API serves it:
 
 ```bash
-curl -s https://ric.theahg.co.za/api/ric/v1/records/cat-in-arms
+curl -s https://ric.openric.org/api/ric/v1/records/cat-in-arms
 ```
 
 Then put it next to the [class mapping](/spec/mapping.html#6-class-mapping) and [property mapping](/spec/mapping.html#7-property-mapping) tables and ask whether each field ended up where you would have put it. If you would rather see a whole description followed end to end, [OpenRiC in five minutes](/five-minutes/) does that with one object.

@@ -26,6 +26,9 @@ Yes - the Round-Trip Editing profile covers POST/PATCH/DELETE with an audit trai
 **How is AI-suggested data handled?**
 The [modelling wizard](/help/the-modelling-wizard/) can propose models, validated against RiC-CM before display. The draft [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html) requires any machine-asserted data to be visibly distinguishable from documented fact (`prov:wasGeneratedBy`; absence ⇒ asserted fact).
 
+**What is CDKR, and do I have to implement it?**
+No. [CDKR](/cdkr/) is a research proposal about saving and repeating a researcher's question over RiC data. It is not part of the specification, and no profile or conformance test asks for it. See [Contextual lenses](/help/contextual-lenses/).
+
 **How do I know a server is conformant?**
 Run the [conformance probe](/help/conformance-and-profiles/) and check the profiles it declares at `GET /api/ric/v1/`.
 

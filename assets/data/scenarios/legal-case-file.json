@@ -4,7 +4,7 @@
   "audience": "Court & tribunal archives, legal records, government case files",
   "intro": "A case file is created by a court but is about its parties. This scenario branches single-file vs a series, records the court as creator, and — the part people skip — models the parties as Agents who are the subject of the file, so the file is findable by person, not just by case number.",
   "question": "Is a case file a Record? Who is the creator, and how do I record the parties involved?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "Case file, court and parties — findable by person.",
     "summary": "The file is a Record (or the run a Record Set); the court is its creating Agent (has_creator); and the parties are Agents the file is about (has_or_had_subject). The case stops being reachable only by case number and becomes findable by the people it concerns — and linkable to everything else about them.",
     "links": [
-      { "label": "Agent (RiC-E07) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E07" },
+      { "label": "Agent (RiC-E07) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E07" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

@@ -21,7 +21,7 @@ Optional, for the relation crosswalk:
     the RiC-O 1.1 list of object properties (CSV, from ICA-EGAD/RiC-O), whose
     "Corresponding component in RiC-CM" column names the RiC-CM relation; and
     the reference service's relation codes, saved from
-    https://ric.theahg.co.za/api/ric/v1/vocabulary/ric_relation_type with an
+    https://ric.openric.org/api/ric/v1/vocabulary/ric_relation_type with an
     "emitted" field per item: the predicate the service sends, which renames
     older names to RiC-O 1.1 (openric/service, AhgRic\\Support\\RicoTerms)
 
@@ -35,7 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = 'https://github.com/ICA-EGAD/RiC-CM/blob/1.0.1/current-version/RiC-CM-1.0.1.pdf'
-NAV = 'https://ric.theahg.co.za/reference/ric-cm/1.0.1'
+NAV = 'https://ric.openric.org/reference/ric-cm/1.0.1'
 FIELDS = ('ID', 'Name', 'Definition', 'Scope Notes', 'Examples', 'Comments', 'Domain/Range', 'Cardinality',
           'Relation types', 'Broader relations', 'Narrower relations', 'Datatype', 'Value schema', 'Obligation',
           'Repeatability')

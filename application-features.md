@@ -1,14 +1,14 @@
 ---
 layout: default
 title: Workspace features
-description: What OpenRiC Workspace does today, area by area, as released up to v0.0.160. In development; not yet released for use.
+description: What OpenRiC Workspace does today, area by area, as released up to version 1.1.0.
 permalink: /application/features/
 kind: current
 ---
 
 # Workspace features
 
-<p class="callout"><strong>In development, not yet released for use.</strong> This page lists what OpenRiC Workspace does in its development releases, up to v0.0.160 of 16 November 2026, which run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.1.0, released 17 December 2026.</strong> This page lists what OpenRiC Workspace does, up to version 1.1.0, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of the Workspace copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -54,6 +54,7 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - Accessions after the CAAIS profile: intake, checklists, appraisal, valuation, containers, rights and deaccessions, each accession exported as an activity with its donor taking part.
 - Donor agreements with their rights, restrictions, reminders and documents.
 - Provenance and custody history, each step an activity affecting the record.
+- Condition reports on a unit of description or one of its carriers: who examined it and when, its condition, the damage found and where, the treatment advised, photographs, and the date of the next check; earlier reports are kept, and a list shows what is due for a check and what is at risk. For staff only, never public or exported.
 - Workflows and tasks: steps, claiming from the pool, assignment, teams by role, queues, service levels with warnings and escalation, and bulk operations.
 - Rights: RightsStatements.org, Creative Commons, copyright status, PREMIS grants, and Local Contexts Traditional Knowledge and Biocultural Labels, shown in the catalogue and carried in every export.
 - Embargoes on records and their files, with exceptions, warnings before they end and review dates.
@@ -73,9 +74,14 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 ## Discovery and search
 
 - A public catalogue that needs no sign-in, with full-text search and facets, pages for every kind of entity, and the relationship graph around each in 2D or 3D, also given as a list for screen readers and keyboards.
+- Contextual lenses, the first implementation of the [CDKR framework](/cdkr/): a saved question that starts from chosen entities, follows chosen relations up to three steps, and counts only the relations its maker allows. It can be limited to a period or a place. The result shows as a graph, a table, a timeline, a map or an inventory, says what each relation rests on, and holds only what its reader may see. A lens is private, shared with the institution, or public; public ones are linked from the catalogue's home page and offered above the results of a search that names them. Experimental: off until an installation names the module.
+- An imported finding aid kept as evidence: it becomes a record of its own with its file and checksum, later editions stand beside earlier ones, and what each says of a unit is shown next to the current description. Staff may take its wording as a draft.
+- A lens result frozen to be cited: it gets a persistent address, stays as it was found, and is cited in APA, Chicago, MLA, BibTeX, RIS, CSL-JSON or EndNote. It gives nobody a right to read: it is checked each time against what its reader may see that day. A withdrawn one says only when and why. A research project's replication pack holds those its analysis names.
 - A search that finds nothing shows the closest titles, said to be close matches, and a search may be a regular expression, under a time limit; both see only what the words would.
 - Staff search with saved searches and statistics.
 - An assistant in the catalogue that answers from published records only and cites them, and one for staff over what they may read and the help guides (AI, off until switched on). It refuses questions that try to change it, and the public one has a daily limit the institution sets.
+- A graph explorer over what is published, usable by keyboard alone, whose names link to their pages and which says when nothing answers a question.
+- Search totals and facets count only what the reader may read.
 - Usage statistics that keep no visitor's address.
 - Access requests for restricted material, and email delivery that stops writing to addresses that bounced.
 
@@ -117,8 +123,11 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 ## Security and operations
 
 - Roles and permissions per entity, where a denial wins, and accounts that never act on another institution's records.
+- A Content-Security-Policy on every page, a security.txt, outbound calls to public addresses only, and crafted archives and XML refused.
+- A Theme menu on every page: automatic, light or dark.
 - A test that tries every address naming an object as another institution's administrator and as an account with no role, run on every build.
 - A deployment check of the configuration before every release, and a deploy that refuses a release unless every CI job passed on its exact commit and its tag is signed.
+- An error log for operators: every fault met on a page, in a background job or a scheduled command, kept and counted until it is resolved, its open count shown on the Operations page and in the monitoring figures.
 - Every outside program (converters, format identification, text extraction) run under limits of time, memory and file size, and on a server without outside network.
 - Accessibility checked against WCAG 2.2 AA on seventeen public and staff pages, and the demonstration's main steps by keyboard alone, on every release.
 - Experimental modules off until an installation names them; what is supported is listed with why.
@@ -126,8 +135,8 @@ Much of the Workspace copies what Heratio and AtoM-based systems already do, fie
 - The public catalogue's lists decided and paged in the database, tested at 100,000 units of description.
 - An install on Ubuntu 24.04 from the git clone in one command, and an install in Docker beside PostgreSQL 16 with pgvector.
 - A backup of the database, the OCFL store, the audit signing key, `.env` and the branding with their digests, and a restore that fails unless the audit chain, the object store and every file's digest verify and the counts match; the restore drill passed on 9 November 2026, and CI builds, starts and backs up the Docker install on every release.
-- A public demonstration that shows its account on the sign-in page, keeps the account from being changed, and is put back each night to the afternoon's baseline.
+- A public demonstration that shows its account on the sign-in page, keeps the account from being changed, and is put back every second Sunday to a fixed baseline.
 
 ## What it does not do yet
 
-V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, adversarial security tests and content credentials (C2PA); the Heratio migration check and the other collecting domains are parked. Up to and including V1.0 it covers archives only.
+V0.1 has not been reached. Before it, the Workspace still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.

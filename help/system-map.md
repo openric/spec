@@ -33,7 +33,7 @@ flowchart TB
     SHAPES["✅ JSON Schemas + SHACL"]:::spec
   end
 
-  subgraph I [Reference implementation - ric.theahg.co.za]
+  subgraph I [Reference implementation - ric.openric.org]
     API["🔌 Reference API<br/>/api/ric/v1 · 8-entity CRUD · OAI-PMH"]:::impl
     SPARQL["🔎 SPARQL endpoint"]:::impl
     NAV["🧭 RiC-CM navigator<br/>/reference/ric-cm"]:::impl
@@ -61,7 +61,7 @@ flowchart TB
 
   click SPEC "/spec/" "Read the specification"
   click PROF "/spec/profiles/" "Conformance profiles"
-  click NAV "https://ric.theahg.co.za/reference/ric-cm/" "RiC-CM navigator"
+  click NAV "https://ric.openric.org/reference/ric-cm/" "RiC-CM navigator"
   click VIEW "https://viewer.openric.org/" "Graph viewer"
   click CAP "https://capture.openric.org/" "Capture client"
   click WIZ "/wizard/" "Modelling wizard"
@@ -74,7 +74,7 @@ flowchart TB
 ## In words
 
 - The **Specification** (openric.org) defines the contract: the mapping documents, the [profiles](/spec/profiles/), and the JSON Schemas + SHACL shapes that make conformance testable.
-- The **Reference API** (ric.theahg.co.za) implements that contract over a demonstration archival dataset - read/write CRUD for all eight RiC entity types, SPARQL, OAI-PMH, and the SPARQL-backed [RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/).
+- The **Reference API** (ric.openric.org) implements that contract over a demonstration archival dataset - read/write CRUD for all eight RiC entity types, SPARQL, OAI-PMH, and the SPARQL-backed [RiC-CM navigator](https://ric.openric.org/reference/ric-cm/).
 - The **clients** - [viewer](https://viewer.openric.org/), [capture](https://capture.openric.org/), and the [modelling wizard](/wizard/) - are pure-browser apps that talk to *any* conformant server, not just the reference.
 - **Consumers** - aggregators, RAG agents and the viewer read the same public contract. Heratio, a GLAM platform from the same maintainers, reads graph data from it but writes through its own routes on a shared database.
 

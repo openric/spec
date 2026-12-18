@@ -30,7 +30,7 @@ kind: current
   <div class="see-it-inner">
     <div class="see-it-copy">
       <h2>See it in action</h2>
-      <p>Open the live 2D/3D viewer against a demonstration archival dataset - no install, no signup. The viewer talks to <code>ric.theahg.co.za/api/ric/v1</code>, the public reference implementation. Click <em>Browse</em> for a starting list of entities, or paste any path.</p>
+      <p>Open the live 2D/3D viewer against a demonstration archival dataset - no install, no signup. The viewer talks to <code>ric.openric.org/api/ric/v1</code>, the public reference implementation. Click <em>Browse</em> for a starting list of entities, or paste any path.</p>
     </div>
     <div class="see-it-cta">
       <a class="btn-primary" href="https://viewer.openric.org/">See it in action ↗</a>
@@ -52,7 +52,7 @@ kind: current
     <div class="boundary-label">Implementation</div>
     <div class="boundary-title">Reference API</div>
     <p>One Laravel service that implements the OpenRiC contract. A demonstration archival dataset behind it. Full create, read, update and delete for eight entity types (Records, Agents, Places, Rules, Activities, Instantiations, Repositories, Functions), OAI-PMH, auto-generated OpenAPI. AGPL-3.0. Anyone can run their own.</p>
-    <div class="boundary-where"><a href="https://ric.theahg.co.za/">ric.theahg.co.za</a></div>
+    <div class="boundary-where"><a href="https://ric.openric.org/">ric.openric.org</a></div>
   </div>
   <div class="boundary-cell tools">
     <div class="boundary-label">Clients</div>
@@ -130,11 +130,11 @@ kind: current
     <div class="url">capture.openric.org</div>
     <p>Pure-browser data-entry client. Paste a server URL and API key, then create, edit and delete every entity type and relation, and attach files.</p>
   </a>
-  <a class="surface-card" href="https://ric.theahg.co.za/">
+  <a class="surface-card" href="https://ric.openric.org/">
     <span class="surface-icon">🔌</span>
     <h3>Reference API <span class="status-pill live">live</span></h3>
-    <div class="url">ric.theahg.co.za</div>
-    <p>Independently-deployed Laravel service backed by a demonstration archival database. Read, write and OAI-PMH endpoints with full create, read, update and delete for eight entity types, <code>X-API-Key</code> auth, auto-generated OpenAPI at <code>/api/ric/v1/openapi.json</code>. Also hosts a live RiC-CM reference navigator at <a href="https://ric.theahg.co.za/reference/ric-cm/"><code>/reference/ric-cm/</code></a> - SPARQL-backed, declared-vs-inherited separation, versioned URLs.</p>
+    <div class="url">ric.openric.org</div>
+    <p>Independently-deployed Laravel service backed by a demonstration archival database. Read, write and OAI-PMH endpoints with full create, read, update and delete for eight entity types, <code>X-API-Key</code> auth, auto-generated OpenAPI at <code>/api/ric/v1/openapi.json</code>. Also hosts a live RiC-CM reference navigator at <a href="https://ric.openric.org/reference/ric-cm/"><code>/reference/ric-cm/</code></a> - SPARQL-backed, declared-vs-inherited separation, versioned URLs.</p>
   </a>
 </div>
 
@@ -190,8 +190,8 @@ kind: current
   </div>
   <div class="phase-card">
     <div class="phase-num">Next</div>
-    <h4>Part II - OpenRiC Workspace <span class="status-pill pending">in development</span></h4>
-    <p>The <a href="{{ '/application/' | relative_url }}">archival application</a>, built on the Standard. Planning and development started on 17 March 2026 with the RiC work in Heratio; the Workspace's own code began on 19 October 2026, ahead of the Standard Acceptance Gate (ADR 0003), against pinned specification releases; its first release for archivists, V0.1, has not been reached. Its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a> are listed.</p>
+    <h4>Part II - OpenRiC Workspace <span class="status-pill pending">1.0.2</span></h4>
+    <p>The <a href="{{ '/application/' | relative_url }}">archival application</a>, built on the Standard. Planning and development started on 17 March 2026 with the RiC work in Heratio; the Workspace's own code began on 19 October 2026, ahead of the Standard Acceptance Gate (ADR 0003), against pinned specification releases; version 1.0.0 was released on 15 December 2026. Its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a> are listed.</p>
   </div>
   <div class="phase-card">
     <div class="phase-num">v1.0</div>

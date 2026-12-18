@@ -114,13 +114,13 @@ description: Short, concrete answers to the questions that come up most often. C
 <p class="faq-a">RiC-O is the <em>ontology</em> - the OWL vocabulary of classes and properties published by <a href="https://www.ica.org/ica-network/expert-groups/egad/">ICA EGAD</a>. OpenRiC is a <em>service contract</em> that says how a server should expose RiC-O data over HTTP: endpoint shapes, JSON-LD responses, SHACL validation, conformance declarations. You can implement RiC-O without OpenRiC (by publishing static Turtle files, say) and you can consume OpenRiC without knowing much RiC-O (the JSON-LD is client-friendly). Both layers are deliberately separable.</p>
 
 <p class="faq-q" id="is-it-a-product">Is OpenRiC a product?</p>
-<p class="faq-a">No. There's a reference <em>implementation</em> at <a href="https://ric.theahg.co.za">ric.theahg.co.za</a> that runs the Laravel service in <a href="https://github.com/openric/service"><code>openric/service</code></a> - anyone can clone and run it - but the spec itself is deliberately implementation-neutral. A second implementation built outside AHG, in any language, passing the probe for at least one profile is the v1.0 gate.</p>
+<p class="faq-a">No. There's a reference <em>implementation</em> at <a href="https://ric.openric.org">ric.openric.org</a> that runs the Laravel service in <a href="https://github.com/openric/service"><code>openric/service</code></a> - anyone can clone and run it - but the spec itself is deliberately implementation-neutral. A second implementation built outside AHG, in any language, passing the probe for at least one profile is the v1.0 gate.</p>
 
 <p class="faq-q" id="state">What state is OpenRiC in today?</p>
 <p class="faq-a">Specification at <strong>v{{ site.data.version.version }}</strong> ({{ site.data.version.release_date }}). {{ site.data.profiles | size }} conformance profiles are defined - {{ site.data.profiles | where: "status", "normative" | size }} normative, {{ site.data.profiles | where: "status", "draft" | size }} draft - each with probe coverage, SHACL shapes, and fixtures. The reference API tracks its own version line, shown live on the <a href="/status/">status page</a>; see the <a href="/drift-log.html">drift log</a> for where it lags the spec, and <a href="/proof.html">proof of implementation</a> for the evidence.</p>
 
 <p class="faq-q" id="browse-ric-cm">Can I browse the RiC-CM model in OpenRiC?</p>
-<p class="faq-a">Yes - the RiC-CM reference browser is at <a href="https://ric.theahg.co.za/reference/ric-cm/">ric.theahg.co.za/reference/ric-cm/</a>. It's a live, SPARQL-backed view of RiC-CM 1.0.1's 19 entities, 42 attributes, 151 relations, and 6 relation-attributes, served directly from the authoritative <strong>RiC-O v1.1 OWL</strong> (<a href="https://github.com/ICA-EGAD/RiC-O">ICA EGAD, CC BY 4.0</a>). Distinguishing features:</p>
+<p class="faq-a">Yes - the RiC-CM reference browser is at <a href="https://ric.openric.org/reference/ric-cm/">ric.openric.org/reference/ric-cm/</a>. It's a live, SPARQL-backed view of RiC-CM 1.0.1's 19 entities, 42 attributes, 151 relations, and 6 relation-attributes, served directly from the authoritative <strong>RiC-O v1.1 OWL</strong> (<a href="https://github.com/ICA-EGAD/RiC-O">ICA EGAD, CC BY 4.0</a>). Distinguishing features:</p>
 <ul>
   <li><strong>Live SPARQL</strong> - the browser reflects whatever RiC-O revision is loaded. When ICA EGAD releases a new version, a single reload brings it in; no static JSON export to drift out of date.</li>
   <li><strong>Declared vs. inherited separation</strong> on every page, CIDOC-CRM style. A relation whose declared domain is <em>Agent</em> is rendered as <em>Agent</em> - never flattened into <em>Agent + Person + Group + Mechanism + Family</em>. Members inherited from ancestor classes carry a provenance tag linking back to where they were declared.</li>
@@ -141,27 +141,27 @@ description: Short, concrete answers to the questions that come up most often. C
     <tbody>
       <tr>
         <td>Home - hierarchy + counts</td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/">/reference/ric-cm/</a></td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/">/reference/ric-cm/</a></td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/entities">#/entities</a></td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/1.0/entities">/reference/ric-cm/1.0/entities</a> (19)</td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/1.0/entities">/reference/ric-cm/1.0/entities</a> (19)</td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/entitycard">#/entitycard</a> for a given entity</td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E04">/reference/ric-cm/1.0/entities/RiC-E04</a> <em>(or any <code>RiC-E##</code> id)</em></td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E04">/reference/ric-cm/1.0/entities/RiC-E04</a> <em>(or any <code>RiC-E##</code> id)</em></td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/attributes">#/attributes</a></td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/1.0/attributes">/reference/ric-cm/1.0/attributes</a> (42)</td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/1.0/attributes">/reference/ric-cm/1.0/attributes</a> (42)</td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/relations">#/relations</a></td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/1.0/relations">/reference/ric-cm/1.0/relations</a> (151)</td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/1.0/relations">/reference/ric-cm/1.0/relations</a> (151)</td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/relation-attributes">#/relation-attributes</a></td>
-        <td><a href="https://ric.theahg.co.za/reference/ric-cm/1.0/relation-attributes">/reference/ric-cm/1.0/relation-attributes</a> (6)</td>
+        <td><a href="https://ric.openric.org/reference/ric-cm/1.0/relation-attributes">/reference/ric-cm/1.0/relation-attributes</a> (6)</td>
       </tr>
       <tr>
         <td><a href="https://dlib-ionian-university.github.io/ric-cm-nav/#/modeling-playground">#/modeling-playground</a> (interactive graph)</td>

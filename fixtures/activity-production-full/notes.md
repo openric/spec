@@ -16,4 +16,4 @@ Three invariants this fixture proves:
 
 ## Reference-implementation status (2026-04-21)
 
-The reference OpenRiC service at `ric.theahg.co.za` currently emits Production events **without** `rico:resultsOrResultedIn` and `rico:hasOrHadParticipant` — see `packages/ahg-ric/src/Services/RicSerializationService.php::serializeActivity`. A future service release will close this gap; until then, the reference service does NOT conform to `provenance-event` even though it satisfies `authority-context`.
+The reference OpenRiC service at `ric.openric.org` currently emits Production events **without** `rico:resultsOrResultedIn` and `rico:hasOrHadParticipant` — see `packages/ahg-ric/src/Services/RicSerializationService.php::serializeActivity`. A future service release will close this gap; until then, the reference service does NOT conform to `provenance-event` even though it satisfies `authority-context`.

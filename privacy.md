@@ -11,7 +11,7 @@ openric.org is a static site. It sets no cookies, shows no advertising and runs 
 
 ## Counting pages
 
-To see which pages and examples are read, each page sends one small message to the OpenRiC reference service (`ric.theahg.co.za`) after it has been on screen for five seconds. The message holds the event (a page view, a search on the help pages, or starting or finishing the "find your profile" guide) and a label: the page's address, the words searched for, or the guide's scenario. Nothing else is sent.
+To see which pages and examples are read, each page sends one small message to the OpenRiC reference service (`ric.openric.org`) after it has been on screen for five seconds. The message holds the event (a page view, a search on the help pages, or starting or finishing the "find your profile" guide) and a label: the page's address, the words searched for, or the guide's scenario. Nothing else is sent.
 
 The service adds one to a daily count for that event and label, and keeps only the count. It does not store your address or your browser. So that a reload is not counted as a second reader, it keeps a keyed hash of your address, browser and the page for 30 minutes, in memory, and then forgets it. Messages from crawlers, test browsers and scripts, and from pages that are not openric.org, are not counted.
 

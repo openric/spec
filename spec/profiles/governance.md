@@ -59,7 +59,7 @@ Normative rules:
 
 - Public IRIs are minted from **stable identifiers**, **never from mutable labels**, under a single configured base, so the same entity gets the same IRI in development, testing and production - IRIs MUST NOT be environment-dependent. A slug is acceptable only if it never changes once minted.
 - The extension namespace MUST resolve to `https://openric.org/ns/ext/v1#` (prefix `openricx`) in **every** serialisation - JSON-LD and Turtle alike. A namespace that differs by format is a round-trip hazard and a conformance failure.
-- **Operational hosts are not vocabulary namespaces.** A REST/SPARQL host (e.g. `https://ric.theahg.co.za`) is a service base URL, not an ontology IRI.
+- **Operational hosts are not vocabulary namespaces.** A REST/SPARQL host (e.g. `https://ric.openric.org`) is a service base URL, not an ontology IRI.
 
 ### 3.1 Projection manifest
 

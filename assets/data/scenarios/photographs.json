@@ -4,7 +4,7 @@
   "audience": "Photographic collections, museums, personal papers",
   "intro": "Photographs raise the same fork as most material: are you describing one image, or a whole album? This scenario branches on that, then separates the picture (intellectual content) from the print or negative (physical carrier), and attaches the photographer — the three moves that keep a photo collection queryable.",
   "question": "Is a photograph a Record, and the album a Record Set? And where do the print, the negative, and the photographer go?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -72,7 +72,7 @@
     "verdict": "Image, carriers and creator — cleanly separated.",
     "summary": "The image is a Record (or the album a Record Set); the print and negative are Instantiations of it; the photographer is a reusable Agent. Now you can ask 'every photo by this photographer' or 'all carriers of this image' — and add the people and places depicted as subjects whenever you're ready.",
     "links": [
-      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E06" },
+      { "label": "Instantiation (RiC-E06) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E06" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

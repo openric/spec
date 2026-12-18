@@ -22,6 +22,6 @@ jobs:
         run: sudo apt-get install -y jq
       - name: Run probe
         env:
-          BASE: ${{ vars.OPENRIC_BASE || 'https://ric.theahg.co.za/api/ric/v1' }}
+          BASE: ${{ vars.OPENRIC_BASE || 'https://ric.openric.org/api/ric/v1' }}
           KEY:  ${{ secrets.OPENRIC_API_KEY }}
         run: bash openric-spec/conformance/probe.sh

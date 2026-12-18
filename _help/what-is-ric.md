@@ -32,7 +32,7 @@ RiC is built from a small set of entity types. The ones you meet most:
 | Instantiation | RiC-E06 | A physical/digital carrier of a record |
 | Rule | RiC-E16 | A mandate, law or policy that governs records |
 
-All 19, with their definitions, attributes and relations, are on the **[entity reference](/learn/entities/)**; the live **[RiC-CM navigator](https://ric.theahg.co.za/reference/ric-cm/)** browses them.
+All 19, with their definitions, attributes and relations, are on the **[entity reference](/learn/entities/)**; the live **[RiC-CM navigator](https://ric.openric.org/reference/ric-cm/)** browses them.
 
 ## Two layers: RiC-CM and RiC-O
 

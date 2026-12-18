@@ -71,7 +71,7 @@
     .nav-brand a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
     .nav-brand .logo-dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-2), var(--live)); display: inline-block; }
     .nav-brand small { color: #475569; font-weight: 400; font-size: 0.78rem; margin-left: 0.3rem; padding: 0.15rem 0.45rem; background: var(--surface-2); border-radius: 10px; letter-spacing: 0.01em; }
-    .nav-links { display: flex; flex-wrap: wrap; gap: 0.1rem 1rem; align-items: center; font-size: 0.9rem; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 0.1rem 0.45rem; align-items: center; font-size: 0.9rem; }
     .nav-links a { color: var(--muted-2); padding: 0.35rem 0.5rem; border-radius: 5px; transition: all 0.15s; }
     .nav-links a:hover { color: var(--accent); background: var(--surface-2); text-decoration: none; }
     .nav-links a.external::after { content: " ↗"; opacity: 0.5; font-size: 0.85em; }
@@ -147,6 +147,11 @@
     .hero h1 { font-size: clamp(2.2rem, 4vw, 3.2rem); letter-spacing: -0.028em; margin-bottom: 0.7rem; background: linear-gradient(135deg, var(--fg) 40%, var(--accent-2) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
     .hero-lede { font-size: 1.15rem; color: var(--muted-2); line-height: 1.55; margin: 0 0 1.6rem; }
     .hero-sub { margin: 0.9rem 0 0; font-size: 0.92rem; color: var(--muted); }
+    .hero-split { margin: 0 0 1.4rem; padding: 1rem 1.2rem; border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: var(--radius); background: var(--surface); font-size: 1.05rem; color: var(--fg); line-height: 1.5; }
+    .hero-split strong { color: var(--accent); }
+    .hero-split a:not(.hero-split-cta) { text-decoration: underline; text-underline-offset: 3px; }
+    .hero-split a.hero-split-cta { display: inline-block; margin-top: 0.6rem; background: var(--accent); color: #fff; font-weight: 600; padding: 0.45rem 0.95rem; border-radius: 6px; text-decoration: none; }
+    .hero-split a.hero-split-cta:hover { background: var(--accent-h); color: #fff; text-decoration: none; }
     .hero-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
     .hero-cta a {
       display: inline-flex;
@@ -507,6 +512,7 @@
         <a href="{{ '/application/' | relative_url }}">Application</a>
         <a href="{{ '/for-developers.html' | relative_url }}">Developers</a>
         <a href="{{ '/spec/' | relative_url }}">Specification</a>
+        <a href="{{ '/cdkr/' | relative_url }}" title="Contextual Discovery and Knowledge Representation - a research proposal">CDKR</a>
         <a href="{{ '/about.html' | relative_url }}">About</a>
         <span class="sep">·</span>
         <a href="{{ '/search/' | relative_url }}">Search</a>
@@ -519,7 +525,7 @@
   <div class="demo-banner">
     <div class="demo-banner-inner">
       <span class="demo-banner-label"><strong>Explore the RiC model</strong> - every entity, attribute and relation, plain and navigable.</span>
-      <a class="demo-banner-cta" href="https://ric.theahg.co.za/reference/ric-cm/">Open the model navigator ↗</a>
+      <a class="demo-banner-cta" href="https://ric.openric.org/reference/ric-cm/">Open the model navigator ↗</a>
     </div>
   </div>
 
@@ -528,6 +534,8 @@
     <p class="page-kind">Part of specification v{{ site.data.version.version }}. Earlier versions are preserved as <a href="/spec/versions/">tagged releases</a>.</p>
     {%- elsif page.kind == "current" %}
     <p class="page-kind">Describes the current state. Live figures are on <a href="/status/">current status</a>.</p>
+    {%- elsif page.kind == "proposal" %}
+    <p class="page-kind">Research proposal under independent review. Not part of the OpenRiC specification and not an ICA standard. See <a href="/cdkr/">CDKR</a>.</p>
     {%- elsif page.kind == "record" %}
     <p class="page-kind">Historical record, kept as written. For the current state see <a href="/status/">current status</a>.</p>
     {%- endif %}

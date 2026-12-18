@@ -10,7 +10,7 @@ A server implementing the **SPARQL Access** profile exposes a read-only SPARQL 1
 ## A query
 
 ```bash
-curl -s "https://ric.theahg.co.za/api/ric/v1/sparql" \
+curl -s "https://ric.openric.org/api/ric/v1/sparql" \
   --data-urlencode 'query=SELECT * WHERE { ?s ?p ?o } LIMIT 5' \
   -H "Accept: application/sparql-results+json"
 ```
@@ -34,7 +34,7 @@ SELECT ?record ?title WHERE {
 ## Dataset description
 
 ```bash
-curl -s "https://ric.theahg.co.za/api/ric/v1/sparql/info"
+curl -s "https://ric.openric.org/api/ric/v1/sparql/info"
 ```
 
 Returns a `void:Dataset` description - triple count, endpoint, vocabularies.

@@ -31,7 +31,7 @@ The same site has free courses on [ISAD(G)](https://learn.theahg.co.za/course/vi
   <a class="task-card" href="{{ '/learn/entities/' | relative_url }}">
     <div class="task-card-icon">🗂</div>
     <div class="task-card-title">The model, entity by entity</div>
-    <p>All 19 RiC-CM 1.0.1 entities on one page: the official definition, a plain explanation, the tree, attributes declared and inherited, relations and their RiC-O properties, and a CSV download. The <a href="https://ric.theahg.co.za/reference/ric-cm/">model navigator</a> browses the same model.</p>
+    <p>All 19 RiC-CM 1.0.1 entities on one page: the official definition, a plain explanation, the tree, attributes declared and inherited, relations and their RiC-O properties, and a CSV download. The <a href="https://ric.openric.org/reference/ric-cm/">model navigator</a> browses the same model.</p>
     <span class="task-card-go">Open the entity reference →</span>
   </a>
   <a class="task-card" href="{{ '/for-archivists.html' | relative_url }}">
@@ -54,7 +54,7 @@ These are the distinctions that cost the most time. Each is a real decision, not
 | Agent or Corporate Body? | Agent is the umbrella. Person, Family and Corporate Body are its kinds - describe the kind you actually have. |
 | Record or Instantiation? | The Record is the intellectual thing; the Instantiation is a physical or digital manifestation of it. One record, many instantiations. |
 
-The [model navigator](https://ric.theahg.co.za/reference/ric-cm/) carries the formal definitions, and the [mapping specification](/spec/mapping.html) says how each maps from the legacy ICA standards.
+The [model navigator](https://ric.openric.org/reference/ric-cm/) carries the formal definitions, and the [mapping specification](/spec/mapping.html) says how each maps from the legacy ICA standards.
 
 ## The standards underneath
 

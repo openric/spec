@@ -7,7 +7,7 @@ kind: current
 
 # Evaluate OpenRiC independently
 
-The reference service at ric.theahg.co.za runs on a database it shares with Heratio, AHG's GLAM platform, so it cannot show on its own that the specification works without AHG's code. This procedure tests OpenRiC from a published release alone. It uses nothing from Heratio, and no AHG server: once the release is downloaded, every step runs on your own machine.
+The reference service at ric.openric.org runs on a database it shares with Heratio, AHG's GLAM platform, so it cannot show on its own that the specification works without AHG's code. This procedure tests OpenRiC from a published release alone. It uses nothing from Heratio, and no AHG server: once the release is downloaded, every step runs on your own machine.
 
 It was run end to end from an empty directory against v0.49.2 on 19 October 2026, with the results shown under each step. To test another release, change the version number throughout.
 

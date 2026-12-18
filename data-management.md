@@ -14,7 +14,7 @@ description: How RiC data is stored, projected, and kept consistent - for green-
 
 ## The clarifying point
 
-The **OpenRiC spec is storage-agnostic.** Endpoints, JSON-LD shapes, SHACL shapes, and the conformance probe are all the spec covers. Whether the server backing `ric.theahg.co.za` runs on a triplestore, a relational database, or something else is a separate engineering decision - any of the options below satisfies the spec equally.
+The **OpenRiC spec is storage-agnostic.** Endpoints, JSON-LD shapes, SHACL shapes, and the conformance probe are all the spec covers. Whether the server backing `ric.openric.org` runs on a triplestore, a relational database, or something else is a separate engineering decision - any of the options below satisfies the spec equally.
 
 Pick by operational fit, not semantic purity.
 

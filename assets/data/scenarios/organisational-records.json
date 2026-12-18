@@ -4,7 +4,7 @@
   "audience": "Government & corporate archives, institutional records management",
   "intro": "Organisational records are best understood through what the body did. This scenario models the records, the creating department, and — the distinctively RiC move — the business Activity that produced them, linking record→activity→agent so provenance is explicit rather than implied by a file path.",
   "question": "How do I tie organisational records to the department that made them and the activity that produced them?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -73,7 +73,7 @@
     "verdict": "Records, creator and function — a provenance chain.",
     "summary": "The file is a Record (or the series a Record Set); the department is a Corporate-Body Agent; and the business process is an Activity linking record→activity→agent via results_from and performed_by. That chain is RiC's core advantage over a folder tree: provenance is explicit and queryable from any direction.",
     "links": [
-      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E15" },
+      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E15" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

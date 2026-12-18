@@ -34,7 +34,7 @@ title: OpenRiC - Viewer guide
   const { mount } = window.OpenricViewer;
 
   mount(document.getElementById('my-graph'), {
-    server: 'https://ric.theahg.co.za/api/ric/v1',
+    server: 'https://ric.openric.org/api/ric/v1',
     start: '/informationobject/egyptian-boat',
     mode: '2d',          // or '3d'
     depth: 2,
@@ -68,7 +68,7 @@ The `mount(element, config)` call accepts:
 
 | Option | Type | Default | What it does |
 |---|---|---|---|
-| `server` | `string` (required) | - | Base URL for the OpenRiC API, e.g. `https://ric.theahg.co.za/api/ric/v1`. Relative paths like `/api/static-ric` resolve against `window.location.origin`. |
+| `server` | `string` (required) | - | Base URL for the OpenRiC API, e.g. `https://ric.openric.org/api/ric/v1`. Relative paths like `/api/static-ric` resolve against `window.location.origin`. |
 | `start` | `string` (required) | - | Root URI to draw. Can be a full URL (`https://…/informationobject/slug`) or a path (`/informationobject/slug`). |
 | `mode` | `'2d' \| '3d'` | `'2d'` | Rendering engine. 2D is cytoscape (fast, readable). 3D is ForceGraph3D (WebGL, spatial). |
 | `depth` | `number` | `2` | How many hops out from `start` to pull. Server side enforces a max. |

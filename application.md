@@ -1,20 +1,20 @@
 ---
 layout: default
-title: OpenRiC Workspace - in development
-description: OpenRiC Workspace is an archival management application in development, built on Records in Contexts. What it does today, what it will not be, and what still stands between it and its first release.
+title: OpenRiC Workspace
+description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.1.0 on 17 December 2026. What it does, what it will not be, and how it was checked.
 permalink: /application/
 kind: current
 ---
 
 # OpenRiC Workspace
 
-<p class="callout"><strong>Status: in development, not yet released for use.</strong> Development releases run at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, whose public catalogue anyone can browse without signing in, and the code is public. The first release meant for archivists, V0.1, has not been reached. The migration route from Heratio is planned, not operational.</p>
+<p class="callout"><strong>Status: version 1.1.0, released 17 December 2026.</strong> It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
 
 <p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what the Workspace keeps that RiC-O has no term for.</p>
 
 ## Archival management, built around context
 
-OpenRiC Workspace is an archival management application in development, built on the International Council on Archives' Records in Contexts (RiC) standard.
+OpenRiC Workspace is an archival management application built on the International Council on Archives' Records in Contexts (RiC) standard.
 
 It is designed for archives setting up a new digital management environment. It will bring archival description, authority control, contextual relationships, digital objects and public discovery into one RiC-native workspace. For institutions using Heratio, a defined migration route will support moving compatible archival information into the standalone Workspace.
 
@@ -37,17 +37,17 @@ Planning and development started on 17 March 2026, when the RiC work began in He
 - **Archival and records management.** Accessions, donor agreements, appraisal and provenance; workflows with service levels; rights, embargoes, retention schedules and disposal; a file plan tied to the institution's functions, e-mail captured as records, record declaration, vital records and compliance assessments; POPIA governance and security clearance; jurisdiction packs for South Africa's National Archives and heritage export permits, and for the National Archives of Zimbabwe and its Cyber and Data Protection Act.
 - **Digital objects and preservation.** Files attached as instantiations, with checksums and derived copies, IIIF Presentation 3 manifests, Content Search and Authorization Flow. Files are kept in an OCFL 1.1 storage root that any OCFL tool can read, every action on them is a PREMIS event, formats are identified against PRONOM, and fixity is checked on a schedule. Information packages go out as BagIt bags, and transfers to Archivematica are followed to their AIP. 3D models are kept as files, with a viewing copy.
 - **Operations.** Single sign-on through the institution's own identity provider, two-factor sign-in, the installation's health as a page and as Prometheus metrics, and notices to staff by mail and, where switched on, WhatsApp.
-- **Public discovery.** A catalogue that needs no sign-in, full-text search with close matches and regular expressions, and the relationship graph around each entity, also given as a list for screen readers and keyboards. What the public may read is decided in the database, so the catalogue holds at 100,000 units of description; offline catalogues open with no server.
+- **Public discovery.** A catalogue that needs no sign-in, full-text search with close matches and regular expressions, and the relationship graph around each entity, also given as a list for screen readers and keyboards. [Contextual lenses](/cdkr/), an experimental module, save a question about how entities are connected and show its answer as a graph or a table, each reader seeing only what they may read. What the public may read is decided in the database, so the catalogue holds at 100,000 units of description; offline catalogues open with no server.
 - **Exchange.** EAD 2002, EAD3, AtoM CSV, EAC-CPF and EAC-F, and RiC-O import and export in which every relation leaves and comes back, with a report of what an export does not carry.
 - **Federation and publishing.** Workspaces search each other's published catalogues under trust levels, with signed answers, and never see each other's drafts. The published RiC-O is open to SPARQL and can be explored in Sparnatural without writing a query. Each institution runs its own public site of pages, articles and landing pages, with a Help Center of 73 guides.
 - **AI, as proposals only.** Everything goes through the AHG AI gateway and stays off until an institution switches it on. OCR, names found in text and matched to authority records, summaries, condition read from pictures, translation into 21 languages, search by meaning and subject suggestions from Annif all arrive as proposals for review. Every call leaves a signed receipt in a chained log, so a machine-made statement can be traced to the call that made it and the person who accepted it; the catalogue's assistant answers from published records only, and an institution keeps a register of the AI it uses ([ADR 0025](https://github.com/openric/workspace/blob/main/architecture/adr/0025-ai-assistance.md)).
-- **Hardening.** Every outside program under limits, accessibility checked against WCAG 2.2 AA on every release, a deploy that refuses a release unless all its checks passed on its exact commit and its tag is signed, experimental modules off until named, a capacity test at 100,000 units, an install from the git clone in one command or in Docker, and a backup whose restore proves itself by the audit chain, the object store and every file's digest, its drill passed on 9 November 2026. Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation, not yet for an institution's authoritative records.
+- **Hardening.** Every outside program under limits, accessibility checked against WCAG 2.2 AA on every release, a deploy that refuses a release unless all its checks passed on its exact commit and its tag is signed, experimental modules off until named, a capacity test at 100,000 units, an install from the git clone in one command or in Docker, and a backup whose restore proves itself by the audit chain, the object store and every file's digest, its drill passed on 9 November 2026 and again, on a separate installation, on 15 December 2026. Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation, not yet for an institution's authoritative records.
 - **Research services.** Researcher registration and the reading room, reproductions, projects, funding and data management plans, DOIs at DataCite and ORCID sign-in, lectures and training.
 - **OpenRiC.** A public read API declaring the Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event profiles, each tested against the pinned schemas and SHACL shapes. Where the Workspace departs from a profile, it says so in its [conformance notes](https://github.com/openric/workspace/blob/main/conformance/README.md), with the issues it has raised on openric/spec.
 
-The [demonstration](https://workspace.openric.org/sign-in) shows its account on its sign-in page, with full administrator rights, and is put back each night to the afternoon's baseline. Its catalogue is tested on real archival data. It holds 550 authority records, more than 1,200 places and three finding aids (937 units of description) from the Archives nationales de France's open data, [Les référentiels des Archives nationales de France, version 2.0](https://github.com/ArchivesNationalesFR/Referentiels), loaded through the Workspace's own importers and credited on the catalogue's home page.
+The [demonstration](https://workspace.openric.org/sign-in) shows its account on its sign-in page, with full administrator rights, and is put back every second Sunday to a fixed baseline. Its catalogue is tested on real archival data. It holds 550 authority records, more than 1,200 places and three finding aids (937 units of description) from the Archives nationales de France's open data, [Les référentiels des Archives nationales de France, version 2.0](https://github.com/ArchivesNationalesFR/Referentiels), loaded through the Workspace's own importers and credited on the catalogue's home page.
 
-Still missing for V0.1 are an installation run by someone other than its developers, the acceptance walkthrough with archivists, and an accessibility review. The Workspace is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
+Version 1.0.0 was released on 15 December 2026, after a security pass over everything added since the adversarial tests of v0.0.179, which found and fixed three faults (v0.0.194); a full restore of the demonstration's backup onto a separate, fresh installation, verified in 95 seconds; the capacity test at 100,000 units again, with no request failing at 25 users at once; and the conformance probe, passed on all eight declared profiles (v0.0.195). Next come an installation by someone other than its developers, the acceptance walkthrough with archivists, an independent security review and a review with a screen reader ([V1.0 plan](https://github.com/openric/workspace/blob/main/docs/plans/2026-12-15-v1.0.md)). The Workspace is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
 
 ## What it covers
 
@@ -55,7 +55,9 @@ Archival work: accessioning and appraisal, arrangement and description, authorit
 
 Preservation is an integration with a preservation system such as Archivematica, beside the Workspace's own OCFL storage and PREMIS events. Uploading a file and recording its checksum is not described as preservation.
 
-Up to and including V1.0 it covers archives only. It is not a museum, library or gallery management system, nor a general digital asset manager, and Heratio serves those needs today. From V2.0 other collecting domains may be added on the same RiC model, one at a time and only where there is demand. Each needs its own published decision on how that domain maps to RiC-O, CIDOC CRM, Linked Art or BIBFRAME. None of that work changes what V0.1 to V1.0 deliver for archives.
+It is for archives only, and will stay so. It is not a museum, library or gallery management system, nor a general digital asset manager; Heratio serves those needs.
+
+How its use of AI stands against the AI4LAM principles for responsible AI is set out on [a page of its own](/responsible-ai/).
 
 ## How it relates to Heratio
 
@@ -65,7 +67,7 @@ The Workspace will run without Heratio. It will not share Heratio's database or 
 
 ## What it will be judged by
 
-The first release has one test. An archivist signs in, describes and arranges a collection, links the people and activities behind it, attaches a digital object, sends the description for review, publishes the approved version, finds it in both the catalogue and the relationship graph, exports it, and reads back who changed what and why. They do all of that without touching an API. The same test then runs again on data migrated from Heratio.
+Its acceptance has one test, still to be run with archivists. An archivist signs in, describes and arranges a collection, links the people and activities behind it, attaches a digital object, sends the description for review, publishes the approved version, finds it in both the catalogue and the relationship graph, exports it, and reads back who changed what and why. They do all of that without touching an API. The same test then runs again on data migrated from Heratio.
 
 One more principle runs through all of it. The Workspace shows what it knows, what it infers and what it cannot establish. Every statement is kept as an assertion with its origin, so one made by a person, one transformed from another source and one suggested by software stay distinct, and a machine suggestion does not become an archival fact until someone has reviewed it.
 

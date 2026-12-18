@@ -4,7 +4,7 @@
   "audience": "Personal papers, institutional correspondence, email archives",
   "intro": "Correspondence forces an early modelling fork: are you describing one letter, or an exchange of many? This scenario branches on that decision, models the right entity for each path, then re-joins to attach a correspondent — so you can see how RiC handles both shapes with the same primitives.",
   "question": "Should a letter be a Record, and a back-and-forth exchange a Record Set? How do I attach the people who wrote them?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "fork",
@@ -138,7 +138,7 @@
     "verdict": "Same primitives, two shapes — both correct.",
     "summary": "A single letter is a Record; an exchange is a Record Set whose members are letters. Either way, the writer is a reusable Agent linked by has_creator. The fork you took at the start is exactly the judgement RiC leaves to the archivist — and both branches land on a clean, linked description.",
     "links": [
-      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E03" },
+      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E03" },
       { "label": "See real RiC data in the graph viewer", "href": "https://viewer.openric.org/" }
     ]
   }

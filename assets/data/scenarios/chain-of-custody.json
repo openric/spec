@@ -4,7 +4,7 @@
   "audience": "Accessioning archivists, repositories receiving transferred or deposited material",
   "intro": "Custody history is usually written as a paragraph of prose - readable by a person, invisible to everything else. It is also the part of a description most often challenged, because authenticity arguments turn on it. This scenario models a transfer between custodians as a first-class event, so the chain can be queried rather than only read.",
   "question": "Records passed from a company, to a liquidator, to us. Is that a note on the record, or something I model?",
-  "server_default": "https://ric.theahg.co.za/api/ric/v1",
+  "server_default": "https://ric.openric.org/api/ric/v1",
   "steps": [
     {
       "id": "set",
@@ -76,8 +76,8 @@
     "verdict": "A chain you can query, including where it breaks.",
     "summary": "The accession is a Record Set. The 2019 handover is a transfer Activity with both parties attached, not a sentence in a note field. The originating company is recorded as creator and earlier custodian, and the two-year gap is left unasserted rather than smoothed over. You can now ask who held this material in a given year, and get either an answer or an honest silence - which is the distinction that makes a custody chain worth keeping at all.",
     "links": [
-      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E15" },
-      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.theahg.co.za/reference/ric-cm/1.0/entities/RiC-E03" },
+      { "label": "Activity (RiC-E15) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E15" },
+      { "label": "Record Set (RiC-E03) in the model navigator", "href": "https://ric.openric.org/reference/ric-cm/1.0/entities/RiC-E03" },
       { "label": "A real custody chain in the graph viewer", "href": "https://viewer.openric.org/?start=/informationobject/egyptian-boat" }
     ]
   }

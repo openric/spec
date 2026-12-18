@@ -10,7 +10,7 @@ Writes are `POST` to the same `/api/ric/v1` base. Reads are public; writes need 
 ## Create a record
 
 ```bash
-curl -X POST https://ric.theahg.co.za/api/ric/v1/records \
+curl -X POST https://ric.openric.org/api/ric/v1/records \
   -H "Content-Type: application/json" -H "Accept: application/json" \
   -d '{"title":"Field recording - Reel 12","level":"item"}'
 # → 201 { "id": 914120, "slug": "...", "type": "record", "href": "/api/ric/v1/records/..." }
@@ -21,7 +21,7 @@ curl -X POST https://ric.theahg.co.za/api/ric/v1/records \
 A Record Part needs a **`parent_id`** - the record it belongs to:
 
 ```bash
-curl -X POST https://ric.theahg.co.za/api/ric/v1/record-parts \
+curl -X POST https://ric.openric.org/api/ric/v1/record-parts \
   -H "Content-Type: application/json" -H "Accept: application/json" \
   -d '{"title":"Track A - wedding songs","parent_id":914120}'
 ```
@@ -34,12 +34,12 @@ Per-entity provenance is a **relation**, not a field. Create the agent, then lin
 
 ```bash
 # 1) the creator
-curl -X POST https://ric.theahg.co.za/api/ric/v1/agents \
+curl -X POST https://ric.openric.org/api/ric/v1/agents \
   -H "Content-Type: application/json" -H "Accept: application/json" \
   -d '{"name":"M. Papadopoulou"}'         # → { "id": 914121, ... }
 
 # 2) the record has that creator
-curl -X POST https://ric.theahg.co.za/api/ric/v1/relations \
+curl -X POST https://ric.openric.org/api/ric/v1/relations \
   -H "Content-Type: application/json" -H "Accept: application/json" \
   -d '{"subject_id":914120,"object_id":914121,"relation_type":"has_creator"}'
 ```

@@ -205,7 +205,7 @@ Servers SHOULD use the RiC-O class that most precisely describes the entity. The
 | Instantiations (digital objects) | `rico:Instantiation` |
 | Things (boxes, containers) | `rico:Thing` + `openric:localType` |
 
-Viewers SHOULD style by `type`; a sensible default palette groups Records (blues), Agents (oranges/reds), Activities (greens), Places (purples), Things (greys).
+Viewers SHOULD style by `type`. The recommended shapes, colours, line styles and icons are in [Drawing a RiC graph](graph-drawing.html) (informative).
 
 ## 6. Invariants
 
