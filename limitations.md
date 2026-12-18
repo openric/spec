@@ -41,13 +41,13 @@ OpenRiC does not certify anyone, and nothing here is a claim of "100% RiC compli
 
 ## The reference service
 
-The daily probe snapshot of 4 December 2026 (service v0.18.20, probe revision 08fe4dd) passed six profiles in full. Round-Trip Editing passed with one check skipped, because the daily run cannot write. Provenance & Event failed four checks: its demonstration activities have no dates. The service does not declare that profile, and the dates will not be made up to pass it ([K-10](/spec/known-issues.html)).
+The daily probe snapshot of 4 December 2026 (service v0.18.20, probe revision 08fe4dd) passed six of its declared profiles in full. Round-Trip Editing passed with one check skipped, because the daily run cannot write. Provenance & Event failed four checks: its demonstration activities have no dates. The service does not declare that profile, and the dates will not be made up to pass it ([K-10](/spec/known-issues.html)).
 
 ## The Workspace
 
 ### Conformance
 
-The Workspace declares eight profiles at full conformance against specification 0.61.13: Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event.
+The Workspace declares eight of the profiles at full conformance against specification 0.61.13: Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event.
 
 We ran the probe from the specification's own repository (revision 5fa8817) against workspace.openric.org on 7 December 2026, read-only and with the JSON Schema and SHACL checks switched on. No check failed in any of the eight. Five checks were skipped, and none of the skips is hidden in a pass:
 

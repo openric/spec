@@ -7,7 +7,7 @@ kind: current
 
 # Provenance, custody, and what was inferred
 
-Two pairs of ideas get mixed up in almost every migration we have seen. The first is **provenance against custody**: who created or brought together a body of records, as against who held, owned or managed it afterwards. The second is **assertion against inference**: a link a person stated, with a basis they can point to, as against one a machine suggested. Both pairs matter for the same reason. A researcher, a court or an access-to-information officer has to be able to tell, from the data alone, which is which.
+Two distinctions get mixed up in almost every migration we have seen. The first is **provenance against custody**: who created or brought together a body of records, as against who held, owned or managed it afterwards. The second is **assertion against inference**: a link a person stated, with a basis they can point to, as against one a machine suggested. Both pairs matter for the same reason. A researcher, a court or an access-to-information officer has to be able to tell, from the data alone, which is which.
 
 This guide sets out how RiC-CM separates them, how the OpenRiC Workspace records them, what reaches the public export, and where the current implementation falls short. Everything here was checked against the Workspace code on 7 December 2026.
 
