@@ -2,6 +2,12 @@
 
 Newest first. From the release after v0.43.14, `bin/release` writes each entry, with the line naming who approved it; see [change control](spec/change-control.md). The entries for v0.43.11 to v0.43.14 were backfilled from their tags on 2026-10-15.
 
+## v0.63.0 - 2026-12-18
+
+Removes the three forms deprecated in v0.61.0: rico:conditionsOfAccess on a repository, rico:classification on a function and a node on rico:authorizingMandate are Violations
+
+Approved by: Dr Johan Pieterse, 2026-12-18
+
 ## v0.62.0 - 2026-12-18
 
 Creator kinds, a record's parent as included in, the documentary form domain, Warnings for the forms deprecated in v0.61.0 (#79, #78)
