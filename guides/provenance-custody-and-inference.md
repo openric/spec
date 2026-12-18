@@ -52,7 +52,7 @@ Despite the chain's name, it describes custody, not provenance in the RiC-CM sen
 
 ### The reference service
 
-The reference service at ric.theahg.co.za keeps relations under short codes. Its `has_provenance` code sends `rico:hasOrganicOrFunctionalProvenance`, RiC-O's broader property, which also allows an activity as the source of the records. If you mean only an agent, `rico:hasOrganicProvenance` is the exact match for RiC-CM's *has provenance*. The [relation code table](/learn/entities/#relation-codes-in-the-reference-service) lists every code.
+The reference service at ric.openric.org keeps relations under short codes. Its `has_provenance` code sends `rico:hasOrganicOrFunctionalProvenance`, RiC-O's broader property, which also allows an activity as the source of the records. If you mean only an agent, `rico:hasOrganicProvenance` is the exact match for RiC-CM's *has provenance*. The [relation code table](/learn/entities/#relation-codes-in-the-reference-service) lists every code.
 
 ## Assertion is not inference
 

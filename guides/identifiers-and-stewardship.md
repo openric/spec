@@ -19,7 +19,7 @@ This guide sets out what the OpenRiC Workspace does to help, as of 7 December 20
 
 The UUID is minted once and has no meaning, so nothing needs to change when a title, a reference code or an arrangement changes. Reference codes are kept as well, but as identifiers in the description, not as the address.
 
-Choose the base IRI as carefully as a domain name, because it is one. A host name tied to a product, a vendor or a project will outlive its welcome. A name the institution controls for the long term, or a redirect service such as [w3id.org](https://w3id.org/), is safer. OpenRiC is moving its own data identifiers to `https://w3id.org/openric/` for the same reason; everything already published under `ric.theahg.co.za` will keep resolving.
+Choose the base IRI as carefully as a domain name, because it is one. A host name tied to a product, a vendor or a project will outlive its welcome. A name the institution controls for the long term, or a redirect service such as [w3id.org](https://w3id.org/), is safer. OpenRiC is moving its own data identifiers to `https://w3id.org/openric/` for the same reason; everything already published under `ric.openric.org` will keep resolving.
 
 ## What the Workspace guarantees
 

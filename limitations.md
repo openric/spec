@@ -15,7 +15,7 @@ It was written on 7 December 2026 against specification v0.61.13 (released 4 Dec
 
 **The specification** is the contract: how RiC-O 1.1 is served over HTTP, in profiles that a server declares and a probe tests. It is free to implement and published under CC BY 4.0.
 
-**The reference service** at ric.theahg.co.za shows the specification working. It reads from a database it shares with Heratio, AHG's GLAM platform, and that database holds demonstration data and is reset every night ([known issue K-9](/spec/known-issues.html)). It is not a product and does not keep anyone's records.
+**The reference service** at ric.openric.org shows the specification working. It reads from a database it shares with Heratio, AHG's GLAM platform, and that database holds demonstration data and is reset every night ([known issue K-9](/spec/known-issues.html)). It is not a product and does not keep anyone's records.
 
 **The OpenRiC Workspace** is a separate application for archives starting fresh: description, accessions, rights, preservation and the rest, stored natively as RiC. It has its own database and shares nothing with Heratio at run time. The demonstration at workspace.openric.org holds seeded test data, not an institution's records.
 
