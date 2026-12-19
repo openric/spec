@@ -1,7 +1,7 @@
 ---
 layout: default
 title: OpenRiC - What it is ready for, and what it is not
-description: A plain statement of what the OpenRiC specification, the reference service and Relaric have been tested to do, what has not been tested, which Relaric features are switched off or parked, and how an institution can decide whether to evaluate, pilot or deploy.
+description: A plain statement of what the OpenRiC specification, the reference service and RelaRiC have been tested to do, what has not been tested, which RelaRiC features are switched off or parked, and how an institution can decide whether to evaluate, pilot or deploy.
 permalink: /status/limitations/
 ---
 
@@ -9,7 +9,7 @@ permalink: /status/limitations/
 
 Four claims get run together when people talk about any RiC implementation, ours included. That a system **follows the standard**. That it **passes conformance checks**. That the **software is mature**. That it is **fit to hold an archive's records**. They are different claims, they need different evidence, and a system can make the first two honestly while the last two are still open. This page takes them one at a time.
 
-It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and brought up to date on 18 December 2026, when Relaric (formerly OpenRiC Workspace) was at 1.2.3. The probe figures below are from 7 December. Live figures for the reference service are on [current status](/status/).
+It was written on 7 December 2026 against specification v0.61.13 (released 4 December 2026) and brought up to date on 18 December 2026, when RelaRiC (formerly OpenRiC Workspace) was at 1.2.3. The probe figures below are from 7 December. Live figures for the reference service are on [current status](/status/).
 
 ## Three things called OpenRiC
 
@@ -17,7 +17,7 @@ It was written on 7 December 2026 against specification v0.61.13 (released 4 Dec
 
 **The reference service** at ric.openric.org shows the specification working. Since 16 December 2026 it has its own database, separate from Heratio, AHG's GLAM platform, and that database holds demonstration data. It is not a product and does not keep anyone's records.
 
-**Relaric** is a separate application for archives starting fresh: description, accessions, rights, preservation and the rest, stored natively as RiC. It has its own database and shares nothing with Heratio at run time. The demonstration at workspace.openric.org holds seeded test data, not an institution's records.
+**RelaRiC** is a separate application for archives starting fresh: description, accessions, rights, preservation and the rest, stored natively as RiC. It has its own database and shares nothing with Heratio at run time. The demonstration at workspace.openric.org holds seeded test data, not an institution's records.
 
 A result for one of the three says nothing about the other two.
 
@@ -28,10 +28,10 @@ Version 0.61.13 is a pre-1.0 draft. It defines 12 profiles: seven normative, fiv
 Three things that a 1.0 needs are not yet in place:
 
 - **No outside technical review.** Everything has been written and checked inside one organisation ([K-1](/spec/known-issues.html)).
-- **No independent implementation.** The reference service and Relaric both come from us, so neither counts ([K-6](/spec/known-issues.html)).
+- **No independent implementation.** The reference service and RelaRiC both come from us, so neither counts ([K-6](/spec/known-issues.html)).
 - **No institutional data in the fixtures.** All of them are synthetic ([K-7](/spec/known-issues.html)).
 
-New features are frozen across the specification, the service and Relaric while we harden what exists. Releases until the freeze lifts are corrections, security and conformance work only.
+New features are frozen across the specification, the service and RelaRiC while we harden what exists. Releases until the freeze lifts are corrections, security and conformance work only.
 
 ## What a pass means
 
@@ -43,11 +43,11 @@ OpenRiC does not certify anyone, and nothing here is a claim of "100% RiC compli
 
 The daily probe snapshot of 4 December 2026 (service v0.18.20, probe revision 08fe4dd) passed six of its declared profiles in full. Round-Trip Editing passed with one check skipped, because the daily run cannot write. Provenance & Event failed four checks: its demonstration activities have no dates. The service does not declare that profile, and the dates will not be made up to pass it ([K-10](/spec/known-issues.html)).
 
-## Relaric
+## RelaRiC
 
 ### Conformance
 
-Relaric declares eight of the profiles at full conformance against specification 0.61.13: Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event.
+RelaRiC declares eight of the profiles at full conformance against specification 0.61.13: Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event.
 
 We ran the probe from the specification's own repository (revision 5fa8817) against workspace.openric.org on 7 December 2026, read-only and with the JSON Schema and SHACL checks switched on. No check failed in any of the eight. Five checks were skipped, and none of the skips is hidden in a pass:
 
@@ -62,11 +62,11 @@ We ran the probe from the specification's own repository (revision 5fa8817) agai
 | Digital Object Linkage | 7 pass | none |
 | Provenance & Event | 8 pass, 3 skipped | the sample read had no production or accumulation activity, and one check needs a graph walk the probe does not do |
 
-: Probe of Relaric demonstration, 7 December 2026
+: Probe of RelaRiC demonstration, 7 December 2026
 
-That run is a single manual one. The daily probe runs against the reference service only, not Relaric. What guards Relaric every day is its own test suite: on every change, CI checks every kind of RiC-O it publishes against the specification's SHACL shapes (pinned at 0.61.0) and fails the build if the validator is missing.
+That run is a single manual one. The daily probe runs against the reference service only, not RelaRiC. What guards RelaRiC every day is its own test suite: on every change, CI checks every kind of RiC-O it publishes against the specification's SHACL shapes (pinned at 0.61.0) and fails the build if the validator is missing.
 
-Relaric does not declare Inferred-Provenance or Round-Trip Editing. Its export of machine-suggested relations carries the profile's terms only when the model gave a confidence score; see [provenance, custody and inference](/guides/provenance-custody-and-inference.html#what-is-not-yet-right).
+RelaRiC does not declare Inferred-Provenance or Round-Trip Editing. Its export of machine-suggested relations carries the profile's terms only when the model gave a confidence score; see [provenance, custody and inference](/guides/provenance-custody-and-inference.html#what-is-not-yet-right).
 
 ### Switched off, or waiting on someone else
 
@@ -80,11 +80,11 @@ Some features are built but off until an institution switches them on and suppli
 
 ### Scale
 
-A capacity test on 9 November 2026 loaded 100,000 units of description, 10,000 authority records and 26,149 relations. Public pages failed at that size until v0.0.146 moved the check of what the public may read into the database; after that they held. The staff side still makes the same check one record at a time, and a staff record page took 18 seconds at 100,000 units. That is the largest known limit for a big collection today. The full report is in Relaric repository at `docs/capacity/2026-11-capacity.md`.
+A capacity test on 9 November 2026 loaded 100,000 units of description, 10,000 authority records and 26,149 relations. Public pages failed at that size until v0.0.146 moved the check of what the public may read into the database; after that they held. The staff side still makes the same check one record at a time, and a staff record page took 18 seconds at 100,000 units. That is the largest known limit for a big collection today. The full report is in RelaRiC repository at `docs/capacity/2026-11-capacity.md`.
 
 ### What has not happened yet
 
-No institution keeps its records in Relaric in production. There has been no pilot with real records, so backup and restore have been drilled only on demonstration data. Its accessibility is checked on every release with axe-core at WCAG 2.2 AA, keyboard tests and a reflow test at 320 pixels, and it has a public accessibility statement.
+No institution keeps its records in RelaRiC in production. There has been no pilot with real records, so backup and restore have been drilled only on demonstration data. Its accessibility is checked on every release with axe-core at WCAG 2.2 AA, keyboard tests and a reflow test at 320 pixels, and it has a public accessibility statement.
 
 ## Evaluate, pilot or deploy
 
@@ -92,7 +92,7 @@ No institution keeps its records in Relaric in production. There has been no pil
 |---|---|
 | Learn RiC, or see it working | Go ahead. The [free courses](/learn.html), the [entity reference](/learn/entities/) and both demonstrations exist for this. |
 | Evaluate the specification or build your own server | Go ahead, and please tell us what breaks. The [independent evaluation guide](/guides/evaluate-independently.html) needs nothing from AHG. |
-| Pilot Relaric with real records | Talk to us first. Run it beside your existing system, not in place of it, and keep your current system as the record of truth until the pilot ends. |
+| Pilot RelaRiC with real records | Talk to us first. Run it beside your existing system, not in place of it, and keep your current system as the record of truth until the pilot ends. |
 
 : Readiness by purpose, December 2026
 

@@ -145,7 +145,7 @@ This scenario is illustrative, not a report of a real university dataset or a co
 
 ### 7.1 What was built
 
-Relaric (formerly OpenRiC Workspace), an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, the keeping of imported finding aids as documentary evidence in version 0.0.191, and criteria of time and place in version 0.0.192 (Relaric, 2026). The implementation is partial. It covers the definition, its execution, the result, five representations of it (a graph, a table, a timeline, a map and a generated inventory) and the provenance that connects them. It does not yet cover replay against an earlier state of the catalogue, the exchange of definitions between systems, or discovery across institutions.
+RelaRiC (formerly OpenRiC Workspace), an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, the keeping of imported finding aids as documentary evidence in version 0.0.191, and criteria of time and place in version 0.0.192 (RelaRiC, 2026). The implementation is partial. It covers the definition, its execution, the result, five representations of it (a graph, a table, a timeline, a map and a generated inventory) and the provenance that connects them. It does not yet cover replay against an earlier state of the catalogue, the exchange of definitions between systems, or discovery across institutions.
 
 | **Artefact**   | **How it was realised**                                                                                                                                                  |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -191,7 +191,7 @@ These propositions are not empirical conclusions. A counterexample demonstrating
 
 The companion research methodology and evaluation framework (Pieterse, 2026b) proposes comparative studies on a shared authorised corpus: conventional hierarchical discovery, existing RiC graph navigation, an existing semantic query interface such as Sparnatural, and the CDKR implementation. Strong baselines should be permitted to retain their available saved query, export and citation features. An additional ablation isolating the lens lifecycle from the interface can help determine whether improvement is due to the conceptual contract or merely the interface. Metrics include evidence-qualified task completion, relevance, source traceability, reproducibility, accessibility, performance and security. Independent data curation, blinded scoring, counterbalanced tasks and multiple institutions are important safeguards against developer bias.
 
-Relaric is a reference implementation, not a normative dependency. The software also includes graph navigation, Sparnatural and other research capabilities, so these are internal comparators and reuse candidates rather than inventions of CDKR. A truly implementation-neutral architecture should be demonstrable through an independent implementation based on a published contract and shared fixtures.
+RelaRiC is a reference implementation, not a normative dependency. The software also includes graph navigation, Sparnatural and other research capabilities, so these are internal comparators and reuse candidates rather than inventions of CDKR. A truly implementation-neutral architecture should be demonstrable through an independent implementation based on a published contract and shared fixtures.
 
 ## 9. Discussion and limitations
 
@@ -231,7 +231,7 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-Relaric. (2026). *Relaric*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/relaric/tree/v0.0.192>
+RelaRiC. (2026). *RelaRiC*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/relaric/tree/v0.0.192>
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 

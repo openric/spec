@@ -19,18 +19,18 @@ If you work with arrangement and description and would rather not start with the
 ## A lens in two minutes
 
 <div>
-<video controls preload="none" playsinline width="1280" height="720" poster="/assets/video/openric-lenses.png" style="width: 100%; max-width: 48rem; height: auto" aria-label="Contextual lenses in Relaric, 2 minutes, with captions on screen">
+<video controls preload="none" playsinline width="1280" height="720" poster="/assets/video/openric-lenses.png" style="width: 100%; max-width: 48rem; height: auto" aria-label="Contextual lenses in RelaRiC, 2 minutes, with captions on screen">
 <source src="/assets/video/openric-lenses.mp4" type="video/mp4">
 <a href="/assets/video/openric-lenses.mp4">Watch the video (MP4, 3 MB)</a>
 </video>
 </div>
 
-Who led a choral society, under which rules, and what did it leave behind? The video asks the question of a fictional society in [Relaric](https://workspace.openric.org/discover/lenses), the first partial implementation. It shows that a lens can be built, not that it helps researchers: that is still to be tested.
+Who led a choral society, under which rules, and what did it leave behind? The video asks the question of a fictional society in [RelaRiC](https://workspace.openric.org/discover/lenses), the first partial implementation. It shows that a lens can be built, not that it helps researchers: that is still to be tested.
 
 <details markdown="0"><summary>Read what the video says</summary>
-<p>CDKR, new in Relaric. Search by thinking outside the box. The box holds the records. The answer is in what connects them.</p>
+<p>CDKR, new in RelaRiC. Search by thinking outside the box. The box holds the records. The answer is in what connects them.</p>
 <p>Who led this choral society, under which rules, and what did it leave behind? Every archivist gets questions like this. A search box cannot answer them, because the answer is not in one record. It lies in the relations between them.</p>
-<p>So Relaric now has lenses. You say where to start and which relations to follow, and you keep the question as well as the answer.</p>
+<p>So RelaRiC now has lenses. You say where to start and which relations to follow, and you keep the question as well as the answer.</p>
 <p>I begin with governance, which fills in most of the form. I give the lens a title, look for the Riverside Choral Society by name, and start from the society itself. I could start from several things at once.</p>
 <p>The relations are already chosen: who led it, which rules governed it, which offices it had. I add one more: the records it created.</p>
 <p>Then I decide what counts as evidence. Documented means a person described it. What only a model inferred stays out, unless I ask for it.</p>
@@ -54,7 +54,7 @@ It is not an ICA standard, it has no ICA endorsement, and it adds no classes to 
 | OpenRiC specification | The open contract on this site for publishing and exchanging RiC data |
 | CDKR | A proposed research framework for contextual discovery over RiC data |
 | Contextual Lens | The central concept within CDKR |
-| Relaric | The reference implementation, not a requirement; lenses as graph and table since v0.0.187, results frozen and cited since v0.0.190, finding aids kept as evidence since v0.0.191, time and place since v0.0.192 |
+| RelaRiC | The reference implementation, not a requirement; lenses as graph and table since v0.0.187, results frozen and cited since v0.0.190, finding aids kept as evidence since v0.0.191, time and place since v0.0.192 |
 
 CDKR is written to be implemented without OpenRiC software. A second, independent implementation is one of the tests it has to pass.
 
@@ -68,7 +68,7 @@ CDKR is written to be implemented without OpenRiC software. A second, independen
 | [Conceptual framework and technical specification](/cdkr/framework.html) (Documents 01 and 02) | Draft, version 0.2 |
 | [Research methodology and evaluation framework](/cdkr/methodology.html) (Document 04) | Proposed protocol, version 0.2 |
 
-The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for Relaric (Document 03) is an internal working document and is not published.
+The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for RelaRiC (Document 03) is an internal working document and is not published.
 
 ## Status and how to respond
 

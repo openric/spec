@@ -30,12 +30,12 @@ title: OpenRiC - Guides
   <a class="surface-card" href="provenance-custody-and-inference.html">
     <span class="surface-icon">🧭</span>
     <h3>Provenance, custody, and what was inferred</h3>
-    <p>Who made the records against who held them, and what a person asserted against what a machine suggested: the RiC-CM relations, how Relaric (formerly OpenRiC Workspace) keeps them apart, and the gaps that remain.</p>
+    <p>Who made the records against who held them, and what a person asserted against what a machine suggested: the RiC-CM relations, how RelaRiC (formerly OpenRiC Workspace) keeps them apart, and the gaps that remain.</p>
   </a>
   <a class="surface-card" href="migration-compatibility.html">
     <span class="surface-icon">📦</span>
     <h3>Migrating legacy description</h3>
-    <p>Which EAD, EAC-CPF, EAC-F, AtoM CSV and RiC-O versions Relaric reads and writes, how far each is tested, and what is kept, changed, left for a person or lost.</p>
+    <p>Which EAD, EAC-CPF, EAC-F, AtoM CSV and RiC-O versions RelaRiC reads and writes, how far each is tested, and what is kept, changed, left for a person or lost.</p>
   </a>
   <a class="surface-card" href="names-and-historical-dates.html">
     <span class="surface-icon">📅</span>
@@ -50,7 +50,7 @@ title: OpenRiC - Guides
   <a class="surface-card" href="privacy-and-publication.html">
     <span class="surface-icon">🔒</span>
     <h3>What is published, and what a graph can give away</h3>
-    <p>Where Relaric draws the line between staff and public, which disclosure paths are covered by tests and which are not, and what to check before publishing personal information.</p>
+    <p>Where RelaRiC draws the line between staff and public, which disclosure paths are covered by tests and which are not, and what to check before publishing personal information.</p>
   </a>
   <a class="surface-card" href="viewer.html">
     <span class="surface-icon">🗺</span>

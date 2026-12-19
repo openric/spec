@@ -18,7 +18,7 @@ The **OpenRiC spec is storage-agnostic.** Endpoints, JSON-LD shapes, SHACL shape
 
 Pick by operational fit, not semantic purity.
 
-On this page "the OpenRiC server" means any server that implements the OpenRiC contract. PostgreSQL and Fuseki are examples, not requirements. These are design patterns: none of them describes a product that exists today. The reference service runs on a database it shares with Heratio ([known issue K-9](spec/known-issues.html)), and [Relaric](application/) (formerly OpenRiC Workspace), the archival application in development, keeps its own store in PostgreSQL ([ADR 0002](https://github.com/openric/relaric/blob/main/architecture/adr/0002-laravel-and-postgresql.md)).
+On this page "the OpenRiC server" means any server that implements the OpenRiC contract. PostgreSQL and Fuseki are examples, not requirements. These are design patterns: none of them describes a product that exists today. The reference service runs on a database it shares with Heratio ([known issue K-9](spec/known-issues.html)), and [RelaRiC](application/) (formerly OpenRiC Workspace), the archival application in development, keeps its own store in PostgreSQL ([ADR 0002](https://github.com/openric/relaric/blob/main/architecture/adr/0002-laravel-and-postgresql.md)).
 
 ---
 

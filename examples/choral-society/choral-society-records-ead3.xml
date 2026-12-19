@@ -20,7 +20,7 @@
     <eventtype value="derived"/>
     <eventdatetime standarddatetime="2026-12-19T19:13:45+00:00">2026-12-19 21:13</eventdatetime>
     <agenttype value="machine"/>
-    <agent>Relaric</agent>
+    <agent>RelaRiC</agent>
     <eventdescription>Exported in English.</eventdescription>
    </maintenanceevent>
   </maintenancehistory>

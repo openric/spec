@@ -12,8 +12,8 @@ description: An open, free way to describe, explore and share archival records t
       OpenRiC connects archival records to the people and organisations behind them, the activities that created them, and the places and dates that tie them together - so those connections can be followed across tools and institutions instead of living in one catalogue.
     </p>
     <div class="hero-split">
-      <strong>OpenRiC is a specification, not an application.</strong> <a href="{{ '/application/' | relative_url }}">Relaric (formerly OpenRiC Workspace)</a>, an archival application built on it, is released as version 1.4.0; see its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.<br>
-      <a class="hero-split-cta" href="{{ '/application/' | relative_url }}">Relaric 1.4.0 →</a>
+      <strong>OpenRiC is a specification, not an application.</strong> <a href="{{ '/application/' | relative_url }}">RelaRiC (formerly OpenRiC Workspace)</a>, an archival application built on it, is released as version 1.4.0; see its <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.<br>
+      <a class="hero-split-cta" href="{{ '/application/' | relative_url }}">RelaRiC 1.4.0 →</a>
     </div>
     <div class="hero-cta">
       <a class="btn-primary" href="{{ '/demo/browse/' | relative_url }}">Explore the demonstration records →</a>
@@ -98,7 +98,7 @@ description: An open, free way to describe, explore and share archival records t
 
 ## Research: beyond the finding aid
 
-<p><a href="{{ '/cdkr/' | relative_url }}"><strong>CDKR</strong></a> (Contextual Discovery and Knowledge Representation) is a research proposal built on RiC. It asks how a researcher's question could be saved, run again, cited and checked against the evidence, without copying or changing the archival description. It is open for critical review; it is not part of the OpenRiC specification and not an ICA standard. A first, partial version runs in <a href="{{ '/application/' | relative_url }}">Relaric</a>, as contextual lenses: <a href="{{ '/cdkr/#a-lens-in-two-minutes' | relative_url }}">watch it in two minutes</a>. Whether it helps researchers has still to be tested. Archivists can start with <a href="{{ '/cdkr/for-archivists.html' | relative_url }}">CDKR for archivists</a>.</p>
+<p><a href="{{ '/cdkr/' | relative_url }}"><strong>CDKR</strong></a> (Contextual Discovery and Knowledge Representation) is a research proposal built on RiC. It asks how a researcher's question could be saved, run again, cited and checked against the evidence, without copying or changing the archival description. It is open for critical review; it is not part of the OpenRiC specification and not an ICA standard. A first, partial version runs in <a href="{{ '/application/' | relative_url }}">RelaRiC</a>, as contextual lenses: <a href="{{ '/cdkr/#a-lens-in-two-minutes' | relative_url }}">watch it in two minutes</a>. Whether it helps researchers has still to be tested. Archivists can start with <a href="{{ '/cdkr/for-archivists.html' | relative_url }}">CDKR for archivists</a>.</p>
 
 <div class="evidence">
   <h2>Technical state</h2>

@@ -48,7 +48,7 @@ A conformant server publishes a governance-pin document declaring the sanctioned
 
 OpenRiC distinguishes **public** identifiers (the export identity a consumer dereferences) from **internal** identifiers (how a server that keeps a separate graph partitions and maintains it). The public layer is normative for every server. The internal layer is normative only for a server that keeps a graph apart from its source of truth; a server that builds its RDF from its source on each request has no internal layer and needs none.
 
-| Layer | Required of | Rule | Example (Heratio) | Example (Relaric, formerly OpenRiC Workspace) |
+| Layer | Required of | Rule | Example (Heratio) | Example (RelaRiC, formerly OpenRiC Workspace) |
 |---|---|---|---|---|
 | **Public** export IRI | Every server | Dereferenceable; minted once from a stable identifier under one configured base | `https://ric.theahg.co.za/ric/<type>/<slug>` | `https://<base>/<segment>/<uuid>` |
 | **Internal** node IRI | A server with a separate graph | Not dereferenceable; id-based; used by the loader, integrity checks and orphan cleanup | `urn:ahg:ric:<type>:<id>` | none: no separate graph |
@@ -107,4 +107,4 @@ Declared in the service description as `{ "id": "governance", "version": "0.45.0
 
 ### From profile 0.44.0 to 0.45.0 (spec v0.56.0)
 
-Section 3 states the IRI rule rather than one implementation's forms. Heratio's `urn:ahg:ric:` internal IRIs and `/ric/<type>/<slug>` public IRIs become an example. The internal layer, and the projection manifest of 3.1, are required only of a server that keeps a graph apart from its source of truth. A server that conformed to 0.44.0 conforms to 0.45.0. Found while Relaric implemented the profile: its IRIs are `{base}/{segment}/{uuid}`, and it builds its RDF from its database on each request.
+Section 3 states the IRI rule rather than one implementation's forms. Heratio's `urn:ahg:ric:` internal IRIs and `/ric/<type>/<slug>` public IRIs become an example. The internal layer, and the projection manifest of 3.1, are required only of a server that keeps a graph apart from its source of truth. A server that conformed to 0.44.0 conforms to 0.45.0. Found while RelaRiC implemented the profile: its IRIs are `{base}/{segment}/{uuid}`, and it builds its RDF from its database on each request.
