@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ead xmlns="http://ead3.archivists.org/schema/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ead3.archivists.org/schema/ https://www.loc.gov/ead/ead3.xsd">
+ <control langencoding="otherlangencoding" dateencoding="iso8601" relatedencoding="ISAD(G)v2">
+  <recordid instanceurl="https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43">2025-11-22/131 RCS</recordid>
+  <otherrecordid localtype="persistent-iri">https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43</otherrecordid>
+  <filedesc>
+   <titlestmt>
+    <titleproper>Riverside Choral Society records</titleproper>
+   </titlestmt>
+   <publicationstmt>
+    <publisher>Engelbrecht Family Repository</publisher>
+   </publicationstmt>
+  </filedesc>
+  <maintenancestatus value="derived"/>
+  <maintenanceagency>
+   <agencyname>Engelbrecht Family Repository</agencyname>
+  </maintenanceagency>
+  <maintenancehistory>
+   <maintenanceevent>
+    <eventtype value="derived"/>
+    <eventdatetime standarddatetime="2026-12-19T19:13:45+00:00">2026-12-19 21:13</eventdatetime>
+    <agenttype value="machine"/>
+    <agent>Relaric</agent>
+    <eventdescription>Exported in English.</eventdescription>
+   </maintenanceevent>
+  </maintenancehistory>
+ </control>
+ <archdesc level="fonds" relatedencoding="ISAD(G)v2">
+  <did>
+   <unitid encodinganalog="3.1.1">RCS</unitid>
+   <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43</unitid>
+   <unittitle encodinganalog="3.1.2">Riverside Choral Society records</unittitle>
+   <unitdate encodinganalog="3.1.3">1948-1994</unitdate>
+   <physdesc encodinganalog="3.1.5">2.4 linear metres of paper; 310 photographs</physdesc>
+   <repository>
+    <corpname identifier="https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0">
+     <part>Engelbrecht Family Repository</part>
+    </corpname>
+   </repository>
+   <origination encodinganalog="3.2.1" label="Creator">
+    <corpname identifier="https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977" relator="creator">
+     <part>Riverside Choral Society</part>
+    </corpname>
+    <persname identifier="https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452" relator="accumulator">
+     <part>Naidoo, Priya</part>
+    </persname>
+   </origination>
+  </did>
+  <bioghist encodinganalog="3.2.2">
+   <p>A community choir founded in Riverside in 1948, which gave two concerts a year until it closed in 1994.</p>
+  </bioghist>
+  <scopecontent encodinganalog="3.3.1">
+   <p>Minutes, membership registers, concert programmes and photographs.</p>
+  </scopecontent>
+  <dsc>
+   <c id="u01a1c546-37ea-7061-a15f-f090f3320372" level="series">
+    <did>
+     <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372</unitid>
+     <unittitle encodinganalog="3.1.2">Concert programmes</unittitle>
+    </did>
+    <c id="u01a1c546-8142-70d2-9170-10313fe31a6c" level="item">
+     <did>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the spring concert, 1958</unittitle>
+     </did>
+     <userestrict encodinganalog="3.4.2">
+      <p>Copyright · In Copyright <ref href="http://rightsstatements.org/vocab/InC/1.0/">InC</ref> </p>     </userestrict>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Riverside Choral Society, founded in 1948, presented its Spring Concert on Saturday, 20 September 1958, at 8 p.m. in Riverside Town Hall. The programme featured two parts. Part One included the &quot;Hallelujah Chorus&quot; from Handel's *Messiah*, &quot;Nkosi Sikelel' iAfrika&quot; by E. Sontonga, and &quot;Sarie Marais,&quot; a traditional piece arranged for choir. There was an interval. Part Two included &quot;Ave verum corpus&quot; by Mozart, &quot;Shosholoza,&quot; a traditional piece, and &quot;The Lord Bless You and Keep You&quot; by P. C. Lutkin. The concert was conducted by Mr E. Fortuin with Mrs J. Botha as accompanist. Admission was 2 shillings 6 pence, with children admitted for 1 shilling.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5b1-bf28-7084-8cff-e0d72d4bf48b" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/2</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the spring concert, 1959</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1959-09-19" datechar="creation">1959</unitdate>
+      <physdesc encodinganalog="3.1.5">1 leaf</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Spring concert in Riverside Town Hall: Brahms, Schubert and traditional songs.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5b1-c000-7240-9eaf-dd2ebee9f989" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/3</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the Christmas carols, 1960</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1960-12-17" datechar="creation">1960</unitdate>
+      <physdesc encodinganalog="3.1.5">1 leaf</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Carol service with the Riverside Methodist Church choir.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5b1-c0b3-71e6-8790-664c239253f3" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/4</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the Messiah, 1965</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1965-04-10" datechar="creation">1965</unitdate>
+      <physdesc encodinganalog="3.1.5">4 pages</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Handel's Messiah, with soloists from Cape Town.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5b1-c191-7051-bb8c-4aba0b774d63" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/5</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the farewell concert, 1994</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1994-11-26" datechar="creation">1994</unitdate>
+      <physdesc encodinganalog="3.1.5">2 pages</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>The society's last concert, conducted by Priya Naidoo.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5bd-a7a7-7020-8495-dfbaf487218b" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/6</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the spring concert, 1970</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1970-09-12" datechar="creation">1970</unitdate>
+      <physdesc encodinganalog="3.1.5">1 leaf</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Spring concert, with the Riverside High School choir.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5bd-a8bd-7072-9cfd-cdbae1447c00" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/7</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the Elijah, 1975</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1975-05-03" datechar="creation">1975</unitdate>
+      <physdesc encodinganalog="3.1.5">6 pages</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Mendelssohn's Elijah, the society's largest performance.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5bd-a9e6-7122-944a-8b58871d597e" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/8</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the Christmas carols, 1980</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1980-12-13" datechar="creation">1980</unitdate>
+      <physdesc encodinganalog="3.1.5">1 leaf</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>Carols by candlelight in Riverside Town Hall.</p>
+     </scopecontent>
+    </c>
+    <c id="u01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce" level="item">
+     <did>
+      <unitid encodinganalog="3.1.1">RCS/2/9</unitid>
+      <unitid localtype="persistent-iri" label="Persistent IRI">https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce</unitid>
+      <unittitle encodinganalog="3.1.2">Programme for the fortieth anniversary concert, 1988</unittitle>
+      <unitdate encodinganalog="3.1.3" normal="1988-10-08" datechar="creation">1988</unitdate>
+      <physdesc encodinganalog="3.1.5">4 pages</physdesc>
+     </did>
+     <scopecontent encodinganalog="3.3.1">
+      <p>The society's fortieth year, with former members.</p>
+     </scopecontent>
+    </c>
+   </c>
+  </dsc>
+ </archdesc>
+</ead>

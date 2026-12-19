@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="en">
+ <control>
+  <recordId>01a1c547-d906-725a-9af3-f103f62db977</recordId>
+  <otherRecordId localType="persistentIri">https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977</otherRecordId>
+  <maintenanceStatus>new</maintenanceStatus>
+  <maintenanceAgency>
+   <agencyName>Relaric Demonstration Archive</agencyName>
+  </maintenanceAgency>
+  <maintenanceHistory>
+   <maintenanceEvent>
+    <eventType>created</eventType>
+    <eventDateTime standardDateTime="2026-11-10T11:46:22+00:00">2026-11-10 13:46</eventDateTime>
+    <agentType>human</agentType>
+    <agent>Johan Pieterse</agent>
+   </maintenanceEvent>
+  </maintenanceHistory>
+ </control>
+ <cpfDescription>
+  <identity>
+   <entityType>corporateBody</entityType>
+   <nameEntry localType="authorised" xml:lang="en">
+    <part>Riverside Choral Society</part>
+   </nameEntry>
+  </identity>
+  <description/>
+  <relations>
+   <cpfRelation cpfRelationType="hierarchical" xlink:type="simple" xlink:href="https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/membership" xlink:role="source">
+    <relationEntry>Naidoo, Priya</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1962">1962</fromDate>
+     <toDate standardDate="1994">1994</toDate>
+    </dateRange>
+   </cpfRelation>
+   <cpfRelation cpfRelationType="hierarchical" xlink:type="simple" xlink:href="https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/position-in-group" xlink:role="target">
+    <relationEntry>Conductor, Riverside Choral Society</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1948">1948</fromDate>
+     <toDate standardDate="1994">1994</toDate>
+    </dateRange>
+   </cpfRelation>
+   <resourceRelation resourceRelationType="creatorOf" xlink:type="simple" xlink:href="https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/creation" xlink:role="target">
+    <relationEntry>Riverside Choral Society records</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1948">1948</fromDate>
+     <toDate standardDate="1994">1994</toDate>
+    </dateRange>
+   </resourceRelation>
+  </relations>
+ </cpfDescription>
+</eac-cpf>
