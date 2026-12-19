@@ -23,7 +23,7 @@ It is designed for archives setting up a new digital management environment. It 
 | Name | What it is | Where it lives |
 |---|---|---|
 | **The OpenRiC specification** | An implementation-neutral contract for publishing and exchanging RiC data over HTTP. Anyone can implement it. | [Specification](/spec/), on this site |
-| **Relaric** | One application that implements that contract: an archival system for archives starting fresh. | This page; running at [workspace.openric.org](https://workspace.openric.org/); code at [openric/workspace](https://github.com/openric/workspace) |
+| **Relaric** | One application that implements that contract: an archival system for archives starting fresh. | This page; running at [demo.relaric.com](https://demo.relaric.com/discover); code at [openric/workspace](https://github.com/openric/workspace) |
 | **Developer tools** | The reference API, the browse demo, the viewer, the capture client and the conformance probe. Tools for implementers, not for day-to-day archival work. | [Developers](/for-developers.html) |
 
 When this site says "OpenRiC" on its own, it means the specification. Relaric's own choices of database, sign-in or workflow will never become requirements of the specification.
