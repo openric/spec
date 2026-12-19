@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eac-cpf xmlns="urn:isbn:1-931666-33-4" xmlns:xlink="http://www.w3.org/1999/xlink" xml:lang="en">
+ <control>
+  <recordId>01a1c548-2b8e-730d-942f-35f5e2019452</recordId>
+  <otherRecordId localType="persistentIri">https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452</otherRecordId>
+  <maintenanceStatus>new</maintenanceStatus>
+  <maintenanceAgency>
+   <agencyName>Relaric Demonstration Archive</agencyName>
+  </maintenanceAgency>
+  <maintenanceHistory>
+   <maintenanceEvent>
+    <eventType>created</eventType>
+    <eventDateTime standardDateTime="2026-11-10T11:46:43+00:00">2026-11-10 13:46</eventDateTime>
+    <agentType>human</agentType>
+    <agent>Johan Pieterse</agent>
+   </maintenanceEvent>
+  </maintenanceHistory>
+ </control>
+ <cpfDescription>
+  <identity>
+   <entityType>person</entityType>
+   <nameEntry localType="authorised" xml:lang="en">
+    <part>Naidoo, Priya</part>
+   </nameEntry>
+  </identity>
+  <description/>
+  <relations>
+   <cpfRelation cpfRelationType="hierarchical" xlink:type="simple" xlink:href="https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/membership" xlink:role="target">
+    <relationEntry>Riverside Choral Society</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1962">1962</fromDate>
+     <toDate standardDate="1994">1994</toDate>
+    </dateRange>
+   </cpfRelation>
+   <cpfRelation cpfRelationType="hierarchical" xlink:type="simple" xlink:href="https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/position-holding" xlink:role="source">
+    <relationEntry>Conductor, Riverside Choral Society</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1975">1975</fromDate>
+     <toDate standardDate="1994">1994</toDate>
+    </dateRange>
+    <descriptiveNote>
+     <p>The Elijah of 1975 is the first concert she is known to have conducted; she may have taken over earlier.</p>
+    </descriptiveNote>
+   </cpfRelation>
+   <resourceRelation resourceRelationType="creatorOf" xlink:type="simple" xlink:href="https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43" xlink:arcrole="https://workspace.openric.org/vocab/relation-type/accumulation" xlink:role="target">
+    <relationEntry>Riverside Choral Society records</relationEntry>
+    <dateRange>
+     <fromDate standardDate="1994">1994</fromDate>
+     <toDate standardDate="2003">2003</toDate>
+    </dateRange>
+   </resourceRelation>
+  </relations>
+ </cpfDescription>
+</eac-cpf>

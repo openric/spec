@@ -1,0 +1,455 @@
+@prefix openric: <https://openric.org/ns/v1#> .
+@prefix openricx: <https://openric.org/ns/ext/v1#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rico: <https://www.ica.org/standards/RiC/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://rightsstatements.org/vocab/InC/1.0/> a rico:Rule ;
+    rico:name "In Copyright"^^xsd:string .
+
+<https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977#name-01a1c547-d999-70c6-9b1a-87530db12dca> a rico:AgentName ;
+    rico:textualValue "Riverside Choral Society"@en .
+
+<https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452#name-01a1c548-2be7-72e0-b5ce-b7b352b45d02> a rico:AgentName ;
+    rico:textualValue "Naidoo, Priya"@en .
+
+<https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427#name-01a1e282-9744-7371-b07e-ee55f089feea> a rico:AgentName ;
+    rico:textualValue "Conductor, Riverside Choral Society"@en .
+
+<https://workspace.openric.org/identifier/01a15841-0b7d-7354-95bf-8b812a74005e> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "2025-11-22/131"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c545-7d6d-7116-aecc-cbf3ded552ff> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5b1-bf6e-71a8-bfca-aee718700f1a> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/2"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5b1-c029-7228-8ae8-e999ee40d927> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/3"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5b1-c0de-729b-82b7-6b862ff0e59b> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/4"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5b1-c1b3-7169-b689-f5130c15da86> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/5"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5bd-a805-70a1-a163-eabddf4855cd> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/6"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5bd-a939-70b0-a7c4-815768f69d03> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/7"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5bd-aa0a-7173-95a8-441a09462e2e> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/8"^^xsd:string .
+
+<https://workspace.openric.org/identifier/01a1c5bd-aaf5-71f8-b290-a26fecef5a45> a rico:Identifier ;
+    rico:hasIdentifierType <https://workspace.openric.org/vocab/identifier-type/local> ;
+    rico:textualValue "RCS/2/9"^^xsd:string .
+
+<https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "2.4 linear metres of paper; 310 photographs"@en .
+
+<https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43#name-01a1c545-7cdc-71ed-be9f-3c9f197ae1b6> a rico:Title ;
+    rico:textualValue "Riverside Choral Society records"@en .
+
+<https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372#name-01a1c546-384e-703a-9744-166919a422da> a rico:Title ;
+    rico:textualValue "Concert programmes"@en .
+
+<https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c#name-01a1c546-8182-73ef-9fe4-ac24750da2f9> a rico:Title ;
+    rico:textualValue "Programme for the spring concert, 1958"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "1 leaf"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b#name-01a1c5b1-bf5a-71d3-b188-0dd4c888fb45> a rico:Title ;
+    rico:textualValue "Programme for the spring concert, 1959"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "1 leaf"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989#name-01a1c5b1-c01a-72e3-bb45-75c16287545f> a rico:Title ;
+    rico:textualValue "Programme for the Christmas carols, 1960"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "4 pages"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3#name-01a1c5b1-c0d0-73f4-b6aa-422dd1dd2940> a rico:Title ;
+    rico:textualValue "Programme for the Messiah, 1965"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "2 pages"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63#name-01a1c5b1-c1a6-736f-973f-9d9d9930d001> a rico:Title ;
+    rico:textualValue "Programme for the farewell concert, 1994"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "1 leaf"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b#name-01a1c5bd-a7ee-72e4-afa1-260ef0072126> a rico:Title ;
+    rico:textualValue "Programme for the spring concert, 1970"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "6 pages"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00#name-01a1c5bd-a8f3-704c-8f91-f2367f3c4d0a> a rico:Title ;
+    rico:textualValue "Programme for the Elijah, 1975"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "1 leaf"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e#name-01a1c5bd-a9f4-733a-9c18-3bda53bab131> a rico:Title ;
+    rico:textualValue "Programme for the Christmas carols, 1980"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce#extent> a rico:RecordResourceExtent ;
+    rico:textualValue "4 pages"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce#name-01a1c5bd-aae1-73c2-a617-c7ae7932da70> a rico:Title ;
+    rico:textualValue "Programme for the fortieth anniversary concert, 1988"@en .
+
+<https://workspace.openric.org/relation/01a1c547-d9c4-7382-a9d1-754a6157d3b5> a rico:CreationRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1948"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ] ;
+    rico:relationHasSource <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> .
+
+<https://workspace.openric.org/relation/01a1c548-2c59-730b-a81a-31e98797e044> a rico:AccumulationRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1994"^^xsd:gYear ;
+            rico:endDate "2003"^^xsd:gYear ] ;
+    rico:relationHasSource <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> .
+
+<https://workspace.openric.org/relation/01a1c548-c1ae-71a8-a732-be9f030cad82> a rico:MembershipRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1962"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ],
+        [ a openricx:DateRange ;
+            rico:beginningDate "1962"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ] ;
+    rico:relationHasSource <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> .
+
+<https://workspace.openric.org/relation/01a1d856-93c7-71c3-9b64-2d9db3c72d96> a rico:MandateRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1948"^^xsd:gYear ] ;
+    rico:relationHasSource <https://workspace.openric.org/rule/01a1d856-8bac-7342-959e-1f2ea1fcb16a> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> .
+
+<https://workspace.openric.org/relation/01a1e282-9c0b-71ab-b9a6-ef1ac12a6d6e> a rico:PositionToGroupRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1948"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ] ;
+    rico:relationHasSource <https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> .
+
+<https://workspace.openric.org/relation/01a1e282-a218-73b9-ae01-bd0c47b71643> a rico:PositionHoldingRelation ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1975"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ],
+        [ a openricx:DateRange ;
+            rico:beginningDate "1975"^^xsd:gYear ;
+            rico:endDate "1994"^^xsd:gYear ] ;
+    rico:generalDescription "The Elijah of 1975 is the first concert she is known to have conducted; she may have taken over earlier."@en ;
+    rico:relationCertainty "probable",
+        "probable"^^xsd:string ;
+    rico:relationHasSource <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> ;
+    rico:relationHasTarget <https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427> ;
+    rico:relationSource "The minute books of the society, 1975"@en .
+
+<https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0#name-01a15841-0b78-7292-a23e-4a8e23074165> a rico:AgentName ;
+    rico:textualValue "Engelbrecht Family Repository"@en .
+
+<https://workspace.openric.org/rule/01a1d856-8bac-7342-959e-1f2ea1fcb16a#name-01a1d856-8bda-7091-8ea1-4e0880d50982> a rico:Title ;
+    rico:textualValue "Constitution of the Riverside Choral Society"@en .
+
+<https://workspace.openric.org/rule/01a1e2b9-e10a-7065-973e-df6321b3b3ad> a rico:Rule ;
+    rico:hasOrHadRuleType <https://workspace.openric.org/vocab/rights-basis/copyright> ;
+    rico:isAssociatedWithRule <http://rightsstatements.org/vocab/InC/1.0/> ;
+    rico:name "Copyright · In Copyright"^^xsd:string .
+
+<https://workspace.openric.org/vocab/level-of-description/fonds> rdfs:label "Fonds"^^xsd:string .
+
+<https://workspace.openric.org/vocab/level-of-description/series> rdfs:label "Series"^^xsd:string .
+
+<https://workspace.openric.org/vocab/rights-basis/copyright> rdfs:label "Copyright"^^xsd:string .
+
+<https://workspace.openric.org/rule/01a1d856-8bac-7342-959e-1f2ea1fcb16a> a rico:Mandate,
+        rico:Rule ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1948"^^xsd:gYear ;
+            rico:endDate "1948"^^xsd:gYear ;
+            rico:expressedDate "1948"@en ;
+            rico:normalizedDateValue "1948" ] ;
+    openricx:hasRuleStatus <https://workspace.openric.org/vocab/rule-status/in-force> ;
+    openric:localType "mandate" ;
+    rico:authorizes <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> ;
+    rico:hasOrHadRuleType <https://openric.org/vocab/rule-type/mandate> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/rule/01a1d856-8bac-7342-959e-1f2ea1fcb16a#name-01a1d856-8bda-7091-8ea1-4e0880d50982> ;
+    rico:name "Constitution of the Riverside Choral Society"@en ;
+    rico:thingIsSourceOfRelation <https://workspace.openric.org/relation/01a1d856-93c7-71c3-9b64-2d9db3c72d96> ;
+    rico:title "Constitution of the Riverside Choral Society"@en .
+
+<https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427> a rico:Agent,
+        rico:Position ;
+    rico:existsOrExistedIn <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> ;
+    rico:hasOrHadAgentName <https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427#name-01a1e282-9744-7371-b07e-ee55f089feea> ;
+    rico:name "Conductor, Riverside Choral Society"@en ;
+    rico:thingIsSourceOfRelation <https://workspace.openric.org/relation/01a1e282-9c0b-71ab-b9a6-ef1ac12a6d6e> .
+
+<https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c> a rico:Record ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b> ;
+    rico:hasOrHadDigitalInstantiation <https://workspace.openric.org/instantiation/01a1c57e-31b0-727f-a5b4-9abbafb2002b>,
+        <https://workspace.openric.org/instantiation/01a1c57e-bfd8-72d0-85a0-3454690e140a> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadInstantiation <https://workspace.openric.org/instantiation/01a1c57e-31b0-727f-a5b4-9abbafb2002b>,
+        <https://workspace.openric.org/instantiation/01a1c57e-bfd8-72d0-85a0-3454690e140a> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c#name-01a1c546-8182-73ef-9fe4-ac24750da2f9> ;
+    rico:identifier "2025-11-22/131 RCS"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasRegulatedBy <https://workspace.openric.org/rule/01a1e2b9-e10a-7065-973e-df6321b3b3ad> ;
+    rico:scopeAndContent "Riverside Choral Society, founded in 1948, presented its Spring Concert on Saturday, 20 September 1958, at 8 p.m. in Riverside Town Hall. The programme featured two parts. Part One included the \"Hallelujah Chorus\" from Handel's *Messiah*, \"Nkosi Sikelel' iAfrika\" by E. Sontonga, and \"Sarie Marais,\" a traditional piece arranged for choir. There was an interval. Part Two included \"Ave verum corpus\" by Mozart, \"Shosholoza,\" a traditional piece, and \"The Lord Bless You and Keep You\" by P. C. Lutkin. The concert was conducted by Mr E. Fortuin with Mrs J. Botha as accompanist. Admission was 2 shillings 6 pence, with children admitted for 1 shilling."@en ;
+    rico:title "Programme for the spring concert, 1958"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1988-10-08"^^xsd:date ;
+            rico:endDate "1988-10-08"^^xsd:date ;
+            rico:expressedDate "1988"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1988-10-08"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5bd-aaf5-71f8-b290-a26fecef5a45> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce#name-01a1c5bd-aae1-73c2-a617-c7ae7932da70> ;
+    rico:identifier "2025-11-22/131 RCS/2/9"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "The society's fortieth year, with former members."@en ;
+    rico:title "Programme for the fortieth anniversary concert, 1988"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1959-09-19"^^xsd:date ;
+            rico:endDate "1959-09-19"^^xsd:date ;
+            rico:expressedDate "1959"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1959-09-19"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5b1-bf6e-71a8-bfca-aee718700f1a> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b#name-01a1c5b1-bf5a-71d3-b188-0dd4c888fb45> ;
+    rico:identifier "2025-11-22/131 RCS/2/2"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Spring concert in Riverside Town Hall: Brahms, Schubert and traditional songs."@en ;
+    rico:title "Programme for the spring concert, 1959"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1960-12-17"^^xsd:date ;
+            rico:endDate "1960-12-17"^^xsd:date ;
+            rico:expressedDate "1960"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1960-12-17"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5b1-c029-7228-8ae8-e999ee40d927> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989#name-01a1c5b1-c01a-72e3-bb45-75c16287545f> ;
+    rico:identifier "2025-11-22/131 RCS/2/3"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Carol service with the Riverside Methodist Church choir."@en ;
+    rico:title "Programme for the Christmas carols, 1960"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1965-04-10"^^xsd:date ;
+            rico:endDate "1965-04-10"^^xsd:date ;
+            rico:expressedDate "1965"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1965-04-10"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5b1-c0de-729b-82b7-6b862ff0e59b> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3#name-01a1c5b1-c0d0-73f4-b6aa-422dd1dd2940> ;
+    rico:identifier "2025-11-22/131 RCS/2/4"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Handel's Messiah, with soloists from Cape Town."@en ;
+    rico:title "Programme for the Messiah, 1965"@en .
+
+<https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1994-11-26"^^xsd:date ;
+            rico:endDate "1994-11-26"^^xsd:date ;
+            rico:expressedDate "1994"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1994-11-26"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5b1-c1b3-7169-b689-f5130c15da86> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63#name-01a1c5b1-c1a6-736f-973f-9d9d9930d001> ;
+    rico:identifier "2025-11-22/131 RCS/2/5"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "The society's last concert, conducted by Priya Naidoo."@en ;
+    rico:title "Programme for the farewell concert, 1994"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1970-09-12"^^xsd:date ;
+            rico:endDate "1970-09-12"^^xsd:date ;
+            rico:expressedDate "1970"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1970-09-12"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5bd-a805-70a1-a163-eabddf4855cd> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b#name-01a1c5bd-a7ee-72e4-afa1-260ef0072126> ;
+    rico:identifier "2025-11-22/131 RCS/2/6"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Spring concert, with the Riverside High School choir."@en ;
+    rico:title "Programme for the spring concert, 1970"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1975-05-03"^^xsd:date ;
+            rico:endDate "1975-05-03"^^xsd:date ;
+            rico:expressedDate "1975"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1975-05-03"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5bd-a939-70b0-a7c4-815768f69d03> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00#name-01a1c5bd-a8f3-704c-8f91-f2367f3c4d0a> ;
+    rico:identifier "2025-11-22/131 RCS/2/7"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Mendelssohn's Elijah, the society's largest performance."@en ;
+    rico:title "Programme for the Elijah, 1975"@en .
+
+<https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e> a rico:Record ;
+    openricx:hasDateRangeSet [ a openricx:DateRange ;
+            rico:beginningDate "1980-12-13"^^xsd:date ;
+            rico:endDate "1980-12-13"^^xsd:date ;
+            rico:expressedDate "1980"@en ;
+            rico:hasDateType <https://openric.org/vocab/date-type/creation> ;
+            rico:normalizedDateValue "1980-12-13"^^xsd:string ] ;
+    openric:localType "item"^^xsd:string ;
+    rico:directlyFollowsInSequence <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00> ;
+    rico:directlyPrecedesInSequence <https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c5bd-aa0a-7173-95a8-441a09462e2e> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e#name-01a1c5bd-a9f4-733a-9c18-3bda53bab131> ;
+    rico:identifier "2025-11-22/131 RCS/2/8"^^xsd:string ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Carols by candlelight in Riverside Town Hall."@en ;
+    rico:title "Programme for the Christmas carols, 1980"@en .
+
+<https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> a rico:Person ;
+    rico:hasOrHadAgentName <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452#name-01a1c548-2be7-72e0-b5ce-b7b352b45d02> ;
+    rico:isAccumulatorOf <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:isOrWasMemberOf <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> ;
+    rico:name "Naidoo, Priya"@en ;
+    rico:thingIsSourceOfRelation <https://workspace.openric.org/relation/01a1e282-a218-73b9-ae01-bd0c47b71643> .
+
+<https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> a rico:RecordSet ;
+    rico:directlyIncludes <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:hasAccumulator <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> ;
+    rico:hasCreator <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977>,
+        <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> ;
+    rico:hasExtent <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43#extent> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a1c545-7d6d-7116-aecc-cbf3ded552ff> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43#name-01a1c545-7cdc-71ed-be9f-3c9f197ae1b6> ;
+    rico:hasRecordSetType <https://workspace.openric.org/vocab/level-of-description/fonds> ;
+    rico:identifier "2025-11-22/131 RCS"^^xsd:string ;
+    rico:includesOrIncluded <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> ;
+    rico:scopeAndContent "Minutes, membership registers, concert programmes and photographs."@en ;
+    rico:thingIsSourceOfRelation <https://workspace.openric.org/relation/01a1c547-d9c4-7382-a9d1-754a6157d3b5>,
+        <https://workspace.openric.org/relation/01a1c548-2c59-730b-a81a-31e98797e044> ;
+    rico:title "Riverside Choral Society records"@en .
+
+<https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977> a rico:CorporateBody ;
+    rico:authorizedBy <https://workspace.openric.org/rule/01a1d856-8bac-7342-959e-1f2ea1fcb16a> ;
+    rico:hasOrHadAgentName <https://workspace.openric.org/agent/01a1c547-d906-725a-9af3-f103f62db977#name-01a1c547-d999-70c6-9b1a-87530db12dca> ;
+    rico:hasOrHadMember <https://workspace.openric.org/agent/01a1c548-2b8e-730d-942f-35f5e2019452> ;
+    rico:hasOrHadPosition <https://workspace.openric.org/agent/01a1e282-9729-7254-9170-ad6e2251c427> ;
+    rico:isCreatorOf <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:name "Riverside Choral Society"@en ;
+    rico:performsOrPerformed <https://workspace.openric.org/activity/01a1d856-6d0b-734c-9a6c-8a2fc6c3b73e> ;
+    rico:thingIsSourceOfRelation <https://workspace.openric.org/relation/01a1c548-c1ae-71a8-a732-be9f030cad82> .
+
+<https://workspace.openric.org/vocab/identifier-type/local> rdfs:label "Local identifier"^^xsd:string .
+
+<https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> a rico:CorporateBody ;
+    openric:localType "repository"^^xsd:string ;
+    rico:hasOrHadAgentName <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0#name-01a15841-0b78-7292-a23e-4a8e23074165> ;
+    rico:hasOrHadIdentifier <https://workspace.openric.org/identifier/01a15841-0b7d-7354-95bf-8b812a74005e> ;
+    rico:identifier "2025-11-22/131"^^xsd:string ;
+    rico:name "Engelbrecht Family Repository"@en .
+
+<https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372> a rico:RecordSet ;
+    rico:directlyIncludes <https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c>,
+        <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b>,
+        <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989>,
+        <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3>,
+        <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63>,
+        <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b>,
+        <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00>,
+        <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e>,
+        <https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce> ;
+    rico:documents <https://workspace.openric.org/activity/01a1d856-6d0b-734c-9a6c-8a2fc6c3b73e> ;
+    rico:hasOrHadHolder <https://workspace.openric.org/repository/01a157c8-d898-7036-9762-9fe1ff4678e0> ;
+    rico:hasOrHadTitle <https://workspace.openric.org/record/01a1c546-37ea-7061-a15f-f090f3320372#name-01a1c546-384e-703a-9744-166919a422da> ;
+    rico:hasRecordSetType <https://workspace.openric.org/vocab/level-of-description/series> ;
+    rico:identifier "2025-11-22/131 RCS"^^xsd:string ;
+    rico:includesOrIncluded <https://workspace.openric.org/record/01a1c546-8142-70d2-9170-10313fe31a6c>,
+        <https://workspace.openric.org/record/01a1c5b1-bf28-7084-8cff-e0d72d4bf48b>,
+        <https://workspace.openric.org/record/01a1c5b1-c000-7240-9eaf-dd2ebee9f989>,
+        <https://workspace.openric.org/record/01a1c5b1-c0b3-71e6-8790-664c239253f3>,
+        <https://workspace.openric.org/record/01a1c5b1-c191-7051-bb8c-4aba0b774d63>,
+        <https://workspace.openric.org/record/01a1c5bd-a7a7-7020-8495-dfbaf487218b>,
+        <https://workspace.openric.org/record/01a1c5bd-a8bd-7072-9cfd-cdbae1447c00>,
+        <https://workspace.openric.org/record/01a1c5bd-a9e6-7122-944a-8b58871d597e>,
+        <https://workspace.openric.org/record/01a1c5bd-aad4-7124-8aa0-6f24cd1e3fce> ;
+    rico:isDirectlyIncludedIn <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:isOrWasIncludedIn <https://workspace.openric.org/record/01a1c545-7c80-73e5-9e50-3913a8455b43> ;
+    rico:title "Concert programmes"@en .
+
