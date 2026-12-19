@@ -81,6 +81,14 @@ jobs:
       - name: Check every openric and openricx term in use is defined and bound
         run: python bin/check-vocab.py
 
+      - name: The validator at /validate/ finds what pyshacl finds, and its built file is current
+        run: |
+          npm ci --ignore-scripts --prefix validator/web
+          python -W ignore bin/check-web-validator.py
+          npm rebuild --prefix validator/web esbuild
+          npm run --prefix validator/web build
+          git diff --exit-code assets/js/validate-worker.js
+
   site-links:
     name: Spec site link check
     runs-on: ubuntu-latest

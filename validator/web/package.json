@@ -1,0 +1,19 @@
+{
+  "name": "openric-validate-web",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "build": "esbuild worker.js --bundle --minify --format=iife --platform=browser --legal-comments=none --outfile=../../assets/js/validate-worker.js",
+    "test": "python3 ../../bin/check-web-validator.py"
+  },
+  "dependencies": {
+    "jsonld": "9.0.0",
+    "n3": "2.13.12",
+    "rdf-validate-shacl": "0.7.0",
+    "rdfxml-streaming-parser": "3.3.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

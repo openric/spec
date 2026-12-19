@@ -48,7 +48,7 @@ Garance demonstrates several patterns that OpenRiC adopts:
 
 ### Where OpenRiC stands beside Garance
 
-The two answer different questions. Garance shows what one national archive's authority data looks like when it is published as RiC-O at scale. OpenRiC is a specification any server can implement and test against, with an open reference service and an archival application, [Relaric](https://github.com/openric/workspace) (formerly OpenRiC Workspace), that produce such a graph from day-to-day description. As of 5 December 2026:
+The two answer different questions. Garance shows what one national archive's authority data looks like when it is published as RiC-O at scale. OpenRiC is a specification any server can implement and test against, with an open reference service and an archival application, [Relaric](https://github.com/openric/relaric) (formerly OpenRiC Workspace), that produce such a graph from day-to-day description. As of 5 December 2026:
 
 | | Garance | OpenRiC |
 |---|---|---|

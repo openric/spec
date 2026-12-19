@@ -1,0 +1,56 @@
+---
+layout: default
+title: Validate your RiC files
+description: Check an RDF file of archival descriptions against the OpenRiC SHACL shapes and the terms of RiC-O 1.1, in your own browser.
+permalink: /validate/
+---
+
+<style>
+  .val-form { margin: 1.5rem 0; padding: 1.3rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+  .val-form label { display: block; font-weight: 600; margin-bottom: 0.4rem; color: var(--fg); }
+  .val-form input[type=file] { display: block; width: 100%; padding: 0.6rem; margin-bottom: 1.1rem; background: var(--bg); color: var(--fg); border: 1px solid var(--muted); border-radius: 6px; font: inherit; box-sizing: border-box; }
+  .val-form textarea { display: block; width: 100%; min-height: 10rem; padding: 0.7rem; box-sizing: border-box; background: var(--bg); color: var(--fg); border: 1px solid var(--muted); border-radius: 6px; font: 0.85rem/1.5 'JetBrains Mono', monospace; }
+  .val-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1rem; }
+  .val-actions button { padding: 0.65rem 1.2rem; min-height: 44px; border-radius: 6px; font: inherit; font-weight: 600; cursor: pointer; border: 1px solid var(--accent); background: var(--bg); color: var(--accent); }
+  .val-actions button.main { background: var(--accent); color: #fff; }
+  .val-actions button:disabled { opacity: 0.6; cursor: default; }
+  #result:focus { outline: none; }
+  #result ul { padding-left: 1.2rem; }
+  #result li { margin-bottom: 0.45rem; overflow-wrap: anywhere; }
+  #result details { margin: 0.2rem 0 0.4rem; }
+</style>
+
+<h1>Validate your RiC files</h1>
+
+<p>Check whether an RDF file follows the <a href="/spec/">OpenRiC specification</a> v{{ site.data.version.version }} and uses only terms that RiC-O 1.1 defines. The check runs in your own browser: your file isn't uploaded, and nothing in it leaves your computer.</p>
+
+<form class="val-form" id="form">
+  <label for="file">Choose a file (Turtle, JSON-LD, RDF/XML, N-Triples, N-Quads or TriG, up to 20 MB)</label>
+  <input type="file" id="file" accept=".ttl,.jsonld,.json,.rdf,.owl,.xml,.nt,.nq,.trig,.n3">
+  <label for="text">Or paste the RDF here</label>
+  <textarea id="text" spellcheck="false" autocomplete="off"></textarea>
+  <div class="val-actions">
+    <button type="submit" class="main" id="go">Validate</button>
+    <button type="button" id="example">Try our example</button>
+  </div>
+</form>
+
+<p id="status" role="status"></p>
+<div id="result" tabindex="-1" aria-label="Result"></div>
+
+<h2>What the result means</h2>
+
+<ul>
+  <li><strong>Violation</strong>: the file breaks a rule of the specification. It conforms only when there are none.</li>
+  <li><strong>Warning</strong>: something the specification recommends is missing.</li>
+  <li><strong>Information</strong>: more could be said, if you know it.</li>
+  <li><strong>Not in RiC-O 1.1</strong>: a class or property in RiC-O's namespace that RiC-O 1.1 doesn't define, often a term from an older version or a misspelling.</li>
+</ul>
+
+<p>Links to entities that aren't in the file can't be checked, so include the people, places and activities your records point to. The check doesn't judge whether a description is true or good, and passing it isn't a certificate.</p>
+
+<p>EAD and EAC-CPF files are XML with schemas of their own, and can't be checked here. To check a server rather than a file, use the <a href="/conformance/">conformance probe</a>. To check files in a script, use <a href="https://docs.pyshacl.org/">pySHACL</a> with the same <a href="/shapes/openric.shacl.ttl">shapes</a>. Files to practise on are under <a href="/for-developers.html#test-files">test files</a>.</p>
+
+<noscript><p class="callout">This page needs JavaScript, because the check runs in your browser.</p></noscript>
+
+<script src="/assets/js/validate.js" defer></script>
