@@ -231,7 +231,7 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-Relaric. (2026). *Relaric*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/workspace/tree/v0.0.192>
+Relaric. (2026). *Relaric*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/relaric/tree/v0.0.192>
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 

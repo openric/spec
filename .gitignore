@@ -26,3 +26,6 @@ CLAUDE.md
 
 # Release bundles built by bin/release-bundle
 /dist/
+
+# The browser validator's packages (npm ci in validator/web)
+node_modules/

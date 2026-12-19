@@ -10,7 +10,7 @@ kind: current
 
 Relaric (formerly OpenRiC Workspace) is built in the open, and so are the choices behind it. This page lists them in two kinds. A **decision** was taken by Dr Johan Pieterse, who leads the project, and is recorded with its date. An **assumption** is a choice made while building, recorded where it was made, and still open to review: it holds until someone decides otherwise.
 
-Each decision of design is written up in full as an architecture decision record (ADR) in Relaric's repository; the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) records the order of work. This page is the summary. Where the two differ, the repository is right and this page is out of date.
+Each decision of design is written up in full as an architecture decision record (ADR) in Relaric's repository; the [roadmap](https://github.com/openric/relaric/blob/main/ROADMAP.md) records the order of work. This page is the summary. Where the two differ, the repository is right and this page is out of date.
 
 None of this binds the specification. Relaric's choices of database, sign-in or workflow never become requirements of OpenRiC; where building Relaric showed a gap in the specification, it was raised as an issue on [openric/spec](https://github.com/openric/spec/issues) instead.
 
@@ -18,32 +18,32 @@ None of this binds the specification. Relaric's choices of database, sign-in or 
 
 | ADR | Date | Decision |
 |---|---|---|
-| [0001](https://github.com/openric/workspace/blob/main/architecture/adr/0001-independent-canonical-store.md) | 19 Oct 2026 | An independent canonical store; RDF and search are projections of it |
-| [0002](https://github.com/openric/workspace/blob/main/architecture/adr/0002-laravel-and-postgresql.md) | 19 Oct 2026 | Laravel on PHP 8.3, with PostgreSQL 16 as the canonical store |
-| [0003](https://github.com/openric/workspace/blob/main/architecture/adr/0003-implementation-before-the-s-gate.md) | 19 Oct 2026 | Implementation starts before the Standard Acceptance Gate |
-| [0004](https://github.com/openric/workspace/blob/main/architecture/adr/0004-tamper-evident-audit-log.md) | 19 Oct 2026 | A tamper-evident audit log, reusing Heratio's hash chain |
-| [0005](https://github.com/openric/workspace/blob/main/architecture/adr/0005-roles-and-permissions.md) | 20 Oct 2026 | Roles and permissions after Heratio's access control; a denial wins |
-| [0006](https://github.com/openric/workspace/blob/main/architecture/adr/0006-ric-native-entity-model.md) | 20 Oct 2026 | A RiC-native entity model: Heratio is the floor, RiC the measure |
-| [0007](https://github.com/openric/workspace/blob/main/architecture/adr/0007-api-keys-and-proposals.md) | 26 Oct 2026 | API keys, and proposals that an archivist reviews |
-| [0008](https://github.com/openric/workspace/blob/main/architecture/adr/0008-rights-and-community-labels.md) | 27 Oct 2026 | Rights and Local Contexts Labels as rules |
-| [0009](https://github.com/openric/workspace/blob/main/architecture/adr/0009-full-text-search-on-postgresql.md) | 27 Oct 2026 | Full-text search on PostgreSQL |
-| [0010](https://github.com/openric/workspace/blob/main/architecture/adr/0010-accessions-as-activities.md) | 29 Oct 2026 | Accessions as their own kind, exported as activities |
-| [0011](https://github.com/openric/workspace/blob/main/architecture/adr/0011-workflows-and-tasks.md) | 30 Oct 2026 | Workflows and tasks as Heratio's, with teams as roles |
-| [0012](https://github.com/openric/workspace/blob/main/architecture/adr/0012-eac-cpf-and-eac-f-exchange.md) | 30 Oct 2026 | EAC-CPF and EAC-F exchange, round trips by IRI |
-| [0013](https://github.com/openric/workspace/blob/main/architecture/adr/0013-portability-and-governance-profiles.md) | 30 Oct 2026 | The Portability and Governance profiles: RiC-O import, deprecated IRIs, the dataset and the SHACL gate |
-| [0014](https://github.com/openric/workspace/blob/main/architecture/adr/0014-iiif-presentation.md) | 30 Oct 2026 | IIIF Presentation 3 from the record |
-| [0015](https://github.com/openric/workspace/blob/main/architecture/adr/0015-embargoes-retention-and-disposal.md) | 31 Oct 2026 | Embargoes on records and their files; retention and disposal |
-| [0016](https://github.com/openric/workspace/blob/main/architecture/adr/0016-privacy-and-jurisdiction-packs.md) | 31 Oct 2026 | Privacy and jurisdiction packs, POPIA governance first |
-| [0017](https://github.com/openric/workspace/blob/main/architecture/adr/0017-research-services.md) | 31 Oct 2026 | Research services: all of Heratio's `ahg-research` |
-| [0018](https://github.com/openric/workspace/blob/main/architecture/adr/0018-ric-o-relations-rules-and-exchange.md) | 2 Nov 2026 | Every relation in RiC-O, rules and mandates, and exchange without silent loss |
-| [0019](https://github.com/openric/workspace/blob/main/architecture/adr/0019-several-parents-functions-and-provenance.md) | 2 Nov 2026 | Several parents, functions, and the last V0.1 profiles |
-| [0020](https://github.com/openric/workspace/blob/main/architecture/adr/0020-remaining-heratio-services.md) | 3 Nov 2026 | The remaining Heratio services, intake first |
-| [0021](https://github.com/openric/workspace/blob/main/architecture/adr/0021-monitoring-and-operations.md) | 3 Nov 2026 | Monitoring and operations, single sign-on to follow |
-| [0022](https://github.com/openric/workspace/blob/main/architecture/adr/0022-preservation.md) | 4 Nov 2026 | Preservation, PREMIS events first, OCFL as the one store |
-| [0023](https://github.com/openric/workspace/blob/main/architecture/adr/0023-federation.md) | 4 Nov 2026 | Federation, signed search between catalogues, all of ahg-federation |
-| [0024](https://github.com/openric/workspace/blob/main/architecture/adr/0024-public-site.md) | 4 Nov 2026 | Publishing and outreach, the institution's public site and its help |
-| [0025](https://github.com/openric/workspace/blob/main/architecture/adr/0025-ai-assistance.md) | 5 Nov 2026 | AI assistance, through the gateway and only as proposals |
-| [0026](https://github.com/openric/workspace/blob/main/architecture/adr/0026-contextual-lenses.md) | 14 Dec 2026 | Contextual lenses, application objects that write nothing to the catalogue |
+| [0001](https://github.com/openric/relaric/blob/main/architecture/adr/0001-independent-canonical-store.md) | 19 Oct 2026 | An independent canonical store; RDF and search are projections of it |
+| [0002](https://github.com/openric/relaric/blob/main/architecture/adr/0002-laravel-and-postgresql.md) | 19 Oct 2026 | Laravel on PHP 8.3, with PostgreSQL 16 as the canonical store |
+| [0003](https://github.com/openric/relaric/blob/main/architecture/adr/0003-implementation-before-the-s-gate.md) | 19 Oct 2026 | Implementation starts before the Standard Acceptance Gate |
+| [0004](https://github.com/openric/relaric/blob/main/architecture/adr/0004-tamper-evident-audit-log.md) | 19 Oct 2026 | A tamper-evident audit log, reusing Heratio's hash chain |
+| [0005](https://github.com/openric/relaric/blob/main/architecture/adr/0005-roles-and-permissions.md) | 20 Oct 2026 | Roles and permissions after Heratio's access control; a denial wins |
+| [0006](https://github.com/openric/relaric/blob/main/architecture/adr/0006-ric-native-entity-model.md) | 20 Oct 2026 | A RiC-native entity model: Heratio is the floor, RiC the measure |
+| [0007](https://github.com/openric/relaric/blob/main/architecture/adr/0007-api-keys-and-proposals.md) | 26 Oct 2026 | API keys, and proposals that an archivist reviews |
+| [0008](https://github.com/openric/relaric/blob/main/architecture/adr/0008-rights-and-community-labels.md) | 27 Oct 2026 | Rights and Local Contexts Labels as rules |
+| [0009](https://github.com/openric/relaric/blob/main/architecture/adr/0009-full-text-search-on-postgresql.md) | 27 Oct 2026 | Full-text search on PostgreSQL |
+| [0010](https://github.com/openric/relaric/blob/main/architecture/adr/0010-accessions-as-activities.md) | 29 Oct 2026 | Accessions as their own kind, exported as activities |
+| [0011](https://github.com/openric/relaric/blob/main/architecture/adr/0011-workflows-and-tasks.md) | 30 Oct 2026 | Workflows and tasks as Heratio's, with teams as roles |
+| [0012](https://github.com/openric/relaric/blob/main/architecture/adr/0012-eac-cpf-and-eac-f-exchange.md) | 30 Oct 2026 | EAC-CPF and EAC-F exchange, round trips by IRI |
+| [0013](https://github.com/openric/relaric/blob/main/architecture/adr/0013-portability-and-governance-profiles.md) | 30 Oct 2026 | The Portability and Governance profiles: RiC-O import, deprecated IRIs, the dataset and the SHACL gate |
+| [0014](https://github.com/openric/relaric/blob/main/architecture/adr/0014-iiif-presentation.md) | 30 Oct 2026 | IIIF Presentation 3 from the record |
+| [0015](https://github.com/openric/relaric/blob/main/architecture/adr/0015-embargoes-retention-and-disposal.md) | 31 Oct 2026 | Embargoes on records and their files; retention and disposal |
+| [0016](https://github.com/openric/relaric/blob/main/architecture/adr/0016-privacy-and-jurisdiction-packs.md) | 31 Oct 2026 | Privacy and jurisdiction packs, POPIA governance first |
+| [0017](https://github.com/openric/relaric/blob/main/architecture/adr/0017-research-services.md) | 31 Oct 2026 | Research services: all of Heratio's `ahg-research` |
+| [0018](https://github.com/openric/relaric/blob/main/architecture/adr/0018-ric-o-relations-rules-and-exchange.md) | 2 Nov 2026 | Every relation in RiC-O, rules and mandates, and exchange without silent loss |
+| [0019](https://github.com/openric/relaric/blob/main/architecture/adr/0019-several-parents-functions-and-provenance.md) | 2 Nov 2026 | Several parents, functions, and the last V0.1 profiles |
+| [0020](https://github.com/openric/relaric/blob/main/architecture/adr/0020-remaining-heratio-services.md) | 3 Nov 2026 | The remaining Heratio services, intake first |
+| [0021](https://github.com/openric/relaric/blob/main/architecture/adr/0021-monitoring-and-operations.md) | 3 Nov 2026 | Monitoring and operations, single sign-on to follow |
+| [0022](https://github.com/openric/relaric/blob/main/architecture/adr/0022-preservation.md) | 4 Nov 2026 | Preservation, PREMIS events first, OCFL as the one store |
+| [0023](https://github.com/openric/relaric/blob/main/architecture/adr/0023-federation.md) | 4 Nov 2026 | Federation, signed search between catalogues, all of ahg-federation |
+| [0024](https://github.com/openric/relaric/blob/main/architecture/adr/0024-public-site.md) | 4 Nov 2026 | Publishing and outreach, the institution's public site and its help |
+| [0025](https://github.com/openric/relaric/blob/main/architecture/adr/0025-ai-assistance.md) | 5 Nov 2026 | AI assistance, through the gateway and only as proposals |
+| [0026](https://github.com/openric/relaric/blob/main/architecture/adr/0026-contextual-lenses.md) | 14 Dec 2026 | Contextual lenses, application objects that write nothing to the catalogue |
 
 : Architecture decision records of Relaric
 
@@ -127,7 +127,7 @@ None of this binds the specification. Relaric's choices of database, sign-in or 
 | 23-24 Nov 2026 | The Workspace follows specification v0.61.0, declared from v0.0.169: a repository's access conditions go out as a `rico:Rule` it is regulated by, and a function's classification as a `rico:ActivityType`, as the RiC-AG disposition table corrects. The old forms are sent beside the new until v0.63.0, and the RiC-O import keeps reading them, so a file exported earlier still imports. An activity may result in an instantiation as well as a unit of description (spec v0.60.0), sent with its carrier and MIME type. |
 | 27 Nov 2026 | The catalogue's assistant, after its AI impact assessment: a question that tries to change it, such as one telling it to ignore or show its instructions, is refused without asking a model; the public assistant answers at most a set number of questions a day with the model, 200 unless the institution sets another; the public page says that names, addresses and short numbers are not masked, from v0.0.170. Conversations stay 90 days by default, a default the server's operator can change, and each institution sets its own (v0.0.171). |
 | 1 Dec 2026 | The published graph. The nightly sync to the triple store replaces only an entity's graph that differs from what the store holds, so the store no longer grows each night; one altered or lost there is still put right (v0.0.172). A description's relationship graph opens from a button under its title (v0.0.173). The graph explorer says when nothing answers a question, shows names that link to their pages, and offers only the kinds and links the published graph holds, read from the store each hour; its look and its questions to start from were released by Dr Johan Pieterse's exception to the feature freeze (v0.0.174). |
-| 2 Dec 2026 | Accessibility. The graph explorer's answers are headed in Afrikaans too, with "posisie" for position (v0.0.175). After an accessibility review against WCAG 2.2 AA ([openric/workspace#16](https://github.com/openric/workspace/issues/16)), the graph explorer can be used by keyboard alone, its faint texts and small controls meet the standard, the catalogue no longer scrolls sideways at 320 pixels, and the carousel's dots are larger targets; the automated checks now cover the graph explorer, a record's relationship graph and reflow (v0.0.176). |
+| 2 Dec 2026 | Accessibility. The graph explorer's answers are headed in Afrikaans too, with "posisie" for position (v0.0.175). After an accessibility review against WCAG 2.2 AA ([openric/relaric#16](https://github.com/openric/relaric/issues/16)), the graph explorer can be used by keyboard alone, its faint texts and small controls meet the standard, the catalogue no longer scrolls sideways at 320 pixels, and the carousel's dots are larger targets; the automated checks now cover the graph explorer, a record's relationship graph and reflow (v0.0.176). |
 | 4 Dec 2026 | Crawlers. An address whose identifier is no Workspace identifier answers "not found", not a server error; crawlers trying other sites' paths had caused 170 such errors on 2 Dec. The Workspace has a robots.txt that asks crawlers to leave the pages built afresh for each request (relationship graphs, the assistant, SPARQL, federated search); the catalogue and the RiC-O exports stay open, as published records always are. Laravel 13.45.0 for a security advisory of 3 Dec (v0.0.177). |
 | 4 Dec 2026 | A Theme menu at the foot of every page, public and staff: Automatic (as the device), Light or Dark, kept in the browser. Dr Pieterse waived the feature freeze for this one item (v0.0.178). |
 | 4-5 Dec 2026 | Hardening after adversarial tests and an outside review of the source. Token links, background jobs and IIIF answer only on their own institution's site; the Workspace calls out only to public addresses, pinned so a name cannot be pointed inside and with no redirects followed; a SPARQL query that asks another endpoint (`SERVICE`) is refused; ImageMagick runs under the Workspace's own policy and reads a file only as the format it was stored as; LibreOffice fetches nothing a document links to; archives with links or climbing names, and XML that defines its own entities, are refused. Every route has a name, and a module that is switched off answers "not found" at every address, before sign-in or any rate limit. RiC-CM 1.0.1 is named as the conceptual model. Packs for an outside installer, an archivist and a security tester (v0.0.179). |
@@ -255,6 +255,6 @@ As of v0.0.160, 1,833 terms in 355 of Relaric's 417 vocabularies are of this kin
 
 : Terms Relaric keeps that RiC-O has no term for, by area
 
-Every vocabulary, with its scope notes, is in Relaric's repository under [resources/vocabularies](https://github.com/openric/workspace/tree/main/resources/vocabularies), and each resolves at its own address, such as [workspace.openric.org/vocab/permission](https://workspace.openric.org/vocab/permission). Where a gap seemed to belong in RiC-O or OpenRiC rather than in Relaric, it was raised as an issue instead of kept quietly: on [openric/spec](https://github.com/openric/spec/issues) for the specification, and, through it, for RiC-O itself.
+Every vocabulary, with its scope notes, is in Relaric's repository under [resources/vocabularies](https://github.com/openric/relaric/tree/main/resources/vocabularies), and each resolves at its own address, such as [workspace.openric.org/vocab/permission](https://workspace.openric.org/vocab/permission). Where a gap seemed to belong in RiC-O or OpenRiC rather than in Relaric, it was raised as an issue instead of kept quietly: on [openric/spec](https://github.com/openric/spec/issues) for the specification, and, through it, for RiC-O itself.
 
-To question a decision or an assumption, open an issue on [openric/workspace](https://github.com/openric/workspace/issues), or use [Ask a question](/ask/).
+To question a decision or an assumption, open an issue on [openric/relaric](https://github.com/openric/relaric/issues), or use [Ask a question](/ask/).
