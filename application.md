@@ -1,36 +1,36 @@
 ---
 layout: default
-title: OpenRiC Workspace
-description: OpenRiC Workspace is an archival management application built on Records in Contexts, released as version 1.3.0 on 18 December 2026. What it does, what it will not be, and how it was checked.
+title: Relaric
+description: Relaric is an archival management application built on Records in Contexts, released as version 1.4.0 on 19 December 2026. What it does, what it will not be, and how it was checked.
 permalink: /application/
 kind: current
 ---
 
-# OpenRiC Workspace
+# Relaric
 
-<p class="callout"><strong>Status: version 1.3.0, released 18 December 2026.</strong> It runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Workspace 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
+<p class="callout"><strong>Status: version 1.4.0, released 19 December 2026.</strong> It runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. Relaric 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
 
-<p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what the Workspace keeps that RiC-O has no term for.</p>
+<p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what Relaric (formerly OpenRiC Workspace) keeps that RiC-O has no term for.</p>
 
 ## Archival management, built around context
 
-OpenRiC Workspace is an archival management application built on the International Council on Archives' Records in Contexts (RiC) standard.
+Relaric is an archival management application built on the International Council on Archives' Records in Contexts (RiC) standard.
 
-It is designed for archives setting up a new digital management environment. It will bring archival description, authority control, contextual relationships, digital objects and public discovery into one RiC-native workspace. For institutions using Heratio, a defined migration route will support moving compatible archival information into the standalone Workspace.
+It is designed for archives setting up a new digital management environment. It will bring archival description, authority control, contextual relationships, digital objects and public discovery into one RiC-native workspace. For institutions using Heratio, a defined migration route will support moving compatible archival information into Relaric.
 
 ## Three things called OpenRiC, kept apart
 
 | Name | What it is | Where it lives |
 |---|---|---|
 | **The OpenRiC specification** | An implementation-neutral contract for publishing and exchanging RiC data over HTTP. Anyone can implement it. | [Specification](/spec/), on this site |
-| **OpenRiC Workspace** | One application that implements that contract: an archival system for archives starting fresh. | This page; running at [workspace.openric.org](https://workspace.openric.org/); code at [openric/workspace](https://github.com/openric/workspace) |
+| **Relaric** | One application that implements that contract: an archival system for archives starting fresh. | This page; running at [demo.relaric.com](https://demo.relaric.com/discover); code at [openric/workspace](https://github.com/openric/workspace) |
 | **Developer tools** | The reference API, the browse demo, the viewer, the capture client and the conformance probe. Tools for implementers, not for day-to-day archival work. | [Developers](/for-developers.html) |
 
-When this site says "OpenRiC" on its own, it means the specification. The Workspace's own choices of database, sign-in or workflow will never become requirements of the specification.
+When this site says "OpenRiC" on its own, it means the specification. Relaric's own choices of database, sign-in or workflow will never become requirements of the specification.
 
 ## Where it stands
 
-Planning and development started on 17 March 2026, when the RiC work began in Heratio (its `ahg-ric` package, Heratio v0.20.0); the OpenRiC specification and reference service followed on 17 and 18 April 2026. The Workspace's own code began on 19 October 2026, when [ADR 0003](https://github.com/openric/workspace/blob/main/architecture/adr/0003-implementation-before-the-s-gate.md) moved it ahead of the Standard Acceptance Gate. By 11 November 2026, release v0.0.160, the Workspace had:
+Planning and development started on 17 March 2026, when the RiC work began in Heratio (its `ahg-ric` package, Heratio v0.20.0); the OpenRiC specification and reference service followed on 17 and 18 April 2026. Relaric's own code began on 19 October 2026, when [ADR 0003](https://github.com/openric/workspace/blob/main/architecture/adr/0003-implementation-before-the-s-gate.md) moved it ahead of the Standard Acceptance Gate. By 11 November 2026, release v0.0.160, Relaric had:
 
 - **The data model.** Units of description, authority records, repositories, places, activities, functions and rules are RiC entities with persistent IRIs. Every relation is held through assertions that record who said it and on what evidence, and a hash-chained, signed audit log covers it all. A unit keeps the one parent it is arranged under, and may also be in other record sets, each membership a `rico:Proxy` with its own IRI and place in that set's order ([ADR 0019](https://github.com/openric/workspace/blob/main/architecture/adr/0019-several-parents-functions-and-provenance.md)).
 - **Description and publication.** RiC-native forms, each field able to show, by a switch, the RiC-O term it is kept or exported as. The ISAD(G), ISAAR(CPF), ISDIAH, DACS, RAD, Dublin Core and MODS layouts remain, labelled as compatibility views. A review and publish workflow per value and language; an activity is not published without a date, nor a production without a result and a participant. An agent's ISAAR(CPF) control area is published as its authority record, a record in its own right, of the documentary form Authority record and resulting from the activity of describing the agent.
@@ -43,17 +43,17 @@ Planning and development started on 17 March 2026, when the RiC work began in He
 - **AI, as proposals only.** Everything goes through the AHG AI gateway and stays off until an institution switches it on. OCR, names found in text and matched to authority records, summaries, condition read from pictures, translation into 21 languages, search by meaning and subject suggestions from Annif all arrive as proposals for review. Every call leaves a signed receipt in a chained log, so a machine-made statement can be traced to the call that made it and the person who accepted it; the catalogue's assistant answers from published records only, and an institution keeps a register of the AI it uses ([ADR 0025](https://github.com/openric/workspace/blob/main/architecture/adr/0025-ai-assistance.md)).
 - **Hardening.** Every outside program under limits, accessibility checked against WCAG 2.2 AA on every release, a deploy that refuses a release unless all its checks passed on its exact commit and its tag is signed, experimental modules off until named, a capacity test at 100,000 units, an install from the git clone in one command or in Docker, and a backup whose restore proves itself by the audit chain, the object store and every file's digest, its drill passed on 9 November 2026 and again, on a separate installation, on 15 December 2026. Two outside assessments in November 2026 found it ready for demonstrations and pilot preparation, not yet for an institution's authoritative records.
 - **Research services.** Researcher registration and the reading room, reproductions, projects, funding and data management plans, DOIs at DataCite and ORCID sign-in, lectures and training.
-- **OpenRiC.** A public read API declaring the Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event profiles, each tested against the pinned schemas and SHACL shapes. Where the Workspace departs from a profile, it says so in its [conformance notes](https://github.com/openric/workspace/blob/main/conformance/README.md), with the issues it has raised on openric/spec.
+- **OpenRiC.** A public read API declaring the Core Discovery, Export-Only, Portability, Governance, Authority & Context, Graph Traversal, Digital Object Linkage and Provenance & Event profiles, each tested against the pinned schemas and SHACL shapes. Where Relaric departs from a profile, it says so in its [conformance notes](https://github.com/openric/workspace/blob/main/conformance/README.md), with the issues it has raised on openric/spec.
 
-The [demonstration](https://workspace.openric.org/sign-in) shows its account on its sign-in page, with full administrator rights, and is put back every second Sunday to a fixed baseline. Its catalogue is tested on real archival data. It holds 550 authority records, more than 1,200 places and three finding aids (937 units of description) from the Archives nationales de France's open data, [Les référentiels des Archives nationales de France, version 2.0](https://github.com/ArchivesNationalesFR/Referentiels), loaded through the Workspace's own importers and credited on the catalogue's home page.
+The [demonstration](https://demo.relaric.com/sign-in) shows its account on its sign-in page, with full administrator rights, and is put back every second Sunday to a fixed baseline. Its catalogue is tested on real archival data. It holds 550 authority records, more than 1,200 places and three finding aids (937 units of description) from the Archives nationales de France's open data, [Les référentiels des Archives nationales de France, version 2.0](https://github.com/ArchivesNationalesFR/Referentiels), loaded through Relaric's own importers and credited on the catalogue's home page.
 
-Version 1.0.0 was released on 15 December 2026, after a security pass over everything added since the adversarial tests of v0.0.179, which found and fixed three faults (v0.0.194); a full restore of the demonstration's backup onto a separate, fresh installation, verified in 95 seconds; the capacity test at 100,000 units again, with no request failing at 25 users at once; and the conformance probe, passed on all eight declared profiles (v0.0.195). Next come an installation by someone other than its developers, the acceptance walkthrough with archivists, an independent security review and a review with a screen reader ([V1.0 plan](https://github.com/openric/workspace/blob/main/docs/plans/2026-12-15-v1.0.md)). The Workspace is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
+Version 1.0.0 was released on 15 December 2026, after a security pass over everything added since the adversarial tests of v0.0.179, which found and fixed three faults (v0.0.194); a full restore of the demonstration's backup onto a separate, fresh installation, verified in 95 seconds; the capacity test at 100,000 units again, with no request failing at 25 users at once; and the conformance probe, passed on all eight declared profiles (v0.0.195). Next come an installation by someone other than its developers, the acceptance walkthrough with archivists, an independent security review and a review with a screen reader ([V1.0 plan](https://github.com/openric/workspace/blob/main/docs/plans/2026-12-15-v1.0.md)). Relaric is from the same organisation as the specification, so it does not count as the independent implementation the specification still needs ([known issue K-6](/spec/known-issues.html)).
 
 ## What it covers
 
 Archival work: accessioning and appraisal, arrangement and description, authority control, contextual relationships between records, people, activities, places and rules, ingest of digital objects, rights and access, publication, public discovery, and export in standard formats.
 
-Preservation is an integration with a preservation system such as Archivematica, beside the Workspace's own OCFL storage and PREMIS events. Uploading a file and recording its checksum is not described as preservation.
+Preservation is an integration with a preservation system such as Archivematica, beside Relaric's own OCFL storage and PREMIS events. Uploading a file and recording its checksum is not described as preservation.
 
 It is for archives only, and will stay so. It is not a museum, library or gallery management system, nor a general digital asset manager; Heratio serves those needs.
 
@@ -61,16 +61,16 @@ How its use of AI stands against the AI4LAM principles for responsible AI is set
 
 ## How it relates to Heratio
 
-Heratio is an integrated platform for galleries, libraries, archives and museums, with RiC already built into it. OpenRiC Workspace is a separate, focused application for archives that do not need the rest of that. They differ in scope and purpose, not in which one does more. Where the Workspace reuses Heratio's code, it is the same author's work under the same licence, and the two never depend on each other at run time.
+Heratio is an integrated platform for galleries, libraries, archives and museums, with RiC already built into it. Relaric is a separate, focused application for archives that do not need the rest of that. They differ in scope and purpose, not in which one does more. Where Relaric reuses Heratio's code, it is the same author's work under the same licence, and the two never depend on each other at run time.
 
-The Workspace will run without Heratio. It will not share Heratio's database or depend on its services. An archive moving from Heratio will export its data and import it into the Workspace, with a report that accounts for every record, relationship and access restriction, including anything that has no place in an archives-only system.
+Relaric will run without Heratio. It will not share Heratio's database or depend on its services. An archive moving from Heratio will export its data and import it into Relaric, with a report that accounts for every record, relationship and access restriction, including anything that has no place in an archives-only system.
 
 ## What it will be judged by
 
 Its acceptance has one test, still to be run with archivists. An archivist signs in, describes and arranges a collection, links the people and activities behind it, attaches a digital object, sends the description for review, publishes the approved version, finds it in both the catalogue and the relationship graph, exports it, and reads back who changed what and why. They do all of that without touching an API. The same test then runs again on data migrated from Heratio.
 
-One more principle runs through all of it. The Workspace shows what it knows, what it infers and what it cannot establish. Every statement is kept as an assertion with its origin, so one made by a person, one transformed from another source and one suggested by software stay distinct, and a machine suggestion does not become an archival fact until someone has reviewed it.
+One more principle runs through all of it. Relaric shows what it knows, what it infers and what it cannot establish. Every statement is kept as an assertion with its origin, so one made by a person, one transformed from another source and one suggested by software stay distinct, and a machine suggestion does not become an archival fact until someone has reviewed it.
 
 ## Follow the work
 
-The [decisions and assumptions]({{ '/application/decisions/' | relative_url }}) behind the Workspace, and what it keeps that RiC-O has no term for, are listed on their own page; its [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) and [architecture decisions](https://github.com/openric/workspace/tree/main/architecture/adr) are in its repository. The [current status](/status/) page tracks the specification it implements, and the [known-issues log](/spec/known-issues.html) what still stands in the way. The project's code is in its [GitHub repositories](https://github.com/openric). Questions are welcome through [Ask a question](/ask/).
+The [decisions and assumptions]({{ '/application/decisions/' | relative_url }}) behind Relaric, and what it keeps that RiC-O has no term for, are listed on their own page; its [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) and [architecture decisions](https://github.com/openric/workspace/tree/main/architecture/adr) are in its repository. The [current status](/status/) page tracks the specification it implements, and the [known-issues log](/spec/known-issues.html) what still stands in the way. The project's code is in its [GitHub repositories](https://github.com/openric). Questions are welcome through [Ask a question](/ask/).

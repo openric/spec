@@ -9,11 +9,11 @@ kind: current
 
 Linked data rests on one promise: an address, once published, keeps meaning the same thing. Every citation in a thesis, every link from another archive and every harvested copy depends on it. RiC does not keep that promise for you. The institution that publishes the address does, and it has to go on keeping it after the software, the server and possibly the staff have changed.
 
-This guide sets out what the OpenRiC Workspace does to help, as of 18 December 2026 (Workspace 1.2.3), and what stays the institution's job.
+This guide sets out what Relaric (formerly OpenRiC Workspace) does to help, as of 18 December 2026 (Relaric 1.2.3), and what stays the institution's job.
 
 ## Who owns an identifier
 
-**The institution owns its identifiers, not OpenRiC and not the software.** In the Workspace each institution has its own base IRI, set when the institution is created, and every entity it describes gets an IRI under that base:
+**The institution owns its identifiers, not OpenRiC and not the software.** In Relaric each institution has its own base IRI, set when the institution is created, and every entity it describes gets an IRI under that base:
 
 `{base IRI}/{kind}/{UUID}`, for example `https://archives.example.org/records/01a1f4da-cba3-739d-b65c-eced7038ee1a`
 
@@ -21,7 +21,7 @@ The UUID is minted once and has no meaning, so nothing needs to change when a ti
 
 Choose the base IRI as carefully as a domain name, because it is one. A host name tied to a product, a vendor or a project will outlive its welcome. A name the institution controls for the long term, or a redirect service such as [w3id.org](https://w3id.org/), is safer. OpenRiC is moving its own data identifiers to `https://w3id.org/openric/` for the same reason; everything already published under `ric.openric.org` will keep resolving.
 
-## What the Workspace guarantees
+## What Relaric guarantees
 
 - **An IRI cannot be changed.** The database refuses any update to an entity's IRI.
 - **An IRI resolves.** For a unit of description, an authority record or a repository, a browser is sent to its public page and a client asking for JSON-LD gets its RiC-O, both by a 303 redirect. Other kinds of entity resolve to their page for signed-in staff.
@@ -32,13 +32,13 @@ Choose the base IRI as carefully as a domain name, because it is one. A host nam
 
 **Write a short identifier policy.** It need not be long. It should name who is responsible for the base IRI and its domain, how long the institution commits to keeping addresses resolving, and what happens to the addresses if the institution closes or merges with another. A national archive, a university or a municipality can each answer that; a project grant cannot.
 
-**Plan a move before you need one.** If you leave the Workspace for another system, or move it to a new host, the addresses must still resolve. That means either keeping the base IRI's host name and pointing it at the new system, or putting permanent redirects in place from every old address to the new one. Keep a list of every IRI you have published, so you can check afterwards that each one still answers.
+**Plan a move before you need one.** If you leave Relaric for another system, or move it to a new host, the addresses must still resolve. That means either keeping the base IRI's host name and pointing it at the new system, or putting permanent redirects in place from every old address to the new one. Keep a list of every IRI you have published, so you can check afterwards that each one still answers.
 
 **Keep the domain registered.** Most broken archival links are expired domains, not deleted records.
 
 ## Local records and outside registers
 
-An institution's authority record for a person is its own description. Other registers describe the same person: ISNI and ORCID for people, ROR for research organisations, ISIL for repositories, gazetteers for places, and, increasingly, Wikidata. The Workspace lets you record these on an entity as typed identifiers: local, ISIL, previous identifier, barcode, gazetteer identifier, DOI, ORCID iD, ISNI, ROR ID and other.
+An institution's authority record for a person is its own description. Other registers describe the same person: ISNI and ORCID for people, ROR for research organisations, ISIL for repositories, gazetteers for places, and, increasingly, Wikidata. Relaric lets you record these on an entity as typed identifiers: local, ISIL, previous identifier, barcode, gazetteer identifier, DOI, ORCID iD, ISNI, ROR ID and other.
 
 Where they go on export today:
 
