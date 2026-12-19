@@ -8,7 +8,7 @@ kind: current
 
 # Relaric features
 
-<p class="callout"><strong>Version 1.4.0, released 19 December 2026.</strong> This page lists what Relaric (formerly OpenRiC Workspace) does, up to version 1.4.0, which runs at <a href="https://workspace.openric.org/discover">workspace.openric.org</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.4.0, released 19 December 2026.</strong> This page lists what Relaric (formerly OpenRiC Workspace) does, up to version 1.4.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/workspace/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of Relaric copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
