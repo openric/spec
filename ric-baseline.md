@@ -41,7 +41,7 @@ OpenRiC itself is at **v{{ site.data.version.version }}** ({{ site.data.version.
 
 RiC-CM says what an archive describes: the entities, their attributes and how they relate. It does not say how a system must store them. RiC-O is the ICA's RDF/OWL ontology for RiC-CM, and it adds classes and properties of its own. It is one technical implementation of RiC-CM, not a rule that every archival system must keep its data in RDF or run a triplestore. Kuboyama's textbook says the same: other implementations are possible (*Records in Contexts: An Introduction*, section 1.2.3), and RiC-CM itself does not prescribe a management system, a public access system or an exchange standard (section 1.2.2).
 
-Relaric (formerly OpenRiC Workspace) shows the difference. It keeps its records in PostgreSQL tables designed around RiC-CM's entities and relations, and it publishes them as RiC-O 1.1. Neither half proves the other. Whether a relational design is faithful to RiC-CM depends on what its data means and on the modelling decisions behind it, not on the names of its tables. Valid RDF syntax does not prove that the archival meaning is right either.
+RelaRiC (formerly OpenRiC Workspace) shows the difference. It keeps its records in PostgreSQL tables designed around RiC-CM's entities and relations, and it publishes them as RiC-O 1.1. Neither half proves the other. Whether a relational design is faithful to RiC-CM depends on what its data means and on the modelling decisions behind it, not on the names of its tables. Valid RDF syntax does not prove that the archival meaning is right either.
 
 So OpenRiC keeps three claims apart, and each needs its own evidence:
 

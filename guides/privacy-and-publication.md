@@ -1,7 +1,7 @@
 ---
 layout: default
 title: OpenRiC - What is published, and what a graph can give away
-description: Where Relaric draws the line between the private catalogue and the public graph, which disclosure paths are covered by tests and which are not, and what an institution should check before it publishes personal information as linked data.
+description: Where RelaRiC draws the line between the private catalogue and the public graph, which disclosure paths are covered by tests and which are not, and what an institution should check before it publishes personal information as linked data.
 kind: current
 ---
 
@@ -9,15 +9,15 @@ kind: current
 
 Closing a file has always been simple: the file stays in the strongroom and its description says it is closed. A graph makes it harder. A closed personnel file may be hidden, but if the published record of a disciplinary hearing links to the person, and the person's authority record lists their posts, a reader can assemble what the file would have told them without opening it. Linked data is built to make connections easy, and that includes the ones you did not mean to publish.
 
-This guide says where Relaric (formerly OpenRiC Workspace) draws the line, which ways round it are covered by tests, and which are not. It was checked against Relaric code and test suite on 7 December 2026 (v0.0.182). It is not legal advice; an institution's obligations under POPIA, PAIA, GDPR or its own archival law are its own to assess.
+This guide says where RelaRiC (formerly OpenRiC Workspace) draws the line, which ways round it are covered by tests, and which are not. It was checked against RelaRiC code and test suite on 7 December 2026 (v0.0.182). It is not legal advice; an institution's obligations under POPIA, PAIA, GDPR or its own archival law are its own to assess.
 
 ## Two catalogues, not one
 
-Relaric keeps one store but answers two audiences.
+RelaRiC keeps one store but answers two audiences.
 
 **Staff** see what their role allows, including drafts, closed records, embargoed files and the notes nobody else sees.
 
-**The public** sees only what is published. Everything that leaves Relaric for the public goes through one gate: the public catalogue, the RiC-O API, OAI-PMH, IIIF, the SPARQL endpoint, the dataset dump, the changelog and the search. A value reaches the public only if:
+**The public** sees only what is published. Everything that leaves RelaRiC for the public goes through one gate: the public catalogue, the RiC-O API, OAI-PMH, IIIF, the SPARQL endpoint, the dataset dump, the changelog and the search. A value reaches the public only if:
 
 - the entity is published and not deleted;
 - no embargo covers it, or an exception opens it;
@@ -31,7 +31,7 @@ Files follow the same line. The public can receive a published record's access c
 
 ## What the gate does to links
 
-A relation is only as public as both of its ends. When Relaric writes a published entity, it leaves out:
+A relation is only as public as both of its ends. When RelaRiC writes a published entity, it leaves out:
 
 - a relation to an entity the public may not read: the closed file is not named, and neither is its IRI;
 - a relation nobody has accepted yet;
@@ -68,7 +68,7 @@ We have not shown that every indirect path is closed. In particular:
 - **Counts.** A published fonds may reveal how many units it holds, or a facet how many records carry a term, in a way that betrays closed material. Some list totals are tested to exclude unpublished units; counts in general are not.
 - **What the text says.** A published description can name a person whose own authority record is closed. The privacy scanner finds personal information by pattern, such as a South African identity number, and can hold files until they are scanned, but it does not understand prose, and it cannot know that a named person is someone whose details must stay closed.
 - **Combination.** Several published facts, each harmless, can together identify someone: a rare post, a small place, a date. No test can rule this out; it needs a person's judgement about the collection.
-- **Copies elsewhere.** Anything harvested before it was closed stays in the harvester's copy. Withdrawing it from Relaric does not withdraw it from the world.
+- **Copies elsewhere.** Anything harvested before it was closed stays in the harvester's copy. Withdrawing it from RelaRiC does not withdraw it from the world.
 
 The adversarial tests in the table are a first set, written at the request of an outside audit on 8 November 2026; they are not a substitute for an independent security test. Until there is one, the claim is the one above: the paths in the table are tested, and the paths in this list are not.
 

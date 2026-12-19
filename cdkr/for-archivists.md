@@ -8,7 +8,7 @@ kind: proposal
 
 # CDKR for archivists
 
-This page explains CDKR in the terms of arrangement and description. You do not need to know RDF to read it. CDKR is a research proposal, and this page describes what it intends. A first, partial version can be tried in [Relaric](https://workspace.openric.org/discover/lenses) (formerly OpenRiC Workspace): it shows a lens as a graph, a table, a timeline, a map or an inventory, and can be limited to a period or a place. A result can be frozen and cited, and an imported finding aid can be kept as a record of its own. A [two-minute video](/cdkr/) shows it.
+This page explains CDKR in the terms of arrangement and description. You do not need to know RDF to read it. CDKR is a research proposal, and this page describes what it intends. A first, partial version can be tried in [RelaRiC](https://workspace.openric.org/discover/lenses) (formerly OpenRiC Workspace): it shows a lens as a graph, a table, a timeline, a map or an inventory, and can be limited to a period or a place. A result can be frozen and cited, and an imported finding aid can be kept as a record of its own. A [two-minute video](/cdkr/) shows it.
 
 ## The problem, from the reading room
 

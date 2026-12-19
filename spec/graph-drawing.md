@@ -9,7 +9,7 @@ title: Drawing a RiC graph - shapes, colours, lines and icons
 
 **The aim: one universal set of graph shapes and icons for RiC.** OpenRiC proposes these shapes, colours, line styles and icons as a common visual language for every graph of Records in Contexts, whoever builds the software: archives, vendors and researchers alike. A person should be a hexagon and a repository an octagon in every RiC graph, as a road sign means the same thing in every town. We invite every RiC implementer to adopt it and to [tell us](/review/) where it does not fit their records.
 
-This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. [Relaric](https://workspace.openric.org) (formerly OpenRiC Workspace) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
+This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. [RelaRiC](https://workspace.openric.org) (formerly OpenRiC Workspace) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
 
 ## 1. Rules
 
@@ -23,7 +23,7 @@ This page is a drawing convention, not a conformance requirement. A server is co
 
 ## 2. Shapes and colours
 
-Colours are given for a dark ground (Relaric draws on `#0f2328`, Heratio on `#1a1a2e`) with white labels.
+Colours are given for a dark ground (RelaRiC draws on `#0f2328`, Heratio on `#1a1a2e`) with white labels.
 
 | RiC-O class | Shape | Colour | Icon (Phosphor, Fill weight) |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Icons help most where one class covers things a reader wants told apart, for ins
 ## 6. Where it is implemented
 
 - [@openric/viewer](https://github.com/openric/viewer) 0.6.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links, and the 3D solids (`shapeGeometry`). A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
-- [Relaric](https://workspace.openric.org) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
+- [RelaRiC](https://workspace.openric.org) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
 - Heratio: the RiC explorer and the record page's graph panel, apart from the holder's octagon.
 
 Changes to this convention are proposed like any other change to the specification, through [Review OpenRiC](/review/).

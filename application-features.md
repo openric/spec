@@ -1,16 +1,16 @@
 ---
 layout: default
-title: Relaric features
-description: What Relaric does today, area by area, as released up to version 1.4.0.
+title: RelaRiC features
+description: What RelaRiC does today, area by area, as released up to version 1.4.0.
 permalink: /application/features/
 kind: current
 ---
 
-# Relaric features
+# RelaRiC features
 
-<p class="callout"><strong>Version 1.4.0, released 19 December 2026.</strong> This page lists what Relaric (formerly OpenRiC Workspace) does, up to version 1.4.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.4.0, released 19 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.4.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
-Much of Relaric copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
+Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
 ## The data model
 
@@ -31,10 +31,10 @@ Much of Relaric copies what Heratio and AtoM-based systems already do, field for
 - Published records exported to Europeana in EDM, and loans between member institutions with their figures.
 - Federation governed by trust levels, peers discovered by their protocol, vocabularies synchronised with peers, a public network directory and requests to join.
 - OAI-PMH harvest of other repositories into draft descriptions, a union catalogue of member institutions, and DSpace and Alma searched beside other peers.
-- Federated search of other catalogues (other institutions here, other Relaric installations, Heratio), each answer signed and verified, sharing only what is published.
+- Federated search of other catalogues (other institutions here, other RelaRiC installations, Heratio), each answer signed and verified, sharing only what is published.
 - OAIS information packages (SIP, AIP, DIP) as BagIt bags, SWORD deposit for Archivematica's DIP upload, and Archivematica transfers followed to their AIP.
 - Masters normalised into preservation masters and access copies, migration plans with a second person's approval, the object store replicated on a schedule, and rights in PREMIS.
-- Files kept in an OCFL 1.1 storage root, one object per instantiation, readable by any OCFL tool without Relaric.
+- Files kept in an OCFL 1.1 storage root, one object per instantiation, readable by any OCFL tool without RelaRiC.
 - Fixity checked on a schedule, every check kept as a PREMIS event and every changed or missing file kept open until it is resolved; the installation's health as a page and as Prometheus metrics.
 - A hash-chained, signed audit log covers every change, and its chain can be verified; descriptions and authority records keep a version history that can be compared and restored.
 - Duplicate authority records and places can be merged; the merged IRI leads to the one kept, and a deleted entity answers that it is gone, with its successor.
@@ -91,7 +91,7 @@ Much of Relaric copies what Heratio and AtoM-based systems already do, field for
 - Vendors and the work sent to them: conservation, digitisation, binding and other services, with each record's condition before and after, insurance and valuation checked before records leave, and the documents filed.
 - Import and export of EAD 2002, EAD3 and AtoM's CSV, with dry runs and reconciliation; spreadsheets with their columns mapped and mappings kept, ZIPs with the files their rows name, grid entry, undo, and every import as a BagIt bag.
 - Watched folders, an FTP or SFTP drop among them, that take in tables, BagIt bags and scans with their sidecars, and a scan API for capture stations.
-- Labels for records and containers, with Code 128 and QR codes drawn by Relaric.
+- Labels for records and containers, with Code 128 and QR codes drawn by RelaRiC.
 - EAC-CPF and EAC-F, one file or a ZIP of files, each export saying what it leaves out.
 - Offline catalogues: everything published, a repository, a unit and what is inside it, or the clipboard, as a ZIP with a viewer that opens with no server.
 - Export to Dublin Core, MODS and METS.
@@ -140,4 +140,4 @@ Much of Relaric copies what Heratio and AtoM-based systems already do, field for
 
 ## What it does not do yet
 
-V0.1 has not been reached. Before it, Relaric still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/relaric/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.
+V0.1 has not been reached. Before it, RelaRiC still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/relaric/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.

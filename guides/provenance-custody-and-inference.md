@@ -1,7 +1,7 @@
 ---
 layout: default
 title: OpenRiC - Provenance, custody, and what was inferred
-description: How OpenRiC and Relaric keep apart who made records, who held them, what a person asserted and what a machine suggested, with the RiC-CM relations and RiC-O properties for each, and the gaps that remain.
+description: How OpenRiC and RelaRiC keep apart who made records, who held them, what a person asserted and what a machine suggested, with the RiC-CM relations and RiC-O properties for each, and the gaps that remain.
 kind: current
 ---
 
@@ -9,7 +9,7 @@ kind: current
 
 Two distinctions get mixed up in almost every migration we have seen. The first is **provenance against custody**: who created or brought together a body of records, as against who held, owned or managed it afterwards. The second is **assertion against inference**: a link a person stated, with a basis they can point to, as against one a machine suggested. Both pairs matter for the same reason. A researcher, a court or an access-to-information officer has to be able to tell, from the data alone, which is which.
 
-This guide sets out how RiC-CM separates them, how Relaric (formerly OpenRiC Workspace) records them, what reaches the public export, and where the current implementation falls short. Everything here was checked against Relaric code on 7 December 2026.
+This guide sets out how RiC-CM separates them, how RelaRiC (formerly OpenRiC Workspace) records them, what reaches the public export, and where the current implementation falls short. Everything here was checked against RelaRiC code on 7 December 2026.
 
 ## Provenance is not custody
 
@@ -35,9 +35,9 @@ The "or was" in the custody relations is doing real work. Provenance is fixed by
 
 The entity reference has the full text of each relation: [has provenance and the rest of the Agent relations](/learn/entities/#ric-e07).
 
-### How Relaric records it
+### How RelaRiC records it
 
-Creation, accumulation, holding, ownership and management are five separate relation types in Relaric. Each is exported with its own RiC-O class and property: a creation as `rico:CreationRelation` and `rico:hasCreator`, a holding as `rico:RecordResourceHoldingRelation` and `rico:isOrWasHolderOf` from the agent's side, and so on. A creation is never written as a holding.
+Creation, accumulation, holding, ownership and management are five separate relation types in RelaRiC. Each is exported with its own RiC-O class and property: a creation as `rico:CreationRelation` and `rico:hasCreator`, a holding as `rico:RecordResourceHoldingRelation` and `rico:isOrWasHolderOf` from the agent's side, and so on. A creation is never written as a holding.
 
 Custody history has a second home as well. Each unit of description can carry a **provenance chain** (the same feature Heratio calls provenance): an ordered list of steps, each a transfer of a given type (gift, sale, bequest, deposit, loan, confiscation, restitution and some forty others, from a vocabulary), with the owner and the start and end dates. When a description is made from an accession, its chain starts from the accession's donor and repository. In the export each step is a `rico:Activity`, linked from the unit by `rico:isOrWasAffectedBy`, with the owner as `rico:hasOrHadParticipant` and each end a `rico:Date` with its qualifier.
 
@@ -48,7 +48,7 @@ Two rules decide how much of that chain the public sees:
 
 The current repository is exported as `rico:hasOrHadHolder` on every unit.
 
-Despite the chain's name, it describes custody, not provenance in the RiC-CM sense. Relaric does not write `rico:hasOrganicProvenance`. It writes the creation and accumulation relations, which RiC-O treats as narrower forms of provenance.
+Despite the chain's name, it describes custody, not provenance in the RiC-CM sense. RelaRiC does not write `rico:hasOrganicProvenance`. It writes the creation and accumulation relations, which RiC-O treats as narrower forms of provenance.
 
 ### The reference service
 
@@ -56,7 +56,7 @@ The reference service at ric.openric.org keeps relations under short codes. Its 
 
 ## Assertion is not inference
 
-A relation in Relaric is not a bare fact. It has one or more **assertions**, and each assertion records:
+A relation in RelaRiC is not a bare fact. It has one or more **assertions**, and each assertion records:
 
 | Field | Values | What it means |
 |---|---|---|
@@ -66,7 +66,7 @@ A relation in Relaric is not a bare fact. It has one or more **assertions**, and
 | Asserted at, reviewed by, reviewed at | date-time, user | Who decided, and when |
 | Supersedes | another assertion | A change of mind is a new assertion, not an edit |
 
-: What each relation assertion records in Relaric
+: What each relation assertion records in RelaRiC
 
 From its current assertions a relation gets a **standing**:
 
@@ -87,7 +87,7 @@ The evidence itself goes in two places. **Source of information** is free text, 
 
 ### Reading the export
 
-If you harvest from a Relaric installation or another OpenRiC server:
+If you harvest from a RelaRiC installation or another OpenRiC server:
 
 - a relation without `prov:wasGeneratedBy` was asserted by a person or imported;
 - a relation with it came from a model, and a person has accepted it, or it would not have been published; `openricx:confidence` and `openricx:inferenceReceipt` give the model's score and the record of its call, where there is one;
@@ -99,11 +99,11 @@ If you harvest from a Relaric installation or another OpenRiC server:
 
 We would rather list these than have you find them.
 
-1. **A model that gives no confidence leaves its relation without the full set of markers.** A relation a model asserted carries, on its relation node, `openricx:assertionStatus "inferred"` and `openricx:confidence` with the model's score, `openricx:inferenceReceipt` with the id of the model's call in Relaric's log of inferences, and `openricx:humanConfirmed true` once a person has accepted it. The [profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) asks for the status and the score together, and some models give no score. For those Relaric writes only `prov:wasGeneratedBy`, which still keeps the guarantee in section 2. This is why Relaric does not yet declare the profile.
-2. **Relaric does not write `rico:hasOrganicProvenance`.** Creation and accumulation cover most cases. A consumer that queries only for organic provenance will find nothing.
+1. **A model that gives no confidence leaves its relation without the full set of markers.** A relation a model asserted carries, on its relation node, `openricx:assertionStatus "inferred"` and `openricx:confidence` with the model's score, `openricx:inferenceReceipt` with the id of the model's call in RelaRiC's log of inferences, and `openricx:humanConfirmed true` once a person has accepted it. The [profile](/spec/profiles/inferred-provenance.html#3-required-export-terms) asks for the status and the score together, and some models give no score. For those RelaRiC writes only `prov:wasGeneratedBy`, which still keeps the guarantee in section 2. This is why RelaRiC does not yet declare the profile.
+2. **RelaRiC does not write `rico:hasOrganicProvenance`.** Creation and accumulation cover most cases. A consumer that queries only for organic provenance will find nothing.
 3. **The reference service's `has_provenance` code sends the broader property**, as described above. This waits on a decision, because changing what an existing code sends changes data that clients already hold.
 
-A disputed, Possible or Probable relation is written on its relation node only, never as a plain direct property, and Relaric's RiC-O import reads it from there.
+A disputed, Possible or Probable relation is written on its relation node only, never as a plain direct property, and RelaRiC's RiC-O import reads it from there.
 
 ## Further reading
 
