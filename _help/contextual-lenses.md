@@ -2,20 +2,20 @@
 title: Contextual lenses (CDKR)
 category: The model
 order: 9
-summary: What a contextual lens is, how to try one in OpenRiC Workspace, how to read its result, and what it does not do yet. A research proposal, not part of the OpenRiC specification.
+summary: What a contextual lens is, how to try one in Relaric, how to read its result, and what it does not do yet. A research proposal, not part of the OpenRiC specification.
 ---
 
 A contextual lens is a saved question about how things are connected. Who led this society, under which rules, and what records did it leave? The lens keeps where to start, which relations to follow and how far, so the question can be asked again later, by you or by someone else.
 
-The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the OpenRiC specification**: no profile asks for it, and the reference API does not offer it. One application has built a first, partial version, [OpenRiC Workspace](/application/).
+The idea comes from [CDKR](/cdkr/), a research proposal. It is **not part of the OpenRiC specification**: no profile asks for it, and the reference API does not offer it. One application has built a first, partial version, [Relaric](/application/) (formerly OpenRiC Workspace).
 
 ## Try one
 
-1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in the Workspace. No account is needed. You also reach them from **Contextual lenses (CDKR)** on the catalogue's home page, or by searching for a word in a lens's title, such as "choral". The demonstration is put back every night, so the list can change or be empty.
+1. Open the [public lenses](https://workspace.openric.org/discover/lenses) in Relaric. No account is needed. You also reach them from **Contextual lenses (CDKR)** on the catalogue's home page, or by searching for a word in a lens's title, such as "choral". The demonstration is put back every night, so the list can change or be empty.
 2. Choose a lens. It shows its result as a graph, as a table that a screen reader can follow, as a timeline, as a map, or as an inventory of the records it selected, to read or print.
 3. In the table, read the last column. It says what each relation rests on: documented or inferred, accepted or disputed, with its source where one was recorded.
 
-A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Making one needs an account; a Workspace that has lenses switched on carries the full guide in its own Help Center.
+A [two-minute video](/cdkr/#a-lens-in-two-minutes) shows a lens being made. Making one needs an account; a Relaric installation that has lenses switched on carries the full guide in its own Help Center.
 
 ## Cite a result
 

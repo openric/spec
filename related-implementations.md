@@ -48,18 +48,18 @@ Garance demonstrates several patterns that OpenRiC adopts:
 
 ### Where OpenRiC stands beside Garance
 
-The two answer different questions. Garance shows what one national archive's authority data looks like when it is published as RiC-O at scale. OpenRiC is a specification any server can implement and test against, with an open reference service and an archival application, the [OpenRiC Workspace](https://github.com/openric/workspace), that produce such a graph from day-to-day description. As of 5 December 2026:
+The two answer different questions. Garance shows what one national archive's authority data looks like when it is published as RiC-O at scale. OpenRiC is a specification any server can implement and test against, with an open reference service and an archival application, [Relaric](https://github.com/openric/workspace) (formerly OpenRiC Workspace), that produce such a graph from day-to-day description. As of 5 December 2026:
 
 | | Garance | OpenRiC |
 |---|---|---|
 | What it is | A publication of one institution's reference data | A specification (v0.61.13), a reference service and an archival application |
-| Scale shown | 16.4 million statements; 18,400 agents, 54,100 places | About 35,000 statements on the reference service; a demonstration Workspace of about 1,000 records, tested to 100,000 units |
+| Scale shown | 16.4 million statements; 18,400 agents, 54,100 places | About 35,000 statements on the reference service; a Relaric demonstration of about 1,000 records, tested to 100,000 units |
 | Content | Authority records, places, vocabularies | Records and finding aids, authority records, repositories, places, functions, activities, instantiations, rules, vocabularies |
 | RiC-O | 1.1, with a small extension of the Archives nationales | 1.1, with the `openricx:` extension for what RiC-O does not yet cover |
 | Conformance | Its own data and display rules | Conformance profiles with JSON Schemas, SHACL shapes and a [probe](/conformance/) anyone can run against any server |
-| Description and publishing | Not its purpose: data is converted from the archive's own systems | The Workspace describes, relates with evidence, reviews, embargoes and publishes, for one institution or several |
+| Description and publishing | Not its purpose: data is converted from the archive's own systems | Relaric describes, relates with evidence, reviews, embargoes and publishes, for one institution or several |
 | Interfaces | Entity pages, SPARQL, downloads | Entity pages, a REST API, SPARQL, OAI-PMH, IIIF, GraphQL, RiC-O exports |
-| Visual query | Sparnatural announced | Sparnatural in the Workspace since November 2026 |
+| Visual query | Sparnatural announced | Sparnatural in Relaric since November 2026 |
 | Status | Experimental; maintenance not guaranteed | Pre-1.0; open source (AGPL), versioned releases |
 
 Garance is far ahead on the size and richness of real published data, and on alignment with external authorities; it comes from the team that leads RiC-O. OpenRiC is further on with what a server must do to be interoperable and with the system an archive uses to make the data. The two meet in the published graph: OpenRiC's shapes and probe should accept correct RiC-O such as Garance's, and Garance's identifiers can be linked from OpenRiC data, as below.
@@ -195,8 +195,8 @@ eArhiv is one of very few national archival systems built on RiC. Its metadata s
 | eArhiv pattern (from the articles) | OpenRiC |
 |---|---|
 | A holder of records is defined; the term creator is left out (article 1, note 41) | RiC-CM relates a record to any number of agents, each in its own role, rather than one creator per fonds (RiC-FAD) |
-| Transfers kept in their own acquisitions interface, with the transferor chosen from the authority database | The OpenRiC Workspace models an accession as a `rico:Activity`, with the donor an agent taking part in it |
-| A published entry changed after publishing becomes "changed after publication" | The Workspace returns a published value that changes to draft until it is published again |
+| Transfers kept in their own acquisitions interface, with the transferor chosen from the authority database | Relaric models an accession as a `rico:Activity`, with the donor an agent taking part in it |
+| A published entry changed after publishing becomes "changed after publication" | Relaric returns a published value that changes to draft until it is published again |
 | National description rules (HDA's own instructions), since RiC gives no rules for descriptive content | The [mapping](spec/mapping.html) records which ISAD(G), ISAAR(CPF), ISDF and ISDIAH elements each RiC-O term carries |
 
 eArhiv is also a **second-implementation candidate**: an interoperability test, in which eArhiv loads an OpenRiC export without hand edits, was discussed on the RiC users list in October 2026. Nothing has been agreed or run.

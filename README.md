@@ -21,7 +21,7 @@ Earlier, v0.37.0 (2026-04-25). RiC-O 1.1 namespace remediation complete (all 5 p
 | Repository | Role | Licence |
 |---|---|---|
 | **[openric/spec](https://github.com/openric/spec)** (you are here) | The specification, schemas, shapes, fixtures, conformance probe, API explorer | CC-BY 4.0 (spec) / AGPL-3.0 (tools) |
-| **[openric/workspace](https://github.com/openric/workspace)** | OpenRiC Workspace, an archival management application on RiC that implements the profiles; demonstration at [workspace.openric.org](https://workspace.openric.org). In development | AGPL-3.0 |
+| **[openric/workspace](https://github.com/openric/workspace)** | Relaric (formerly OpenRiC Workspace), an archival management application on RiC that implements the profiles; demonstration at [workspace.openric.org](https://workspace.openric.org). In development | AGPL-3.0 |
 | **[openric/service](https://github.com/openric/service)** | Reference implementation, a Laravel service. Carries its own version line (currently v0.17.27), deliberately independent of the spec version; see the [drift log](https://openric.org/drift-log.html) for where it lags | AGPL-3.0 |
 | **[openric/viewer](https://github.com/openric/viewer)** | `@openric/viewer` on npm: a 2D and 3D graph rendering library | AGPL-3.0 |
 | **[openric/capture](https://github.com/openric/capture)** | Pure-browser data-entry client; talks to any conformant server | AGPL-3.0 |

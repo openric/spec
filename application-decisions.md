@@ -1,18 +1,18 @@
 ---
 layout: default
-title: Workspace decisions and assumptions
-description: The development decisions behind OpenRiC Workspace, who took them and when, and the assumptions made while building it that are still open to review.
+title: Relaric decisions and assumptions
+description: The development decisions behind Relaric, who took them and when, and the assumptions made while building it that are still open to review.
 permalink: /application/decisions/
 kind: current
 ---
 
-# Workspace decisions and assumptions
+# Relaric decisions and assumptions
 
-OpenRiC Workspace is built in the open, and so are the choices behind it. This page lists them in two kinds. A **decision** was taken by Dr Johan Pieterse, who leads the project, and is recorded with its date. An **assumption** is a choice made while building, recorded where it was made, and still open to review: it holds until someone decides otherwise.
+Relaric (formerly OpenRiC Workspace) is built in the open, and so are the choices behind it. This page lists them in two kinds. A **decision** was taken by Dr Johan Pieterse, who leads the project, and is recorded with its date. An **assumption** is a choice made while building, recorded where it was made, and still open to review: it holds until someone decides otherwise.
 
-Each decision of design is written up in full as an architecture decision record (ADR) in the Workspace's repository; the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) records the order of work. This page is the summary. Where the two differ, the repository is right and this page is out of date.
+Each decision of design is written up in full as an architecture decision record (ADR) in Relaric's repository; the [roadmap](https://github.com/openric/workspace/blob/main/ROADMAP.md) records the order of work. This page is the summary. Where the two differ, the repository is right and this page is out of date.
 
-None of this binds the specification. The Workspace's choices of database, sign-in or workflow never become requirements of OpenRiC; where building the Workspace showed a gap in the specification, it was raised as an issue on [openric/spec](https://github.com/openric/spec/issues) instead.
+None of this binds the specification. Relaric's choices of database, sign-in or workflow never become requirements of OpenRiC; where building Relaric showed a gap in the specification, it was raised as an issue on [openric/spec](https://github.com/openric/spec/issues) instead.
 
 ## Architecture decisions
 
@@ -45,7 +45,7 @@ None of this binds the specification. The Workspace's choices of database, sign-
 | [0025](https://github.com/openric/workspace/blob/main/architecture/adr/0025-ai-assistance.md) | 5 Nov 2026 | AI assistance, through the gateway and only as proposals |
 | [0026](https://github.com/openric/workspace/blob/main/architecture/adr/0026-contextual-lenses.md) | 14 Dec 2026 | Contextual lenses, application objects that write nothing to the catalogue |
 
-: Architecture decision records of OpenRiC Workspace
+: Architecture decision records of Relaric
 
 ## Decisions on scope and order
 
@@ -155,8 +155,12 @@ None of this binds the specification. The Workspace's choices of database, sign-
 | 18 Dec 2026 | Hardening, versions 1.2.1 and 1.2.2. In 3D each kind of entity is drawn as a solid of its shape, after Heratio's RiC explorer, and in 2D each carries an icon of its kind from Phosphor's Fill set (MIT licence), chosen from six open sets. The shapes, colours, lines and icons are proposed as one universal convention for RiC graphs in [Drawing a RiC graph](/spec/graph-drawing.html). The freeze was lifted for the solids and the icons. Decided by Dr Johan Pieterse. |
 | 18 Dec 2026 | Hardening, versions 1.2.3 and 1.2.4. A published description's staff page leads to its relationship graph; the graph's script files carry their date in their address, so a browser takes a new viewer as soon as a release brings one; and the public SPARQL endpoint and Explore the graph sign in to the graph store, as the store has required since 16 December. A check from outside the host now asks the public SPARQL endpoint a question twice a day. |
 | 18 Dec 2026 | Version 1.3.0, released with the feature freeze lifted for it. A community's consent to a record is recorded with the record, after Heratio's ICIP consent: the community as an authority record, whether consent is granted, refused or withdrawn, and when it ends. The consent recorded last decides; from the day after it ends, or at once when it is refused or withdrawn, the record is withheld by an embargo with its own reason, so the withholding is the one the Workspace already enforces everywhere rather than a second check. Staff are warned 90 days before a consent ends. An institution's own fields and form templates can be exported and imported as JSON; an import never overwrites what is there, and a template's assignments stay behind because they name another installation's records. |
+| 18 Dec 2026 | Conformance, version 1.3.1. The forms the specification removed in v0.63.0 are no longer sent, and the RiC-O import reads a repository's access conditions from the access rule it is regulated by. | OpenRiC specification v0.63.0 |
+| 19 Dec 2026 | Version 1.3.2. An installation can name its own website: its front page then sends a visitor who is not signed in there, and the catalogue stays where it was. | Dr Johan Pieterse's decision, 19 December 2026 |
+| 19 Dec 2026 | Defect, version 1.3.3. EAD 2002 and EAD3 exports stay valid when a linked term has no published name, and every authority record or activity exports as EAC however many there are: more than 100 are written by a background job, checked with 10,000 authority records. | Found while making test files for another RiC tool |
+| 19 Dec 2026 | Version 1.4.0. The application, OpenRiC Workspace until now, is called Relaric, from relation and RiC. OpenRiC stays the name of the specification. Published identifiers, the demonstration's address and stored history keep the earlier name. Entries above this one call it the Workspace, as it was then. | Dr Johan Pieterse's decision, 19 December 2026 |
 
-: Decisions on the Workspace's scope and the order of its work
+: Decisions on Relaric's scope and the order of its work
 
 ## Assumptions open to review
 
@@ -202,13 +206,13 @@ These were chosen while building, because a choice had to be made and nobody had
 | 9 Nov 2026 | The Docker install carries no virus scanner: uploads are kept as not scanned until ClamAV is run beside it; `bin/install` on a server installs it. | `docker/README.md` |
 | 3 Nov 2026 | The public catalogue will offer Sparnatural, as FranceArchives does, over a read-only SPARQL store of published RiC-O, configured from the Workspace's own SHACL shapes (phase 16). | Roadmap |
 
-: Assumptions made while building the Workspace, open to review
+: Assumptions made while building Relaric, open to review
 
-## What the Workspace keeps that RiC-O has no term for
+## What Relaric keeps that RiC-O has no term for
 
-RiC-O describes records and their contexts. An archive also runs an office: it takes in accessions, signs agreements with donors, keeps a reading room, routes work, registers how it processes personal information. The Workspace does that work as Heratio and AtoM do it, so it keeps values that RiC-O has no term for. It says so rather than hide it: each such value is a term of one of the Workspace's own vocabularies, and the term's scope note begins "Not a RiC-O term" and says where it is kept and why. Every data form shows, field by field, the RiC-O term a value is kept or exported as, or that there is none (ADR 0006, option C).
+RiC-O describes records and their contexts. An archive also runs an office: it takes in accessions, signs agreements with donors, keeps a reading room, routes work, registers how it processes personal information. Relaric does that work as Heratio and AtoM do it, so it keeps values that RiC-O has no term for. It says so rather than hide it: each such value is a term of one of Relaric's own vocabularies, and the term's scope note begins "Not a RiC-O term" and says where it is kept and why. Every data form shows, field by field, the RiC-O term a value is kept or exported as, or that there is none (ADR 0006, option C).
 
-As of v0.0.160, 1,833 terms in 355 of the Workspace's 417 vocabularies are of this kind:
+As of v0.0.160, 1,833 terms in 355 of Relaric's 417 vocabularies are of this kind:
 
 | Area | Vocabularies | Terms | Why it is there |
 |---|---|---|---|
@@ -250,8 +254,8 @@ As of v0.0.160, 1,833 terms in 355 of the Workspace's 417 vocabularies are of th
 | Display layouts | 1 | 5 | Which compatibility view shows a description; not exported (ADR 0019) |
 | Reports | 1 | 5 | The institution's reports, as Heratio's `ahg-reports` keeps them |
 
-: Terms the Workspace keeps that RiC-O has no term for, by area
+: Terms Relaric keeps that RiC-O has no term for, by area
 
-Every vocabulary, with its scope notes, is in the Workspace's repository under [resources/vocabularies](https://github.com/openric/workspace/tree/main/resources/vocabularies), and each resolves at its own address, such as [workspace.openric.org/vocab/permission](https://workspace.openric.org/vocab/permission). Where a gap seemed to belong in RiC-O or OpenRiC rather than in the Workspace, it was raised as an issue instead of kept quietly: on [openric/spec](https://github.com/openric/spec/issues) for the specification, and, through it, for RiC-O itself.
+Every vocabulary, with its scope notes, is in Relaric's repository under [resources/vocabularies](https://github.com/openric/workspace/tree/main/resources/vocabularies), and each resolves at its own address, such as [workspace.openric.org/vocab/permission](https://workspace.openric.org/vocab/permission). Where a gap seemed to belong in RiC-O or OpenRiC rather than in Relaric, it was raised as an issue instead of kept quietly: on [openric/spec](https://github.com/openric/spec/issues) for the specification, and, through it, for RiC-O itself.
 
 To question a decision or an assumption, open an issue on [openric/workspace](https://github.com/openric/workspace/issues), or use [Ask a question](/ask/).
