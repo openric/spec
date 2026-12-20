@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RelaRiC
-description: RelaRiC is an archival management application built on Records in Contexts, released as version 1.4.0 on 19 December 2026. What it does, what it will not be, and how it was checked.
+description: RelaRiC is an archival management application built on Records in Contexts, released as version 1.4.1 on 20 December 2026. What it does, what it will not be, and how it was checked.
 permalink: /application/
 kind: current
 ---
 
 # RelaRiC
 
-<p class="callout"><strong>Status: version 1.4.0, released 19 December 2026.</strong> It runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. RelaRiC 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
+<p class="callout"><strong>Status: version 1.4.1, released 20 December 2026.</strong> It runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>, a demonstration whose public catalogue anyone can browse without signing in and which is put back every second Sunday, so it takes no real records; an archive installs its own copy. The code is public. The migration route from Heratio is planned, not operational. RelaRiC 1.0.0 is not version 1.0 of the OpenRiC specification, which has a gate of its own.</p>
 
 <p><a href="{{ '/application/features/' | relative_url }}">Features</a>: what it does today, area by area. <a href="{{ '/application/decisions/' | relative_url }}">Decisions and assumptions</a>: what was decided, when and by whom, what is assumed until someone decides, and what RelaRiC (formerly OpenRiC Workspace) keeps that RiC-O has no term for.</p>
 
