@@ -1,15 +1,15 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-19T09:34:01Z",
+  "run_at": "2026-12-20T09:41:22Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.openric.org/api/ric/v1",
-  "probe_revision": "ad2ade8",
+  "probe_revision": "9f385aa",
   "read_only": true,
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:25:30Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:32:56Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "authority-context"
@@ -123,8 +123,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:24:14Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:31:40Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "core-discovery"
@@ -328,8 +328,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:30:00Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:37:23Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "digital-object-linkage"
@@ -428,8 +428,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:32:33Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:39:54Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "export-only"
@@ -583,8 +583,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:28:47Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:36:10Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "graph-traversal"
@@ -688,8 +688,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:27:24Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:34:49Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "provenance-event"
@@ -808,8 +808,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:31:08Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:38:31Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "round-trip-editing"
@@ -893,8 +893,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-19T09:34:01Z",
-      "probe_revision": "ad2ade8",
+      "run_at": "2026-12-20T09:41:22Z",
+      "probe_revision": "9f385aa",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "sparql-access"
