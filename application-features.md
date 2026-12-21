@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RelaRiC features
-description: What RelaRiC does today, area by area, as released up to version 1.7.0.
+description: What RelaRiC does today, area by area, as released up to version 1.8.0.
 permalink: /application/features/
 kind: current
 ---
 
 # RelaRiC features
 
-<p class="callout"><strong>Version 1.7.0, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.7.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.8.0, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.8.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -48,7 +48,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 - The institution's own fields on its entities, and form templates that show only the fields a kind of work needs, exported and imported as JSON between installations.
 - Duplicate descriptions found by rules, compared and merged.
 - A dashboard of the work waiting as staff home, status badges and a summary at the top of each record, and a footer and catalogue colour each institution sets on the web.
-- An interface in English and Afrikaans, with French, Dutch, German, Portuguese, Spanish and the languages of Southern Africa in part, taken from PSIS's and Heratio's translations; an institution chooses in its settings which languages it offers, and each user keeps their own.
+- An interface in full in English, Afrikaans, Dutch, French, German, Portuguese and Spanish, with other languages of Southern Africa in part. Dutch, French, German, Portuguese and Spanish were translated by machine, with the ICA's and AtoM's own terms where they exist, and have not been read by a native speaker; in those five, names in pick lists stay in English. The others are taken from PSIS's and Heratio's translations; an institution chooses in its settings which languages it offers, and each user keeps their own.
 
 ## Archival management
 
@@ -75,7 +75,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 
 ## Discovery and search
 
-- A public catalogue that needs no sign-in, with full-text search and facets, pages for every kind of entity, and the relationship graph around each in 2D or 3D, also given as a list for screen readers and keyboards. Each kind of entity has its own shape, colour and icon, drawn as a solid in 3D; the graph shows the records that share a creator, repository, place or date, and each entity has a menu to open, expand or centre on it.
+- A public catalogue that needs no sign-in, with full-text search and facets, pages for every kind of entity, and the relationship graph around each in 2D or 3D, also given as a list for screen readers and keyboards. Each kind of entity has its own shape, colour and icon, drawn as a solid in 3D. Light runs along each relation from its subject to its object, busy entities glow, and the movement can be paused; it starts still where a reader's system asks for less motion. The graph shows the records that share a creator, repository, place or date, and each entity has a menu to open, expand or centre on it.
 - Contextual lenses, the first implementation of the [CDKR framework](/cdkr/): a saved question that starts from chosen entities, follows chosen relations up to three steps, and counts only the relations its maker allows. It can be limited to a period or a place. The result shows as a graph, a table, a timeline, a map or an inventory, says what each relation rests on, and holds only what its reader may see. A lens is private, shared with the institution, or public; public ones are linked from the catalogue's home page and offered above the results of a search that names them. Experimental: off until an installation names the module.
 - An imported finding aid kept as evidence: it becomes a record of its own with its file and checksum, later editions stand beside earlier ones, and what each says of a unit is shown next to the current description. Staff may take its wording as a draft.
 - A lens result frozen to be cited: it gets a persistent address, stays as it was found, and is cited in APA, Chicago, MLA, BibTeX, RIS, CSL-JSON or EndNote. It gives nobody a right to read: it is checked each time against what its reader may see that day. A withdrawn one says only when and why. A research project's replication pack holds those its analysis names.
