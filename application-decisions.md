@@ -161,6 +161,8 @@ None of this binds the specification. RelaRiC's choices of database, sign-in or 
 | 20 Dec 2026 | Version 1.4.1. The name is written RelaRiC, with a capital R and C for RiC, on every screen, in the help and in the exports. Web addresses, file names and identifiers stay in lower case. | Follows the new name in version 1.4.0 |
 | 20 Dec 2026 | Version 1.4.2. The help centre has a guide to [installing RelaRiC](https://demo.relaric.com/help/article/installation-guide): on a server with one command, in Docker, or by hand. | The guides were only in the repository |
 | 20 Dec 2026 | Version 1.4.3. The demonstration shows its public account on the catalogue's main page and the sign-in page, with a button that signs in with it. An installation without such an account shows nothing. | Visitors did not see it under the sign-in form |
+| 20 Dec 2026 | Version 1.4.4. Every menu opens inside the window. On a phone the account menu, and the More button on a record, opened partly past the left edge. | A visitor could not read the menu on a phone |
+| 21 Dec 2026 | Version 1.4.5. A new installation is called relaric throughout: its folder, database, services, commands (`relaric:...`) and settings (`RELARIC_...`). An installation made earlier keeps working with the names it has. The guides, help pages and screens describe RelaRiC on its own terms. | The installation guide still gave the application's earlier name |
 
 : Decisions on RelaRiC's scope and the order of its work
 
