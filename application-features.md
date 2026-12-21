@@ -141,4 +141,4 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 
 ## What it does not do yet
 
-V0.1 has not been reached. Before it, RelaRiC still needs an installation run by someone other than its developers, the acceptance walkthrough with archivists and an accessibility review. Still to come in the [roadmap](https://github.com/openric/relaric/blob/main/ROADMAP.md) are drag and drop in the tree and grid editing, the staff side at 100,000 units, and content credentials (C2PA); the Heratio migration check is parked. It covers archives only.
+Still to come in the [roadmap](https://github.com/openric/relaric/blob/main/ROADMAP.md) are drag and drop in the tree, editing many descriptions in a grid, and content credentials (C2PA). It covers archives only.
