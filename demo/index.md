@@ -271,6 +271,9 @@ This page runs **inside your browser** and fetches live RiC-O data from the refe
     hideTooltip();
     if (currentMode === '3d') {
       currentGraph = OpenricViewer.init3D(graphEl, payload, { onNodeClick: onNodeClick });
+      // Names are shown as written: the 3D library reads its labels as HTML.
+      var plain = function (t) { var d = document.createElement('div'); d.textContent = t == null ? '' : t; return d.innerHTML; };
+      if (currentGraph) currentGraph.nodeLabel(function (n) { return plain(n.name); }).linkLabel(function (l) { return plain(l.label); });
       if (!currentGraph) {
         setStatus('✗ 3D viewer failed to initialise (see browser console)', 'err');
         return;
