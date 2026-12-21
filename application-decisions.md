@@ -165,6 +165,8 @@ None of this binds the specification. RelaRiC's choices of database, sign-in or 
 | 21 Dec 2026 | Version 1.4.5. A new installation is called relaric throughout: its folder, database, services, commands (`relaric:...`) and settings (`RELARIC_...`). An installation made earlier keeps working with the names it has. The guides, help pages and screens describe RelaRiC on its own terms. | The installation guide still gave the application's earlier name |
 | 21 Dec 2026 | Version 1.5.0. Every file imported is checked against the standard it is written in, and the import page lists each problem with its place. A problem informs and does not stop the import. RiC-O is checked by the validator of this site, run in the browser. | Many files that break a rule still read well, and an archivist should see what is wrong before importing |
 | 21 Dec 2026 | Version 1.5.1. A security release: the check of an imported file opens only the published schemas. | Installations of version 1.5.0 should update |
+| 21 Dec 2026 | Version 1.6.0. Lists show a picture of each record that has one. An institution chooses its interface languages, its currency and its public pages, and each user keeps their own language. | Asked for while the demonstration was in use |
+| 21 Dec 2026 | Version 1.6.1. 3D models show their colours. The page's security policy stopped the viewer from reading the pictures packed inside a model, so it was drawn white. | A fault found on the demonstration |
 
 : Decisions on RelaRiC's scope and the order of its work
 

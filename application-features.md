@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RelaRiC features
-description: What RelaRiC does today, area by area, as released up to version 1.5.1.
+description: What RelaRiC does today, area by area, as released up to version 1.6.1.
 permalink: /application/features/
 kind: current
 ---
 
 # RelaRiC features
 
-<p class="callout"><strong>Version 1.5.1, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.5.1, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.6.1, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.6.1, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -26,7 +26,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 - Display profiles by level of description for the public catalogue, browse settings for the institution and each account, and the browse list printed or downloaded as CSV.
 - DOIs for published units of description, registered at DataCite with the institution's own account and resolving to their persistent IRIs, minted by hand, in batches or on publishing.
 - A Help Center of 73 guides, searchable to the section, with help for the screen in hand, a system map and a system breakdown.
-- The institution's own public site: static pages in each language, articles with their files, related articles and comments, and landing pages built of blocks from what is published, the default one the catalogue's home; and each user's own dashboards.
+- The institution's own public site: static pages in each language, articles with their files, related articles and comments, and landing pages built of blocks from what is published, the default one the catalogue's home; and each user's own dashboards. Nine ready pages (about, contact, team, privacy, data protection, terms, cookies, copyright, data governance) start from a general text the institution makes its own, and a footer links them.
 - The published RiC-O open to SPARQL queries, and explored without writing SPARQL in Sparnatural; ResourceSync lists of what is published and what changed.
 - Published records exported to Europeana in EDM, and loans between member institutions with their figures.
 - Federation governed by trust levels, peers discovered by their protocol, vocabularies synchronised with peers, a public network directory and requests to join.
@@ -47,7 +47,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 - The institution's own fields on its entities, and form templates that show only the fields a kind of work needs, exported and imported as JSON between installations.
 - Duplicate descriptions found by rules, compared and merged.
 - A dashboard of the work waiting as staff home, status badges and a summary at the top of each record, and a footer and catalogue colour each institution sets on the web.
-- An interface in English and Afrikaans, with French, Dutch, German, Portuguese, Spanish and the languages of Southern Africa in part, taken from PSIS's and Heratio's translations; an institution offers any language that has a translation file.
+- An interface in English and Afrikaans, with French, Dutch, German, Portuguese, Spanish and the languages of Southern Africa in part, taken from PSIS's and Heratio's translations; an institution chooses in its settings which languages it offers, and each user keeps their own.
 
 ## Archival management
 
@@ -69,7 +69,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 
 - Files attached as instantiations, with checksums, derived copies, fixity checks, extracted text, embedded metadata, alternative text and watermarks.
 - Viewers for images, PDF, sound, video and 3D models; sound and video get viewing copies the public can play, and their length is read at upload; WebVTT caption tracks play with them and appear in the IIIF manifest.
-- 3D models kept as they came (GLB, glTF, OBJ, STL, PLY, USDZ), each given a GLB viewing copy and a picture, and viewed in the catalogue.
+- 3D models kept as they came (GLB, glTF, OBJ, STL, PLY, USDZ), each given a GLB viewing copy and a picture, and viewed in the catalogue in their own colours.
 - IIIF Presentation 3 manifests and collections, curated collections, Change Discovery, Content State, Content Search over transcripts, and the Authorization Flow for files available on request.
 
 ## Discovery and search
