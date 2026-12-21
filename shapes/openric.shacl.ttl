@@ -130,6 +130,7 @@
     sh:targetClass rico:Person ;
     sh:name "Person Validation" ;
 
+    sh:message "Person must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -147,6 +148,7 @@
     sh:targetClass rico:CorporateBody ;
     sh:name "CorporateBody Validation" ;
 
+    sh:message "Corporate body must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -164,6 +166,7 @@
     sh:targetClass rico:Family ;
     sh:name "Family Validation" ;
 
+    sh:message "Family must have a name (rico:name, or rico:hasOrHadAgentName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadAgentName ; sh:minCount 1 ] ]
@@ -269,6 +272,7 @@
     sh:targetClass openricx:DateRange ;
     sh:name "DateRange Validation" ;
 
+    sh:message "Date range must have a beginning date, an end date or an expressed date (rico:beginningDate, rico:endDate, rico:expressedDate)" ;
     sh:or (
         [ sh:property [ sh:path rico:beginningDate ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:endDate ; sh:minCount 1 ] ]
@@ -301,6 +305,7 @@
     sh:name "Place Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadPlaceName (canonical).
+    sh:message "Place must have a name (rico:name, or rico:hasOrHadPlaceName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadPlaceName ; sh:minCount 1 ] ]
@@ -353,6 +358,7 @@
     # At least one of: carrier type, MIME type, content URL, or production
     # technique should be present — otherwise the Instantiation is a shell
     # with no way to identify what it actually carries.
+    sh:message "Instantiation must say what it is: rico:hasCarrierType, openricx:hasMimeType, rico:hasContentOfType or rico:productionTechnique" ;
     sh:or (
         [ sh:property [ sh:path rico:hasCarrierType ; sh:minCount 1 ] ]
         [ sh:property [ sh:path openricx:hasMimeType ; sh:minCount 1 ] ]
@@ -445,6 +451,7 @@
     sh:name "Function (ISDF) Validation" ;
 
     # Accept either rico:name (shorthand) OR rico:hasOrHadName (canonical)
+    sh:message "Function must have a name (rico:name, or rico:hasOrHadName)" ;
     sh:or (
         [ sh:property [ sh:path rico:name ; sh:minCount 1 ] ]
         [ sh:property [ sh:path rico:hasOrHadName ; sh:minCount 1 ] ]
