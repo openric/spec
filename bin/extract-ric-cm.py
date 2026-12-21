@@ -34,7 +34,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SOURCE = 'https://github.com/ICA-EGAD/RiC-CM/blob/1.0.1/current-version/RiC-CM-1.0.1.pdf'
+SOURCE = 'https://github.com/ICA-EGAD/RiC-CM/blob/1.0.1_final/current-version/RiC-CM-1.0.1.pdf'
 NAV = 'https://ric.openric.org/reference/ric-cm/1.0.1'
 FIELDS = ('ID', 'Name', 'Definition', 'Scope Notes', 'Examples', 'Comments', 'Domain/Range', 'Cardinality',
           'Relation types', 'Broader relations', 'Narrower relations', 'Datatype', 'Value schema', 'Obligation',
