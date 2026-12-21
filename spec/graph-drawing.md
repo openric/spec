@@ -9,7 +9,7 @@ title: Drawing a RiC graph - shapes, colours, lines and icons
 
 **The aim: one universal set of graph shapes and icons for RiC.** OpenRiC proposes these shapes, colours, line styles and icons as a common visual language for every graph of Records in Contexts, whoever builds the software: archives, vendors and researchers alike. A person should be a hexagon and a repository an octagon in every RiC graph, as a road sign means the same thing in every town. We invite every RiC implementer to adopt it and to [tell us](/review/) where it does not fit their records.
 
-This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. [RelaRiC](https://workspace.openric.org) (formerly OpenRiC Workspace) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
+This page is a drawing convention, not a conformance requirement. A server is conformant however its graphs look. The convention exists so that someone who has learnt one OpenRiC graph can read the next one, whichever software drew it. [RelaRiC](https://www.relaric.com) (formerly OpenRiC Workspace) follows it, and so does Heratio apart from the holder's octagon, and [@openric/viewer](https://github.com/openric/viewer) carries it as code (`SHAPES`, `getShape`, `COLORS`). [Graph Primitives](graph-primitives.html) defines what a subgraph contains; this page is about how to draw it.
 
 ## 1. Rules
 
@@ -25,24 +25,24 @@ This page is a drawing convention, not a conformance requirement. A server is co
 
 Colours are given for a dark ground (RelaRiC draws on `#0f2328`, Heratio on `#1a1a2e`) with white labels.
 
-| RiC-O class | Shape | Colour | Icon (Phosphor, Fill weight) |
-|---|---|---|---|
-| `rico:RecordSet` | round rectangle | `#4ecdc4` | `archive` |
-| `rico:Record` | round rectangle | `#45b7d1` | `file-text` |
-| `rico:RecordPart` | round rectangle | `#96ceb4` | `file` |
-| `rico:Instantiation` | round rectangle | `#17a2b8` | `image` |
-| `rico:Person` | hexagon | `#dc3545` | `user-circle` |
-| `rico:Family` | hexagon | `#e83e8c` | `users-three` |
-| `rico:CorporateBody` | ellipse | `#ffc107` | `buildings` |
-| a corporate body in the holder role (`openric:role = "repository"`) | octagon | `#ffc107` | `bank` |
-| `rico:Place` | pentagon | `#fd7e14` | `map-pin` |
-| `rico:Date`, `rico:DateRange`, `rico:SingleDate` | diamond | `#74b816` | `calendar-blank` |
-| `rico:Activity` and its kinds: production, accumulation, custody, transfer, publication, reproduction | triangle | `#6f42c1`; accumulation `#5f27cd`; custody, transfer, publication and reproduction `#7d5fff` | `pen-nib` |
-| `rico:Rule` | barrel | `#8e44ad` | `scales` |
-| `rico:Mechanism` | barrel | `#e74c3c` | `wrench` |
-| `openricx:Function` | barrel | `#6c757d` | `briefcase` |
-| `rico:Thing`, `rico:Concept`, `rico:DocumentaryFormType`, `rico:CarrierType`, `rico:ContentType` | tag | `#20c997` | `tag` |
-| anything else | ellipse | `#6c757d` | none |
+| Drawing | RiC-O class | Shape | Colour | Icon (Phosphor, Fill weight) |
+|---|---|---|---|---|
+| <a href="../assets/graph-icons/record-set.svg"><img src="../assets/graph-icons/record-set.svg" alt="Record set" width="48" height="48" style="max-width:none"></a> | `rico:RecordSet` | round rectangle | `#4ecdc4` | `archive` |
+| <a href="../assets/graph-icons/record.svg"><img src="../assets/graph-icons/record.svg" alt="Record" width="48" height="48" style="max-width:none"></a> | `rico:Record` | round rectangle | `#45b7d1` | `file-text` |
+| <a href="../assets/graph-icons/record-part.svg"><img src="../assets/graph-icons/record-part.svg" alt="Record part" width="48" height="48" style="max-width:none"></a> | `rico:RecordPart` | round rectangle | `#96ceb4` | `file` |
+| <a href="../assets/graph-icons/instantiation.svg"><img src="../assets/graph-icons/instantiation.svg" alt="Instantiation" width="48" height="48" style="max-width:none"></a> | `rico:Instantiation` | round rectangle | `#17a2b8` | `image` |
+| <a href="../assets/graph-icons/person.svg"><img src="../assets/graph-icons/person.svg" alt="Person" width="48" height="48" style="max-width:none"></a> | `rico:Person` | hexagon | `#dc3545` | `user-circle` |
+| <a href="../assets/graph-icons/family.svg"><img src="../assets/graph-icons/family.svg" alt="Family" width="48" height="48" style="max-width:none"></a> | `rico:Family` | hexagon | `#e83e8c` | `users-three` |
+| <a href="../assets/graph-icons/corporate-body.svg"><img src="../assets/graph-icons/corporate-body.svg" alt="Corporate body" width="48" height="48" style="max-width:none"></a> | `rico:CorporateBody` | ellipse | `#ffc107` | `buildings` |
+| <a href="../assets/graph-icons/repository.svg"><img src="../assets/graph-icons/repository.svg" alt="Repository, the holder" width="48" height="48" style="max-width:none"></a> | a corporate body in the holder role (`openric:role = "repository"`) | octagon | `#ffc107` | `bank` |
+| <a href="../assets/graph-icons/place.svg"><img src="../assets/graph-icons/place.svg" alt="Place" width="48" height="48" style="max-width:none"></a> | `rico:Place` | pentagon | `#fd7e14` | `map-pin` |
+| <a href="../assets/graph-icons/date.svg"><img src="../assets/graph-icons/date.svg" alt="Date" width="48" height="48" style="max-width:none"></a> | `rico:Date`, `rico:DateRange`, `rico:SingleDate` | diamond | `#74b816` | `calendar-blank` |
+| <a href="../assets/graph-icons/activity.svg"><img src="../assets/graph-icons/activity.svg" alt="Activity" width="48" height="48" style="max-width:none"></a> | `rico:Activity` and its kinds: production, accumulation, custody, transfer, publication, reproduction | triangle | `#6f42c1`; accumulation `#5f27cd`; custody, transfer, publication and reproduction `#7d5fff` | `pen-nib` |
+| <a href="../assets/graph-icons/rule.svg"><img src="../assets/graph-icons/rule.svg" alt="Rule" width="48" height="48" style="max-width:none"></a> | `rico:Rule` | barrel | `#8e44ad` | `scales` |
+| <a href="../assets/graph-icons/mechanism.svg"><img src="../assets/graph-icons/mechanism.svg" alt="Mechanism" width="48" height="48" style="max-width:none"></a> | `rico:Mechanism` | barrel | `#e74c3c` | `wrench` |
+| <a href="../assets/graph-icons/function.svg"><img src="../assets/graph-icons/function.svg" alt="Function" width="48" height="48" style="max-width:none"></a> | `openricx:Function` | barrel | `#6c757d` | `briefcase` |
+| <a href="../assets/graph-icons/concept.svg"><img src="../assets/graph-icons/concept.svg" alt="Concept or other thing" width="48" height="48" style="max-width:none"></a> | `rico:Thing`, `rico:Concept`, `rico:DocumentaryFormType`, `rico:CarrierType`, `rico:ContentType` | tag | `#20c997` | `tag` |
+| <a href="../assets/graph-icons/other.svg"><img src="../assets/graph-icons/other.svg" alt="Anything else" width="48" height="48" style="max-width:none"></a> | anything else | ellipse | `#6c757d` | none |
 
 **The holder.** A repository is not a class of its own in RiC-O: it is a corporate body that holds records. Where a server marks that role ([Graph Primitives §5](graph-primitives.html)), a viewer draws it as an octagon, so the keeper of a record stands out from the bodies that made it.
 
@@ -63,7 +63,7 @@ A 3D viewer keeps the same colours and turns each shape into a solid: round rect
 
 ## 5. Icons
 
-The icon set is [Phosphor](https://phosphoricons.com), in its Fill weight (MIT licence, so no credit is needed on screen). Dr Johan Pieterse chose it on 18 December 2026 from six open sets compared side by side, because one even set covers every RiC kind: a profile for a person, three figures for a family, an archive box for a record set, a bank for the repository, a pen nib for an activity, scales for a rule. The table above names the icon for each kind.
+The icon set is [Phosphor](https://phosphoricons.com), in its Fill weight (MIT licence, so no credit is needed on screen). Dr Johan Pieterse chose it on 18 December 2026 from six open sets compared side by side, because one even set covers every RiC kind: a profile for a person, three figures for a family, an archive box for a record set, a bank for the repository, a pen nib for an activity, scales for a rule. The [table above](#2-shapes-and-colours) shows the icon for each kind in its shape. Each drawing there is an SVG file of its own: select it to open or save it. The icons in them are Phosphor's; keep its [licence](../assets/graph-icons/phosphor-LICENSE.txt) with any copies.
 
 An icon sits inside the shape, never in place of it: the shape and colour still carry the kind for anyone who cannot see the icon. On the light fills (the yellows, the record teals, the date green and the place orange) the icon is drawn dark, `#0f2328`; on the others, white, so that it keeps 3:1 contrast. Icons are optional for a viewer, but a viewer that shows them uses these.
 
@@ -72,7 +72,7 @@ Icons help most where one class covers things a reader wants told apart, for ins
 ## 6. Where it is implemented
 
 - [@openric/viewer](https://github.com/openric/viewer) 0.6.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links, and the 3D solids (`shapeGeometry`). A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
-- [RelaRiC](https://workspace.openric.org) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
+- [RelaRiC](https://www.relaric.com) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
 - Heratio: the RiC explorer and the record page's graph panel, apart from the holder's octagon.
 
 Changes to this convention are proposed like any other change to the specification, through [Review OpenRiC](/review/).
