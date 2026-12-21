@@ -55,7 +55,7 @@ Colours are given for a dark ground (RelaRiC draws on `#0f2328`, Heratio on `#1a
 | A relation stated in a description | solid | yes, towards the target | the relation's name, e.g. *is or was held by* |
 | A derived "shares its context" link | dashed, `#9ca3af`, about 75% opacity | no | optional, what is shared |
 
-In 3D, stated relations may carry a moving particle along the line; derived links do not.
+Light may run along a stated relation, in 2D or 3D; [section 6](#6-movement) says how.
 
 ## 4. Three dimensions
 
@@ -69,10 +69,22 @@ An icon sits inside the shape, never in place of it: the shape and colour still 
 
 Icons help most where one class covers things a reader wants told apart, for instance a museum object and an archival file, which are both records in RiC-O; a viewer may then pick a more specific Phosphor icon for the record's form, as long as its shape stays the record's.
 
-## 6. Where it is implemented
+## 6. Movement
+
+*Optional. Added on 21 December 2026.* A still graph follows this convention in full. A viewer may bring a graph to life with movement, which helps a reader see which way a relation runs. One that does keeps to these points:
+
+1. **Light runs from subject to object.** A small light travels along a stated relation, from its subject to its object, the way the arrow points.
+2. **No light on a dashed line.** A derived link states no relation, so nothing runs along it.
+3. **The reader can stop it.** A visible button pauses and restarts all movement, the slow turning of a 3D view included ([WCAG 2.2](https://www.w3.org/TR/WCAG22/) success criterion 2.2.2, Pause, Stop, Hide).
+4. **It starts still for those who ask for less motion**, that is, where the reader's system sets `prefers-reduced-motion`. The button can still start it.
+5. **Movement adds no meaning of its own.** The arrow, the relation's name and the list say the same without it.
+
+An entity may also glow in its own colour, more strongly the more relations it has, and pointing at an entity may light its own relations and dim the rest. In 3D the view may turn slowly until the reader takes hold of it.
+
+## 7. Where it is implemented
 
 - [@openric/viewer](https://github.com/openric/viewer) 0.6.0: `SHAPES`, `getShape(node)` and `COLORS` in `src/colours.js`, with the dashed derived links, and the 3D solids (`shapeGeometry`). A plain-script build (`dist/openric-viewer.umd.js`) serves software without a bundler.
-- [RelaRiC](https://www.relaric.com) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context.
+- [RelaRiC](https://www.relaric.com) 1.2.0: the relationship graph on every published description, in 2D, 3D and as a picture, with the key and the records that share its context. Movement since 1.8.0.
 - Heratio: the RiC explorer and the record page's graph panel, apart from the holder's octagon.
 
 Changes to this convention are proposed like any other change to the specification, through [Review OpenRiC](/review/).
