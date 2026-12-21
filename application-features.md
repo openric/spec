@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RelaRiC features
-description: What RelaRiC does today, area by area, as released up to version 1.4.5.
+description: What RelaRiC does today, area by area, as released up to version 1.5.0.
 permalink: /application/features/
 kind: current
 ---
 
 # RelaRiC features
 
-<p class="callout"><strong>Version 1.4.5, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.4.5, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.5.0, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.5.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -90,6 +90,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 
 - Vendors and the work sent to them: conservation, digitisation, binding and other services, with each record's condition before and after, insurance and valuation checked before records leave, and the documents filed.
 - Import and export of EAD 2002, EAD3 and AtoM's CSV, with dry runs and reconciliation; spreadsheets with their columns mapped and mappings kept, ZIPs with the files their rows name, grid entry, undo, and every import as a BagIt bag.
+- Every imported file checked against its own standard: EAD, EAC-CPF and EAC-F against their published schemas, RiC-O against the OpenRiC rules and the terms of RiC-O 1.1, and spreadsheets for their headings and rows. Each problem is listed with its place, and none stops an import.
 - Watched folders, an FTP or SFTP drop among them, that take in tables, BagIt bags and scans with their sidecars, and a scan API for capture stations.
 - Labels for records and containers, with Code 128 and QR codes drawn by RelaRiC.
 - EAC-CPF and EAC-F, one file or a ZIP of files, each export saying what it leaves out.
