@@ -1,14 +1,14 @@
 ---
 layout: default
 title: RelaRiC features
-description: What RelaRiC does today, area by area, as released up to version 1.6.1.
+description: What RelaRiC does today, area by area, as released up to version 1.7.0.
 permalink: /application/features/
 kind: current
 ---
 
 # RelaRiC features
 
-<p class="callout"><strong>Version 1.6.1, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.6.1, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
+<p class="callout"><strong>Version 1.7.0, released 21 December 2026.</strong> This page lists what RelaRiC (formerly OpenRiC Workspace) does, up to version 1.7.0, which runs at <a href="https://demo.relaric.com/discover">demo.relaric.com</a>. It lists only what is built and released; what is still to come is in the <a href="https://github.com/openric/relaric/blob/main/ROADMAP.md">roadmap</a>, and why each part works as it does is under <a href="{{ '/application/decisions/' | relative_url }}">decisions and assumptions</a>.</p>
 
 Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for field, and rebuilds it on the RiC model. Where it departs from them, the decisions page says so.
 
@@ -16,6 +16,7 @@ Much of RelaRiC copies what Heratio and AtoM-based systems already do, field for
 
 - Units of description, authority records (people, families and corporate bodies), repositories, places, activities, functions and rules are RiC entities, each with a persistent IRI that resolves.
 - Every relation is held through assertions that record who said it, on what evidence, with what certainty, and whether it is accepted, proposed or disputed. Relation types are data, each with its RiC-O class, property and inverse.
+- The attributes and relations of RiC-CM 1.0.1 by name: a letter's sender, addressee, author and reply; drafts and constituents; what a file was migrated into; notes on authenticity and integrity; carrier extent; and demographic groups, family, representation and mandate types from the institution's own vocabularies. Two relations between dates are left out, because RelaRiC keeps a date as a value and not as an entity.
 - A unit has one parent, where it is arranged, and may also be in other record sets, each membership a `rico:Proxy` with its own order.
 - Dates, names, identifiers and places are entities of their own, with their dates of use; a name may be an authorised, parallel, standardised, other, historical or abbreviated form, and every title is published as its own `rico:Title`.
 - Vocabularies are the institution's own SKOS schemes, never fixed lists in code, and every field can show, by a switch, the RiC-O term it is kept or exported as, or that RiC-O has none.

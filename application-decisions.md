@@ -167,6 +167,7 @@ None of this binds the specification. RelaRiC's choices of database, sign-in or 
 | 21 Dec 2026 | Version 1.5.1. A security release: the check of an imported file opens only the published schemas. | Installations of version 1.5.0 should update |
 | 21 Dec 2026 | Version 1.6.0. Lists show a picture of each record that has one. An institution chooses its interface languages, its currency and its public pages, and each user keeps their own language. | Asked for while the demonstration was in use |
 | 21 Dec 2026 | Version 1.6.1. 3D models show their colours. The page's security policy stopped the viewer from reading the pictures packed inside a model, so it was drawn white. | A fault found on the demonstration |
+| 21 Dec 2026 | Version 1.7.0. RelaRiC was compared with the final RiC-CM 1.0.1 by RiC code, and what it did not name was added: eight attributes and 19 relations. An author is offered for a record only, and a draft or a constituent for a record or a record part, not for a record set. RiC-R085 is within and RiC-R086 intersects are not added: both join one date to another, and a date in RelaRiC is a value of what it dates. | The ICA's final text of RiC-CM 1.0.1, 14 December 2026; the domains in RiC-O 1.1 |
 
 : Decisions on RelaRiC's scope and the order of its work
 
