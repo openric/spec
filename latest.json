@@ -1,15 +1,15 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-21T11:00:09Z",
+  "run_at": "2026-12-22T10:38:16Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.openric.org/api/ric/v1",
-  "probe_revision": "2b002f1",
+  "probe_revision": "fd2f594",
   "read_only": true,
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:51:41Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:29:12Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "authority-context"
@@ -23,7 +23,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -123,8 +123,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:50:25Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:27:50Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "core-discovery"
@@ -138,7 +138,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -328,8 +328,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:56:09Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:33:58Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "digital-object-linkage"
@@ -343,7 +343,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -428,8 +428,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:58:42Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:36:39Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "export-only"
@@ -443,7 +443,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -583,8 +583,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:54:56Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:32:42Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "graph-traversal"
@@ -598,7 +598,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -688,8 +688,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:53:34Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:31:15Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "provenance-event"
@@ -703,7 +703,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -808,8 +808,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T10:57:17Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:35:08Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "round-trip-editing"
@@ -823,7 +823,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
@@ -893,8 +893,8 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-21T11:00:09Z",
-      "probe_revision": "2b002f1",
+      "run_at": "2026-12-22T10:38:16Z",
+      "probe_revision": "fd2f594",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
         "sparql-access"
@@ -908,7 +908,7 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.19.4",
+        "version": "0.19.5",
         "spec_version": "0.63.0",
         "declared": [
           {
