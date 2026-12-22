@@ -1,0 +1,30 @@
+# OpenRiC Lens Review Status Vocabulary
+# ========================================
+# SKOS ConceptScheme referenced from openricx:reviewStatus. Added in spec v0.64.0 (openric/spec#84),
+# from the definitions of the OpenRiC Workspace, now RelaRiC (ADR 0026).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lrs:     <https://openric.org/vocab/lens-review-status/> .
+
+lrs: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Lens Review Status Vocabulary"@en ;
+    dcterms:description "Where people stand on a statement a contextual lens follows. A lens admits one or more statuses; its result says the status of each statement it followed. Referenced from openricx:reviewStatus."@en ;
+    dcterms:issued "2026-12-22"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source <https://github.com/openric/spec/issues/84> ;
+    skos:hasTopConcept lrs:accepted, lrs:disputed, lrs:unreviewed, lrs:rejected .
+
+lrs:accepted a skos:Concept ; skos:inScheme lrs: ; skos:topConceptOf lrs: ;
+    skos:prefLabel "Accepted"@en ;
+    skos:definition "Asserted or accepted by a person, and disputed by none."@en .
+lrs:disputed a skos:Concept ; skos:inScheme lrs: ; skos:topConceptOf lrs: ;
+    skos:prefLabel "Disputed"@en ;
+    skos:definition "Some accept it and some reject it."@en .
+lrs:unreviewed a skos:Concept ; skos:inScheme lrs: ; skos:topConceptOf lrs: ;
+    skos:prefLabel "Not yet reviewed"@en ;
+    skos:definition "Proposed, and waiting for a person."@en .
+lrs:rejected a skos:Concept ; skos:inScheme lrs: ; skos:topConceptOf lrs: ;
+    skos:prefLabel "Rejected"@en ;
+    skos:definition "Rejected, and accepted by none."@en .

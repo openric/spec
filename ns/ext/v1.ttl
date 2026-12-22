@@ -4,7 +4,7 @@
 # but NOT defined in canonical RiC-O 1.1.
 #
 # Namespace IRI: https://openric.org/ns/ext/v1#
-# Status:        Active; ontology version 1.9.0 (spec v0.59.0). Term IRIs stay
+# Status:        Active; ontology version 1.10.0 (spec v0.64.0). Term IRIs stay
 #                under /v1#; each release has its own owl:versionIRI.
 # Catalyst:      ICA-EGAD reviewer feedback, April 2026 (audit/ric-o-1.1-audit.html)
 # Licence:       CC-BY 4.0
@@ -31,6 +31,7 @@
 @prefix openric:  <https://openric.org/ns/v1#> .
 @prefix skos:     <http://www.w3.org/2004/02/skos/core#> .
 @prefix bodi:     <http://w3id.org/bodi#> .
+@prefix prov:     <http://www.w3.org/ns/prov#> .
 
 <https://openric.org/ns/ext/v1>
     a owl:Ontology ;
@@ -45,10 +46,10 @@
                  <https://openric.org/audit/ric-o-1.1-audit.html> ;
     rdfs:seeAlso <https://www.ica.org/standards/RiC/ontology/1.1> ;
     dcterms:requires <https://www.ica.org/standards/RiC/ontology/1.1> ;
-    dcterms:modified "2026-11-22"^^xsd:date ;
-    owl:versionIRI <https://openric.org/ns/ext/v1.9.0> ;
-    owl:priorVersion <https://openric.org/ns/ext/v1.8.0> ;
-    owl:versionInfo "1.9.0" .
+    dcterms:modified "2026-12-22"^^xsd:date ;
+    owl:versionIRI <https://openric.org/ns/ext/v1.10.0> ;
+    owl:priorVersion <https://openric.org/ns/ext/v1.9.0> ;
+    owl:versionInfo "1.10.0" .
 
 # =====================================================================
 # 1. Classes
@@ -531,3 +532,52 @@ openricx:alternativeText a owl:DatatypeProperty ; rdfs:label "alternative text"@
     rdfs:domain rico:Instantiation ; rdfs:range rdf:langString ;
     rdfs:seeAlso <https://github.com/openric/spec/issues/66> , <https://www.w3.org/TR/WCAG21/#non-text-content> ;
     rdfs:comment "What an image shows, said in words for those who cannot see it: the alternative text WCAG 2.1 success criterion 1.1.1 asks of non-text content, one value per language. A transcript (openricx:transcript) is the text a carrier reads; alternative text is what it shows. Not schema:accessibilitySummary, which describes a resource's accessibility features, nor dcterms:description, which is as broad as rico:generalDescription."@en .
+
+
+# ---------------------------------------------------------------------------
+# Contextual lenses (added in 1.10.0, spec v0.64.0; openric/spec#84; CDKR Document 02)
+# A lens, its runs and their results are application objects, not archival
+# entities: none is a rico: class, and being selected by a lens is not
+# membership of a Record Set (never rico:includesOrIncluded).
+# ---------------------------------------------------------------------------
+
+openricx:Lens a owl:Class ; rdfs:label "Lens"@en ;
+    rdfs:seeAlso <https://openric.org/cdkr/> , <https://github.com/openric/spec/issues/84> ;
+    rdfs:comment "A contextual lens: a saved definition of where to start (its seeds), which relations to follow, in which direction and how far, and which assertion kinds and review statuses to admit, optionally limited to a period or a place. Its revisions are numbered (openricx:lensRevision); the definition is written in the grammar openricx:definitionGrammar names. Not an archival entity, and not a rico: class."@en .
+
+openricx:LensExecution a owl:Class ; rdfs:label "Lens execution"@en ;
+    rdfs:subClassOf prov:Activity ;
+    rdfs:seeAlso <https://github.com/openric/spec/issues/84> ;
+    rdfs:comment "One run of one revision of a lens, for one reader, on the data as it stood then. It prov:used the openricx:Lens; its openricx:LensResult prov:wasGeneratedBy it. What a reader may not see is left out, so two readers' runs of the same revision may differ."@en .
+
+openricx:LensResult a owl:Class ; rdfs:label "Lens result"@en ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:seeAlso <https://github.com/openric/spec/issues/84> ;
+    rdfs:comment "The manifest of what one execution selected: the entities it selects (openricx:selects) and those that only lie on the way to them (openricx:includesAsContext). A result may be kept unchanged as cited, while the data it was drawn from changes."@en .
+
+openricx:lensRevision a owl:DatatypeProperty ; rdfs:label "lens revision"@en ;
+    rdfs:range xsd:positiveInteger ;
+    rdfs:comment "The number of a revision of a lens definition, from 1. On an openricx:Lens, the revision it states; on an openricx:LensExecution, the revision that was run."@en .
+
+openricx:definitionGrammar a owl:ObjectProperty ; rdfs:label "definition grammar"@en ;
+    rdfs:domain openricx:Lens ;
+    rdfs:seeAlso <https://openric.org/schemas/lens-definition-2.schema.json> ;
+    rdfs:comment "The JSON Schema, by its versioned $id, that the lens's definition is written in, such as https://openric.org/schemas/lens-definition-2.schema.json."@en .
+
+openricx:selects a owl:ObjectProperty ; rdfs:label "selects"@en ;
+    rdfs:domain openricx:LensResult ;
+    rdfs:comment "An entity the lens execution selected. Not rico:includesOrIncluded: being selected by a lens is not membership of a Record Set."@en .
+
+openricx:includesAsContext a owl:ObjectProperty ; rdfs:label "includes as context"@en ;
+    rdfs:domain openricx:LensResult ;
+    rdfs:comment "An entity the result carries only because it lies on the way to a selected one, so that the path can be shown; it is not itself selected."@en .
+
+openricx:assertionKind a owl:ObjectProperty ; rdfs:label "assertion kind"@en ;
+    rdfs:range skos:Concept ;
+    rdfs:seeAlso <https://openric.org/vocab/lens-assertion-kind/> ;
+    rdfs:comment "Where a statement a lens follows comes from: documented, inferred or unknown, a concept from https://openric.org/vocab/lens-assertion-kind/. Inferred agrees with openricx:assertionStatus \"inferred\"."@en .
+
+openricx:reviewStatus a owl:ObjectProperty ; rdfs:label "review status"@en ;
+    rdfs:range skos:Concept ;
+    rdfs:seeAlso <https://openric.org/vocab/lens-review-status/> ;
+    rdfs:comment "Where people stand on a statement a lens follows: accepted, disputed, not yet reviewed or rejected, a concept from https://openric.org/vocab/lens-review-status/."@en .
