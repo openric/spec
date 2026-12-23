@@ -6,6 +6,9 @@
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/openric-icon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/img/openric-icon-32.png' | relative_url }}">
+  <link rel="apple-touch-icon" href="{{ '/assets/img/openric-icon-180.png' | relative_url }}">
   {%- comment -%} A namespace or vocabulary page names its Turtle, so a data client that lands on the HTML can find
   the machine-readable form (GitHub Pages cannot negotiate content; identifier sweep, 27 Nov 2026). {%- endcomment -%}
   {%- assign ttl_path = page.url | replace: '.html', '.ttl' -%}
@@ -69,6 +72,7 @@
     .nav-inner { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
     .nav-brand { font-weight: 700; font-size: 1.05rem; color: var(--fg); margin-right: auto; letter-spacing: -0.01em; }
     .nav-brand a { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; }
+    .nav-brand .logo { display: block; height: 46px; width: auto; }
     .nav-brand .logo-dot { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-2), var(--live)); display: inline-block; }
     .nav-brand small { color: #475569; font-weight: 400; font-size: 0.78rem; margin-left: 0.3rem; padding: 0.15rem 0.45rem; background: var(--surface-2); border-radius: 10px; letter-spacing: 0.01em; }
     .nav-links { display: flex; flex-wrap: wrap; gap: 0.1rem 0.45rem; align-items: center; font-size: 0.9rem; }
@@ -500,7 +504,7 @@
   <nav class="site-nav" aria-label="Primary">
     <div class="nav-inner">
       <div class="nav-brand">
-        <a href="{{ '/' | relative_url }}"><span class="logo-dot"></span>OpenRiC<small>Records in Contexts</small></a>
+        <a href="{{ '/' | relative_url }}"><img class="logo" src="{{ '/assets/img/openric-logo.svg' | relative_url }}" alt="OpenRiC, Records in Contexts" width="139" height="46"></a>
       </div>
       <!-- Task-first navigation. Every item names something you can DO; none
            names an audience or an implementation artefact. Spec stays one click

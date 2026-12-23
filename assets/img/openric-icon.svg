@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="0 0 288 288" role="img" aria-labelledby="title"><title id="title">OpenRiC icon</title><rect width="288" height="288" rx="55" fill="#111827"/><g transform="translate(21 24) scale(.85)">
+ <g stroke="#B8C8D8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M 64 48 L 145 125 L 226 59"/>
+  <path d="M 76 211 L 145 125 L 219 209"/>
+ </g>
+ <polygon points="62.00,12.00 91.44,29.00 91.44,63.00 62.00,80.00 32.56,63.00 32.56,29.00" fill="#dc3545"/>
+ <polygon points="259.41,61.01 241.01,79.41 214.99,79.41 196.59,61.01 196.59,34.99 214.99,16.59 241.01,16.59 259.41,34.99" fill="#ffc107"/>
+ <polygon points="64.00,171.00 96.91,228.00 31.09,228.00" fill="#6f42c1" stroke="#9878dd" stroke-width="1.8"/>
+ <polygon points="225.00,173.00 257.34,196.49 244.98,234.51 205.02,234.51 192.66,196.49" fill="#fd7e14"/>
+ <rect x="93" y="89" width="104" height="72" rx="17" fill="#45b7d1"/>
+ <g fill="none" stroke="#112C38" stroke-width="5.5" stroke-linecap="round">
+  <path d="M 119 112 H 171 M 119 125 H 171 M 119 138 H 152"/>
+ </g></g></svg>

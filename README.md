@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/img/openric-logo-dark.svg">
+    <img src="assets/img/openric-logo.svg" alt="OpenRiC, Records in Contexts" width="420">
+  </picture>
+</p>
+
 # OpenRiC Specification
 
 > **Records in Contexts, served over HTTP: implementation-neutral, IIIF-inspired.**
