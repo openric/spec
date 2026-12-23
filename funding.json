@@ -114,10 +114,10 @@
     ],
     "plans": [
       {
-        "guid": "independent-implementation",
+        "guid": "testing-and-verification",
         "status": "active",
-        "name": "A second, independent implementation",
-        "description": "Fund a team outside Plain Sailing to build an OpenRiC implementation, for example in another archival system, and test exchange with the reference service. A second independent implementation is the governance condition for OpenRiC v1.0.",
+        "name": "Testing and verification",
+        "description": "Plain Sailing employs testers and archivists to check that the specification, the reference service and RelaRiC work correctly: conformance and exchange tests, real archival description as test data, accessibility and security testing, and fixing what they find. The same test files support any outside team building its own implementation, a condition for OpenRiC v1.0.",
         "amount": 50000,
         "currency": "USD",
         "frequency": "one-time",
