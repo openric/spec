@@ -114,23 +114,11 @@
     ],
     "plans": [
       {
-        "guid": "testing-and-verification",
+        "guid": "core-development",
         "status": "active",
-        "name": "Testing and verification",
-        "description": "Plain Sailing employs testers and archivists to check that the specification, the reference service and RelaRiC work correctly: conformance and exchange tests, real archival description as test data, accessibility and security testing, and fixing what they find. The same test files support any outside team building its own implementation, a condition for OpenRiC v1.0.",
+        "name": "Core development",
+        "description": "Salaries for Plain Sailing's developers to keep building the OpenRiC specification, the reference service, the viewer and RelaRiC: new RiC-O releases, fixes, security work, documentation and help for users.",
         "amount": 50000,
-        "currency": "USD",
-        "frequency": "one-time",
-        "channels": [
-          "bank"
-        ]
-      },
-      {
-        "guid": "spec-maintenance",
-        "status": "active",
-        "name": "Specification, validator and conformance upkeep",
-        "description": "Keep the specification, shapes, validator and conformance probe current with RiC-O releases, answer issues, and publish crosswalks such as dcterms to RiC-O.",
-        "amount": 25000,
         "currency": "USD",
         "frequency": "yearly",
         "channels": [
@@ -138,10 +126,22 @@
         ]
       },
       {
-        "guid": "relaric-pilot",
+        "guid": "proofs-of-concept",
         "status": "active",
-        "name": "A first RelaRiC pilot with an archive",
-        "description": "Support a first archive in describing its own records in RelaRiC: installation, migration of existing description, training and a published report.",
+        "name": "Proofs of concept with archives",
+        "description": "Plain Sailing builds proofs of concept with archives on their own records in RelaRiC and OpenRiC: installation, migration of existing description, training, and a published report on what worked.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
+        "guid": "testing-and-verification",
+        "status": "active",
+        "name": "Testing and verification",
+        "description": "Plain Sailing employs testers and archivists to check that the specification, the reference service and RelaRiC work correctly: conformance and exchange tests, real archival description as test data, accessibility and security testing, and fixing what they find. The same test files support any outside team building its own implementation, a condition for OpenRiC v1.0.",
         "amount": 25000,
         "currency": "USD",
         "frequency": "one-time",
