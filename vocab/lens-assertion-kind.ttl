@@ -1,0 +1,27 @@
+# OpenRiC Lens Assertion Kind Vocabulary
+# =========================================
+# SKOS ConceptScheme referenced from openricx:assertionKind. Added in spec v0.64.0 (openric/spec#84),
+# from the definitions of the OpenRiC Workspace, now RelaRiC (ADR 0026).
+
+@prefix skos:    <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lak:     <https://openric.org/vocab/lens-assertion-kind/> .
+
+lak: a skos:ConceptScheme ;
+    dcterms:title "OpenRiC Lens Assertion Kind Vocabulary"@en ;
+    dcterms:description "Where a statement a contextual lens follows comes from. A lens admits one or more kinds; its result says the kind of each statement it followed. Referenced from openricx:assertionKind."@en ;
+    dcterms:issued "2026-12-22"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:source <https://github.com/openric/spec/issues/84> ;
+    skos:hasTopConcept lak:documented, lak:inferred, lak:unknown .
+
+lak:documented a skos:Concept ; skos:inScheme lak: ; skos:topConceptOf lak: ;
+    skos:prefLabel "Documented"@en ;
+    skos:definition "A person described it, or an import brought a description of it."@en .
+lak:inferred a skos:Concept ; skos:inScheme lak: ; skos:topConceptOf lak: ;
+    skos:prefLabel "Inferred"@en ;
+    skos:definition "Only a model asserted it, as openricx:assertionStatus marks it; a person may have accepted it."@en .
+lak:unknown a skos:Concept ; skos:inScheme lak: ; skos:topConceptOf lak: ;
+    skos:prefLabel "Unknown"@en ;
+    skos:definition "No assertion says where it came from."@en .
