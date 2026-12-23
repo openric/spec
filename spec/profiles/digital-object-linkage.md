@@ -7,11 +7,11 @@ description: rico:Instantiation carriers (files, images, PDFs) and openricx:Func
 # Digital Object Linkage Profile
 
 **Profile id:** `digital-object-linkage`
-**Profile version:** 0.8.1
-**Last revised in spec:** v0.61.13
+**Profile version:** 0.9.0
+**Last revised in spec:** v0.64.0
 **Status:** Normative
 **Dependencies:** None at the endpoint level. When combined with Graph Traversal, the `:InstantiationLinkedFromRecordShape` full-graph SHACL shape (defined there) additionally verifies that every Instantiation is referenced by at least one Record.
-**Last updated:** 2026-11-23
+**Last updated:** 2026-12-23
 
 ---
 
