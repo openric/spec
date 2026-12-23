@@ -1,9 +1,9 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-18T10:00:30Z",
+  "run_at": "2026-12-22T10:38:16Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.openric.org/api/ric/v1",
-  "probe_revision": "b2640fd",
+  "probe_revision": "fd2f594",
   "read_only": true,
   "runs": [
     {
@@ -18,8 +18,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -63,7 +63,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:51:13Z",
+      "run_at": "2026-12-22T10:29:12Z",
       "results": []
     },
     {
@@ -78,8 +78,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -123,7 +123,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:49:54Z",
+      "run_at": "2026-12-22T10:27:50Z",
       "results": []
     },
     {
@@ -138,8 +138,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -183,7 +183,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:56:22Z",
+      "run_at": "2026-12-22T10:33:58Z",
       "results": []
     },
     {
@@ -198,8 +198,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -243,23 +243,23 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:58:59Z",
+      "run_at": "2026-12-22T10:36:39Z",
       "results": []
     },
     {
       "profiles": [
         "graph-traversal"
       ],
-      "verdict": "fail",
+      "verdict": "pass",
       "counts": {
-        "pass": 6,
-        "fail": 1,
-        "skip": 1
+        "pass": 8,
+        "fail": 0,
+        "skip": 0
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -303,19 +303,8 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:55:08Z",
-      "results": [
-        {
-          "status": "FAIL",
-          "check": "graph root is the seed's API @id (invariant 7)",
-          "http": "https://w3id.org/openric/default/place/912324"
-        },
-        {
-          "status": "SKIP (no record or agent node the API serves)",
-          "check": "a record or agent node dereferences to itself (invariant 7)",
-          "http": "--"
-        }
-      ]
+      "run_at": "2026-12-22T10:32:42Z",
+      "results": []
     },
     {
       "profiles": [
@@ -329,8 +318,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -374,7 +363,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:53:11Z",
+      "run_at": "2026-12-22T10:31:15Z",
       "results": [
         {
           "status": "SKIP (needs a graph walk)",
@@ -395,8 +384,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -440,7 +429,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T09:57:31Z",
+      "run_at": "2026-12-22T10:35:08Z",
       "results": [
         {
           "status": "SKIP",
@@ -461,8 +450,8 @@
       },
       "service": {
         "name": "RIC-O Linked Data API",
-        "version": "0.18.31",
-        "spec_version": "0.61.13",
+        "version": "0.19.5",
+        "spec_version": "0.63.0",
         "declared": [
           {
             "id": "core-discovery",
@@ -506,7 +495,7 @@
           }
         ]
       },
-      "run_at": "2026-12-18T10:00:30Z",
+      "run_at": "2026-12-22T10:38:16Z",
       "results": []
     }
   ]
