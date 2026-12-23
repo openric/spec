@@ -1,0 +1,154 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "Plain Sailing Information Systems",
+    "email": "johan@plainsailingisystems.co.za",
+    "description": "Plain Sailing Information Systems, South Africa, owns and develops OpenRiC: an open specification for serving and exchanging archival description as Records in Contexts (RiC-CM 1.0.1, RiC-O 1.1), with its reference service, graph viewer and RelaRiC, an archival management application built on RiC. Development is led by Dr Johan Pieterse. The Archive and Heritage Digital Commons Group (Pty) Ltd (AHG) markets OpenRiC and RelaRiC.",
+    "webpageUrl": {
+      "url": "https://openric.org"
+    },
+    "phone": "+27 82 337 1406"
+  },
+  "projects": [
+    {
+      "guid": "openric-spec",
+      "name": "OpenRiC specification",
+      "description": "The OpenRiC specification: a mapping from archival description to RiC-O 1.1, a viewing API, SHACL shapes, conformance profiles, a validator and a daily conformance probe. Published at openric.org, licensed CC BY 4.0.",
+      "webpageUrl": {
+        "url": "https://openric.org/spec/"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/openric/spec",
+        "wellKnown": "https://github.com/openric/spec/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:CC-BY-4.0"
+      ],
+      "tags": [
+        "archives",
+        "linked-data",
+        "open-standards",
+        "rdf",
+        "semantic-web",
+        "digital-preservation"
+      ]
+    },
+    {
+      "guid": "openric-service",
+      "name": "OpenRiC reference service",
+      "description": "The reference implementation of the OpenRiC specification: RiC-O over HTTP, SPARQL and SHACL validation, live at ric.openric.org with identifiers under w3id.org/openric.",
+      "webpageUrl": {
+        "url": "https://ric.openric.org"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/openric/service",
+        "wellKnown": "https://github.com/openric/service/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "archives",
+        "linked-data",
+        "api",
+        "sparql",
+        "rdf"
+      ]
+    },
+    {
+      "guid": "relaric",
+      "name": "RelaRiC",
+      "description": "RelaRiC: archival management built on Records in Contexts. Description, accessions, records management, publication, OAI-PMH, imports checked against their standard, and RiC-O export, in six languages. Demonstration with example data at demo.relaric.com.",
+      "webpageUrl": {
+        "url": "https://www.relaric.com",
+        "wellKnown": "https://www.relaric.com/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/openric/relaric",
+        "wellKnown": "https://github.com/openric/relaric/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "archives",
+        "records-management",
+        "linked-data",
+        "digital-preservation",
+        "web-application"
+      ]
+    },
+    {
+      "guid": "openric-viewer",
+      "name": "OpenRiC graph viewer",
+      "description": "A standalone 2D and 3D graph viewer for OpenRiC-conformant servers, published on npm as @openric/viewer.",
+      "webpageUrl": {
+        "url": "https://openric.org/spec/graph-drawing.html"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/openric/viewer",
+        "wellKnown": "https://github.com/openric/viewer/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:AGPL-3.0-or-later"
+      ],
+      "tags": [
+        "visualization",
+        "graph",
+        "javascript",
+        "linked-data"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "address": "",
+        "description": "Direct bank transfer to Plain Sailing Information Systems. Please e-mail for details."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "independent-implementation",
+        "status": "active",
+        "name": "A second, independent implementation",
+        "description": "Fund a team outside Plain Sailing to build an OpenRiC implementation, for example in another archival system, and test exchange with the reference service. A second independent implementation is the governance condition for OpenRiC v1.0.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
+        "guid": "spec-maintenance",
+        "status": "active",
+        "name": "Specification, validator and conformance upkeep",
+        "description": "Keep the specification, shapes, validator and conformance probe current with RiC-O releases, answer issues, and publish crosswalks such as dcterms to RiC-O.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
+        "guid": "relaric-pilot",
+        "status": "active",
+        "name": "A first RelaRiC pilot with an archive",
+        "description": "Support a first archive in describing its own records in RelaRiC: installation, migration of existing description, training and a published report.",
+        "amount": 25000,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "bank"
+        ]
+      }
+    ]
+  }
+}
