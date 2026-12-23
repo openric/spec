@@ -104,7 +104,7 @@ Before asking a vendor for OpenRiC, or adopting it yourself, an institution can 
 - **Which profiles.** [Core Discovery](/spec/profiles/core-discovery.html) is the minimum; the others are added as the data supports them.
 - **Evidence to demand.** A vendor's claim is a declaration; ask for the conformance probe's result against their server, dated, with any skipped checks.
 
-Adopting OpenRiC means adopting an open contract, not installing a product. [RelaRiC](/application/) (formerly OpenRiC Workspace), an application built on it, was released as version 1.10.4 on 23 December 2026. It is one implementation, from the same organisation as the specification, and not a requirement of adopting OpenRiC.
+Adopting OpenRiC means adopting an open contract, not installing a product. [RelaRiC](/application/) (formerly OpenRiC Workspace), an application built on it, was released as version 1.10.5 on 23 December 2026. It is one implementation, from the same organisation as the specification, and not a requirement of adopting OpenRiC.
 
 ## How to get started
 
