@@ -5,9 +5,9 @@ title: OpenRiC Mapping Specification
 
 # OpenRiC Mapping Specification
 
-**Last revised in:** v0.63.0
+**Last revised in:** v0.64.0
 **Status:** Active - cross-referenced with RiC-AG (Application Guidelines) v0.1
-**Last updated:** 2026-11-16
+**Last updated:** 2026-12-23
 
 ---
 
@@ -267,11 +267,70 @@ A server that emits a container as `rico:Thing` with `openric:localType`, as thi
 | 3.7.1 Archivist's note | `openricx:descriptiveNote` | |
 | 3.7.2 Rules or conventions | `rico:isOrWasRegulatedBy` → `rico:Rule` | Links to the ISAD/RAD/DACS rule; `dcterms:conformsTo` MAY also be sent |
 | 3.7.3 Dates of description | `openricx:hasDateRangeSet` (descriptive) | Distinct from record dates |
-| *(Subjects / access points)* | `rico:hasOrHadSubject` | |
+| *(Subject access points)* | `rico:hasOrHadSubject` | Unchanged from earlier versions |
+| *(Name access points)* | `rico:hasOrHadSubject` → the `rico:Person`, `rico:CorporateBody` or `rico:Family` | The agent the records are about. Not `rico:hasCreator`: a creator is 3.2.1, and an agent who took part in an event goes by that event (§6.5) |
+| *(Place access points)* | `rico:hasOrHadSubject` → `rico:Place` | The place the records are about. A place tied to the records in another way, such as where they were made, MAY go by `rico:isAssociatedWithPlace` → `rico:Place` |
+| *(Alternative identifiers)* | `rico:hasOrHadIdentifier` → `rico:Identifier`, the value on `rico:textualValue` and its label by `rico:hasIdentifierType` → `rico:IdentifierType` | The reference code stays on `rico:identifier` (3.1.1); an alternative identifier never replaces it |
+| *(Scripts of material)* | With a language: the script subtag of the language's BCP 47 tag on the `rico:Language` node (for example `sr-Latn`). Alone: text in `rico:generalDescription` | RiC-O 1.1 has no class or property for a script |
+| *(Language and script notes)* | `rico:generalDescription` | |
+| *(Publication status)* | Not sent as a property | Only a published description is published. A draft is never sent by a public endpoint, and its master copy stays closed |
+| *(Digital object)* | `rico:hasOrHadDigitalInstantiation` → `rico:Instantiation` | The file, its MIME type and checksum follow the [Digital Object Linkage profile](profiles/digital-object-linkage.html) |
+| *(Rights)* | Open item O-2 (§12) | Until O-2 is settled, a rights basis MAY go by `rico:isOrWasRegulatedBy` → `rico:Rule` with `rico:hasOrHadRuleType` and its text in `rico:generalDescription`, as an access rule does in §7.4 |
+| *(The description's own control fields)* | The describing-Record pattern of §7.5 | Description identifier, institution identifier, status, level of detail, dates of creation and revision, languages and scripts of description, and sources. 3.7.1 to 3.7.3 above stay as they are |
 | *(Genre access points)* | On a Record or Record Part, `rico:hasDocumentaryFormType` | RiC-O 1.1 gives the property no other domain, so a Record Set's genre is not sent with it (a Warning from v0.62.0, openric/spec#78). State the genre on the member Records where they are described; until they are, keep it out of the RDF and say so in the set's `rico:generalDescription` |
 | *(Parent)* | `rico:isOrWasIncludedIn`, and `rico:isDirectlyIncludedIn` beside it | Written on the child, so a store with no reasoner holds the hierarchy; `rico:isDirectlyIncludedIn` is RiC-O 1.1's direct form, which a path query follows (`?r rico:isDirectlyIncludedIn+ <fonds>`). Inverse: `rico:includesOrIncluded`. A record's parent by `rico:isOrWasPartOf` is deprecated from v0.62.0 (openric/spec#79): the shapes still accept it until it is removed in a later minor release. A place's parent stays `rico:isOrWasPartOf` |
 | *(Children)* | `rico:includesOrIncluded` | |
 | *(Repository)* | `rico:hasOrHadHolder` → `rico:CorporateBody` | |
+
+### 7.1.1 AtoM's fields
+
+Every field of AtoM's ISAD(G) edit page has a row above. Where AtoM's name differs from ISAD(G)'s, this table says which row it is.
+
+| AtoM field | Row |
+|---|---|
+| Reference code | 3.1.1 |
+| Title | 3.1.2 |
+| Publication status | *(Publication status)* |
+| Level of description | 3.1.4 |
+| Extent and medium | 3.1.5 |
+| Dates (with their event types) | 3.1.3, §7.2; an event with an actor, §6.5 |
+| Creators | 3.2.1 |
+| Repository | *(Repository)* |
+| Archival history | 3.2.3 |
+| Immediate source of acquisition or transfer | 3.2.4 |
+| Scope and content | 3.3.1 |
+| Appraisal, destruction and scheduling | 3.3.2 |
+| Accruals | 3.3.3 |
+| System of arrangement | 3.3.4 |
+| Conditions governing access | 3.4.1 |
+| Conditions governing reproduction | 3.4.2 |
+| Languages of material | 3.4.3 |
+| Scripts of material | *(Scripts of material)* |
+| Language and script notes | *(Language and script notes)* |
+| Physical characteristics and technical requirements | 3.4.4 |
+| Finding aids | 3.4.5 |
+| Existence and location of originals | 3.5.1 |
+| Existence and location of copies | 3.5.2 |
+| Related units of description | 3.5.3 |
+| Publication notes | 3.5.4 |
+| Notes | 3.6.1 |
+| Alternative identifiers | *(Alternative identifiers)* |
+| Subject access points | *(Subject access points)* |
+| Place access points | *(Place access points)* |
+| Name access points | *(Name access points)* |
+| Description identifier | §7.5, description identifier |
+| Institution identifier | §7.5, institution identifier |
+| Rules and/or conventions used | 3.7.2 |
+| Status | §7.5, status |
+| Level of detail | §7.5, level of detail |
+| Dates of creation, revision and deletion | 3.7.3 and §7.5 |
+| Languages of description | §7.5, languages |
+| Scripts of description | §7.5, scripts |
+| Archivist's notes | 3.7.1 |
+| Rights | *(Rights)* |
+| Digital object | *(Digital object)* |
+
+: AtoM's fields and the rows that map them
 
 ### 7.2 Date ranges
 
@@ -343,7 +402,7 @@ Dates are emitted as `openricx:DateRange` objects:
 
 ---
 
-### 7.5 Control areas (ISAAR(CPF) 5.4, ISDF 5.4, ISDIAH 5.6)
+### 7.5 Control areas (ISAD(G) 3.7, ISAAR(CPF) 5.4, ISDF 5.4, ISDIAH 5.6)
 
 Following RiC-AG §5.3.4, a description is itself a `rico:Record` that `rico:describesOrDescribed` the entity and `rico:resultsOrResultedFrom` the `rico:Activity` that produced it.
 
@@ -354,8 +413,8 @@ Following RiC-AG §5.3.4, a description is itself a `rico:Record` that `rico:des
 | Rules and/or conventions (5.4.3 / 5.6.3) | `rico:isOrWasRegulatedBy` → `rico:Rule` |
 | Status (5.4.4 / 5.6.4) | `rico:hasRecordState` → `rico:RecordState` on the describing Record |
 | Level of detail (5.4.5 / 5.6.5) | `rico:generalDescription` |
-| Dates of creation, revision or deletion (5.4.6 / 5.6.6) | `rico:hasCreationDate` and `rico:hasModificationDate` → `rico:Date` |
-| Language(s) and script(s) (5.4.7 / 5.6.7) | `rico:hasOrHadLanguage` → `rico:Language` |
+| Dates of creation, revision or deletion (5.4.6 / 5.6.6) | `rico:hasCreationDate` and `rico:hasModificationDate` → `rico:Date`; RiC-O 1.1 has no deletion date, so a deletion is recorded in `rico:generalDescription` |
+| Language(s) and script(s) (5.4.7 / 5.6.7) | `rico:hasOrHadLanguage` → `rico:Language`; a script as the subtag of the language's BCP 47 tag, as for *(Scripts of material)* in §7.1 |
 | Sources (5.4.8 / 5.6.8) | `rico:generalDescription` |
 | Maintenance notes (5.4.9 / 5.6.9) | `rico:generalDescription` |
 
@@ -598,6 +657,7 @@ This pattern keeps the OpenRiC HTTP/API layer cleanly separated from the canonic
 
 | Version | Date | Notes |
 |---|---|---|
+| v0.64.0 | 2026-12-23 | Rows for every AtoM field: §7.1 gains name, place and subject access points, alternative identifiers, scripts, language and script notes, publication status, the digital object, rights (pending O-2) and the description's own control fields by §7.5; new §7.1.1 names the row for each of AtoM's ISAD(G) fields. Rows only, no new terms. |
 | v0.63.0 | 2026-12-18 | The three forms deprecated in v0.61.0 are removed: `rico:conditionsOfAccess` on a repository, `rico:classification` on a function, and a node on `rico:authorizingMandate` are SHACL Violations, and the repository and agent schemas no longer take them. Servers send only the forms that replaced them. |
 | v0.62.0 | 2026-12-18 | A creator may be any agent class, `rico:Agent` when its kind is not known, with an Info asking for the kind (openric/spec#79 part 2). A record's parent by `rico:isOrWasPartOf` is deprecated; the reference service and the `subgraph-depth-1` and `subgraph-depth-2` fixtures give it as `rico:isOrWasIncludedIn` (#79). A Warning for `rico:hasDocumentaryFormType` outside its RiC-O domain, and a row for genre access points (#78) The three forms deprecated in v0.61.0 (`rico:conditionsOfAccess` on a repository, `rico:classification` on a function, a node on `rico:authorizingMandate`) now raise a SHACL Warning and are removed in v0.63.0. A record set's identifier and scope and content, and an activity's type, now report when they are missing (`sh:minCount 1`), at their existing Warning and Info severities. |
 | v0.61.5 | 2026-11-27 | §1.3 cites RiC-CM 1.0.1, the baseline named on the [RiC baseline page](../ric-baseline.html) since 8 November 2026, where the table still said 1.0. Checked change by change: no row changes (RiC-R079's wider domain is mapped by no row and is known issue K-15; the inverses of RiC-R080 to RiC-R086 were already specified). |
