@@ -46,7 +46,7 @@ All three are synthetic demonstration records.
 
 ## Archivist workspace
 
-Describing, arranging, reviewing and publishing records happen in [RelaRiC](/application/) (formerly OpenRiC Workspace), released as version 1.10.4 and running as a demonstration at [demo.relaric.com](https://demo.relaric.com/discover). Archivists can also try modelling with the [modelling wizard](/wizard/), which shows the RiC requests a description would produce without saving anything to the public service.
+Describing, arranging, reviewing and publishing records happen in [RelaRiC](/application/) (formerly OpenRiC Workspace), released as version 1.10.5 and running as a demonstration at [demo.relaric.com](https://demo.relaric.com/discover). Archivists can also try modelling with the [modelling wizard](/wizard/), which shows the RiC requests a description would produce without saving anything to the public service.
 
 ## Developer tools
 
