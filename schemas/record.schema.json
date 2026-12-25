@@ -56,7 +56,8 @@
     "rico:title":       { "$ref": "#/$defs/langString" },
     "rico:scopeAndContent": { "$ref": "#/$defs/langString" },
     "rico:history":     { "$ref": "#/$defs/langString" },
-    "rico:structure":   { "$ref": "#/$defs/langString" },
+    "rico:recordResourceStructure": { "$ref": "#/$defs/langString" },
+    "rico:structure":   { "$ref": "#/$defs/langString", "description": "Accepted beside rico:recordResourceStructure, which the mapping sends from v0.65.0." },
     "rico:generalDescription": { "$ref": "#/$defs/langString" },
     "openricx:arrangement": { "$ref": "#/$defs/langString", "description": "Deprecated: use rico:structure." },
 
