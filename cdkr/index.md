@@ -37,7 +37,7 @@ Who led a choral society, under which rules, and what did it leave behind? The v
 <p>And there it is, drawn from the catalogue: the society, its members and offices, its constitution, what it did, and the records that came out of it.</p>
 <p>The same answer as a table. This is the part I care about most: next to every relation is what it rests on, with its dates and its source where one was recorded.</p>
 <p>I can share the lens with colleagues, or with the public. Each reader sees only what they may read, whoever made the lens. And nothing in the catalogue has changed.</p>
-<p>It is an early version, built on Records in Contexts, and open source. The thinking behind it is on openric.org, under CDKR.</p>
+<p>It is an early version, built on Records in Contexts, and open source. You can try it at demo.relaric.com. The thinking behind it is on openric.org, under CDKR.</p>
 </details>
 
 ## What CDKR is not
