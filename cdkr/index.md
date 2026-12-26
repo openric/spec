@@ -68,7 +68,7 @@ CDKR is written to be implemented without OpenRiC software. A second, independen
 | [Conceptual framework and technical specification](/cdkr/framework.html) (Documents 01 and 02) | Draft, version 0.2 |
 | [Research methodology and evaluation framework](/cdkr/methodology.html) (Document 04) | Proposed protocol, version 0.2 |
 
-The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for RelaRiC (Document 03) is an internal working document and is not published.
+The paper was revised again on 26 December 2026 (version 0.3): it now defines "finding aid" from ISAD(G) and is framed around the governance gap in RiC applications. The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for RelaRiC (Document 03) is an internal working document and is not published.
 
 ## Status and how to respond
 
