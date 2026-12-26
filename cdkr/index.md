@@ -63,7 +63,7 @@ CDKR is written to be implemented without OpenRiC software. A second, independen
 | Document | Status |
 | --- | --- |
 | [CDKR for archivists](/cdkr/for-archivists.html) - a plain description | Introduction, 14 December 2026 |
-| [Beyond the Finding Aid](/cdkr/paper.html) - the conceptual paper | Working manuscript, version 0.2, not peer reviewed |
+| [Accountable Discovery over Records in Contexts](/cdkr/paper.html) - the conceptual paper (formerly "Beyond the Finding Aid") | Working manuscript, version 0.3, 26 December 2026, not peer reviewed |
 | [Literature review and prior art](/cdkr/literature-review.html) (Document 00) | Research draft, version 0.2 |
 | [Conceptual framework and technical specification](/cdkr/framework.html) (Documents 01 and 02) | Draft, version 0.2 |
 | [Research methodology and evaluation framework](/cdkr/methodology.html) (Document 04) | Proposed protocol, version 0.2 |
