@@ -198,7 +198,7 @@ This scenario is illustrative, not a report of a real university dataset or a co
 
 ### 7.1 What was built
 
-RelaRiC (formerly OpenRiC Workspace), an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, the keeping of imported finding aids as documentary evidence in version 0.0.191, and criteria of time and place in version 0.0.192 (RelaRiC, 2026). The implementation is partial. It covers the definition, its execution, the result, five representations of it (a graph, a table, a timeline, a map and a generated inventory) and the provenance that connects them. It does not yet cover replay against an earlier state of the catalogue, the exchange of definitions between systems, or discovery across institutions.
+[RelaRiC](https://www.relaric.com/) (formerly OpenRiC Workspace), an open-source archival description system that records its data in RiC terms, added contextual lenses in version 0.0.187, the freezing, citing and withdrawing of a result in version 0.0.190, the keeping of imported finding aids as documentary evidence in version 0.0.191, and criteria of time and place in version 0.0.192 (RelaRiC, 2026). The implementation is partial. It covers the definition, its execution, the result, five representations of it (a graph, a table, a timeline, a map and a generated inventory) and the provenance that connects them. It does not yet cover replay against an earlier state of the catalogue, the exchange of definitions between systems, or discovery across institutions.
 
 | **Artefact**   | **How it was realised**                                                                                                                                                  |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -212,7 +212,7 @@ A lens, an execution and a result are application objects. None is written into 
 
 ### 7.2 One question asked of synthetic records
 
-The demonstration concerns a fictional choral society. Its constitution, its conductor’s position, a member, the function of presenting concerts and its records are separate descriptions joined by relations. A lens begins at the society as a corporate body, follows the properties that express governance together with rico:hasCreator, in either direction and for two steps, and admits only documented relations that are accepted or disputed.
+The demonstration concerns a fictional choral society, and the lens can be run by anyone on the public demonstration at [demo.relaric.com](https://demo.relaric.com/discover/lenses/01a273ff-a5f2-7356-926c-c175463566ec). Its constitution, its conductor’s position, a member, the function of presenting concerts and its records are separate descriptions joined by relations. A lens begins at the society as a corporate body, follows the properties that express governance together with rico:hasCreator, in either direction and for two steps, and admits only documented relations that are accepted or disputed.
 
 When the lens was first run, on 14 December 2026, a signed-in member of staff obtained seven entities and seven relations and a member of the public six and six. The demonstration’s records have grown since. Run again on 26 December 2026, on RelaRiC 1.10.8, the lens gave twelve entities and twelve relations to the demonstration’s signed-in staff account and eleven and eleven to the public (Figure 8). The difference is still the same single record: a deed of gift, which the public may not read.
 
@@ -300,7 +300,7 @@ Melo, D., Rodrigues, I. P., & Varagnolo, D. (2023). A strategy for archives meta
 
 Peffers, K., Tuunanen, T., Rothenberger, M. A., & Chatterjee, S. (2007). A design science research methodology for information systems research. *Journal of Management Information Systems*, 24(3), 45-77. <https://doi.org/10.2753/MIS0742-1222240302>
 
-RelaRiC. (2026). *RelaRiC*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029. Plain Sailing iSystems. <https://github.com/openric/relaric/tree/v0.0.192>
+RelaRiC. (2026). *RelaRiC*, version 0.0.192 [Computer software]; the decision records are ADR 0026 to ADR 0029; figures 7 to 9 were drawn by version 1.10.8. Plain Sailing iSystems. <https://www.relaric.com/>; source code <https://github.com/openric/relaric/tree/v0.0.192>
 
 Pieterse, J. J. (2026a). *CDKR Literature Review and Prior Art*, v0.2. Project research draft, not peer reviewed. <https://openric.org/cdkr/literature-review.html>
 
