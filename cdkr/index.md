@@ -25,7 +25,7 @@ If you work with arrangement and description and would rather not start with the
 </video>
 </div>
 
-Who led a choral society, under which rules, and what did it leave behind? The video asks the question of a fictional society in [RelaRiC](https://workspace.openric.org/discover/lenses), the first partial implementation. It shows that a lens can be built, not that it helps researchers: that is still to be tested.
+Who led a choral society, under which rules, and what did it leave behind? The video asks the question of a fictional society in [RelaRiC](https://demo.relaric.com/discover/lenses), the first partial implementation. It shows that a lens can be built, not that it helps researchers: that is still to be tested.
 
 <details markdown="0"><summary>Read what the video says</summary>
 <p>CDKR, new in RelaRiC. Search by thinking outside the box. The box holds the records. The answer is in what connects them.</p>
@@ -63,12 +63,12 @@ CDKR is written to be implemented without OpenRiC software. A second, independen
 | Document | Status |
 | --- | --- |
 | [CDKR for archivists](/cdkr/for-archivists.html) - a plain description | Introduction, 14 December 2026 |
-| [Beyond the Finding Aid](/cdkr/paper.html) - the conceptual paper | Working manuscript, version 0.2, not peer reviewed |
+| [Accountable Discovery over Records in Contexts](/cdkr/paper.html) - the conceptual paper (formerly "Beyond the Finding Aid") | Working manuscript, version 0.3, 26 December 2026, not peer reviewed |
 | [Literature review and prior art](/cdkr/literature-review.html) (Document 00) | Research draft, version 0.2 |
 | [Conceptual framework and technical specification](/cdkr/framework.html) (Documents 01 and 02) | Draft, version 0.2 |
 | [Research methodology and evaluation framework](/cdkr/methodology.html) (Document 04) | Proposed protocol, version 0.2 |
 
-The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for RelaRiC (Document 03) is an internal working document and is not published.
+The paper was revised again on 26 December 2026 (version 0.3): it now defines "finding aid" from ISAD(G) and is framed around the governance gap in RiC applications. The paper and the research methodology were revised on 14 December 2026 to take account of the first implementation; the other documents are dated 11 December 2026. The implementation plan for [RelaRiC](https://www.relaric.com/) (Document 03) is an internal working document and is not published.
 
 ## Status and how to respond
 

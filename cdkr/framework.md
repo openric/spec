@@ -8,7 +8,7 @@ kind: proposal
 
 # CDKR conceptual framework and technical specification
 
-Parts I and II of the consolidated CDKR master document, v0.2: the conceptual framework (Document 01) and the implementation-neutral technical specification (Document 02). Part III, the implementation plan for RelaRiC (formerly OpenRiC Workspace), is an internal working document and is not published here.
+Parts I and II of the consolidated CDKR master document, v0.2: the conceptual framework (Document 01) and the implementation-neutral technical specification (Document 02). Part III, the implementation plan for [RelaRiC](https://www.relaric.com/) (formerly OpenRiC Workspace), is an internal working document and is not published here.
 
 ## Part I - Conceptual Framework
 
