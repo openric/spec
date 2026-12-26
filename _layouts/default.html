@@ -84,6 +84,15 @@
     .nav-links a.nav-cta { background: var(--accent); color: #fff; font-weight: 600; padding: 0.35rem 0.75rem; }
     .nav-links a.nav-cta:hover { background: var(--accent-2); color: #fff; }
     .nav-links .sep { color: var(--border); user-select: none; padding: 0 0.15rem; }
+    .nav-menu { position: relative; }
+    .nav-menu > summary { list-style: none; cursor: pointer; color: var(--muted-2); padding: 0.35rem 0.5rem; border-radius: 5px; }
+    .nav-menu > summary::-webkit-details-marker { display: none; }
+    .nav-menu > summary::after { content: " ▾"; opacity: 0.6; font-size: 0.85em; }
+    .nav-menu > summary:hover, .nav-menu[open] > summary { color: var(--accent); background: var(--surface-2); }
+    .nav-menu-list { position: absolute; top: 100%; left: 0; z-index: 50; min-width: 18rem; display: flex; flex-direction: column; gap: 0.1rem;
+      background: var(--surface, #fff); border: 1px solid var(--border); border-radius: 6px; padding: 0.35rem; box-shadow: 0 6px 18px rgba(0,0,0,0.12); }
+    .nav-menu-list a { display: block; }
+    .nav-menu-list a.nav-menu-child { padding-left: 1.4rem; font-size: 0.86rem; }
 
     /* ---- Demo banner (under nav, above main) ---- */
     .demo-banner { background: linear-gradient(90deg, #0f172a 0%, #1e293b 100%); color: #e2e8f0; border-bottom: 1px solid var(--border); }
@@ -518,7 +527,18 @@
         <a href="{{ '/application/' | relative_url }}">Application</a>
         <a href="{{ '/for-developers.html' | relative_url }}">Developers</a>
         <a href="{{ '/spec/' | relative_url }}">Specification</a>
-        <a href="{{ '/cdkr/' | relative_url }}" title="Contextual Discovery and Knowledge Representation - a research proposal">CDKR</a>
+        <details class="nav-menu">
+          <summary>Papers</summary>
+          <div class="nav-menu-list">
+            <a href="{{ '/papers/' | relative_url }}">All papers</a>
+            <a href="{{ '/cdkr/' | relative_url }}" title="Contextual Discovery and Knowledge Representation - a research proposal">CDKR</a>
+            <a class="nav-menu-child" href="{{ '/cdkr/paper.html' | relative_url }}">Accountable Discovery over Records in Contexts</a>
+            <a class="nav-menu-child" href="{{ '/cdkr/framework.html' | relative_url }}">Conceptual framework and technical specification</a>
+            <a class="nav-menu-child" href="{{ '/cdkr/literature-review.html' | relative_url }}">Literature review and prior art</a>
+            <a class="nav-menu-child" href="{{ '/cdkr/methodology.html' | relative_url }}">Research methodology and evaluation framework</a>
+            <a class="nav-menu-child" href="{{ '/cdkr/for-archivists.html' | relative_url }}">CDKR for archivists</a>
+          </div>
+        </details>
         <a href="{{ '/about.html' | relative_url }}">About</a>
         <span class="sep">·</span>
         <a href="{{ '/search/' | relative_url }}">Search</a>
