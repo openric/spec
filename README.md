@@ -28,12 +28,12 @@ Earlier, v0.37.0 (2026-04-25). RiC-O 1.1 namespace remediation complete (all 5 p
 | Repository | Role | Licence |
 |---|---|---|
 | **[openric/spec](https://github.com/openric/spec)** (you are here) | The specification, schemas, shapes, fixtures, conformance probe, API explorer | CC-BY 4.0 (spec) / AGPL-3.0 (tools) |
-| **[openric/relaric](https://github.com/openric/relaric)** | RelaRiC (formerly OpenRiC Workspace), an archival management application on RiC that implements the profiles; demonstration at [demo.relaric.com](https://demo.relaric.com/discover). In development | AGPL-3.0 |
-| **[openric/service](https://github.com/openric/service)** | Reference implementation, a Laravel service. Carries its own version line (currently v0.17.27), deliberately independent of the spec version; see the [drift log](https://openric.org/drift-log.html) for where it lags | AGPL-3.0 |
+| **[openric/relaric](https://github.com/openric/relaric)** | RelaRiC (formerly OpenRiC Workspace), an archival management application on RiC that implements the profiles; demonstration at [demo.relaric.com](https://demo.relaric.com/discover). Released since 1.0.0 (15 December 2026); 2.0.0 planned for the end of March 2027 | AGPL-3.0 |
+| **[openric/service](https://github.com/openric/service)** | Reference implementation, a Laravel service. Carries its own version line (v0.19.9 on 29 December 2026), deliberately independent of the spec version; see the [drift log](https://openric.org/drift-log.html) for where it lags | AGPL-3.0 |
 | **[openric/viewer](https://github.com/openric/viewer)** | `@openric/viewer` on npm: a 2D and 3D graph rendering library | AGPL-3.0 |
 | **[openric/capture](https://github.com/openric/capture)** | Pure-browser data-entry client; talks to any conformant server | AGPL-3.0 |
 
-The reference implementation is **live at [ric.openric.org](https://ric.openric.org/api/ric/v1/health)**, with ~40 endpoints across read, write, graph walk, OAI-PMH, and file upload. It runs on the database of [Heratio](https://heratio.theahg.co.za), the maintainers' archival platform. Heratio can read from the public API, but it still writes through its own copy of the RiC routes on that shared database, so it is not independent evidence that the API alone is enough for production.
+The reference implementation is **live at [ric.openric.org](https://ric.openric.org/api/ric/v1/health)**, with ~40 endpoints across read, write, graph walk, OAI-PMH, and file upload. Since 16 December 2026 it runs on a database of its own, separate from [Heratio](https://heratio.theahg.co.za), the maintainers' archival platform, which implements the specification itself and is checked against the same conformance probe.
 
 ---
 
@@ -83,7 +83,7 @@ BASE=https://ric.openric.org/api/ric/v1 bash spec/conformance/probe.sh
 ```bash
 curl -s https://ric.openric.org/api/ric/v1/openapi.json \
   | jq '{version: .info.version, paths: (.paths | keys | length)}'
-# → {"version": "0.17.27", "paths": 51} on 17 November 2026
+# → {"version":"0.19.9","paths":51} on 29 December 2026
 ```
 
 ## Licence
