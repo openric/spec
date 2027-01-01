@@ -1,14 +1,16 @@
-# OpenRiC — Inferred-Provenance profile SHACL shapes (v0.43.0)
+# OpenRiC - Inferred-Provenance profile SHACL shapes (v0.65.0)
 #
 # Copyright (C) 2026 Johan Pieterse / Plain Sailing iSystems. CC-BY 4.0.
 #
-# Enforces the distinguishability guarantee: a node marked as a machine-asserted
-# ("inferred") assertion MUST carry its PROV-O provenance block. Human-asserted
-# data carries no openricx:assertionStatus, so no shape targets it — absence of
-# the marker means asserted fact.
+# A node marked as a machine-asserted ("inferred") assertion MUST carry its PROV-O
+# provenance: prov:wasGeneratedBy a prov:Activity that prov:wasAssociatedWith the
+# model. A confidence is checked only where present: a model may give none.
+# Nodes without the marker are not targeted; their absence is not read as fact
+# (profile section 2). Shapes check declared structure, not truth.
 
 @prefix sh:       <http://www.w3.org/ns/shacl#> .
 @prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .
 @prefix prov:     <http://www.w3.org/ns/prov#> .
 @prefix openricx: <https://openric.org/ns/ext/v1#> .
 
@@ -21,15 +23,46 @@
         sh:in ( "inferred" ) ;
         sh:minCount 1 ;
         sh:maxCount 1 ;
-        sh:message "openricx:assertionStatus, when present, must be \"inferred\" (absence = asserted fact)." ;
+        sh:message "openricx:assertionStatus, when present, must be \"inferred\"." ;
     ] ;
     sh:property [
         sh:path prov:wasGeneratedBy ;
         sh:minCount 1 ;
-        sh:message "An inferred assertion MUST declare prov:wasGeneratedBy (the model / prov:SoftwareAgent)." ;
+        sh:node <https://openric.org/ric/shapes#InferenceActivityShape> ;
+        sh:message "An inferred assertion MUST declare prov:wasGeneratedBy a prov:Activity associated with the model (prov:wasAssociatedWith)." ;
     ] ;
     sh:property [
         sh:path openricx:confidence ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:decimal ;
+        sh:minInclusive 0 ;
+        sh:maxInclusive 1 ;
+        sh:message "openricx:confidence, where the model gave one, is a single decimal from 0 to 1." ;
+    ] ;
+    sh:property [
+        sh:path openricx:assertionOrigin ;
+        sh:maxCount 1 ;
+        sh:in ( "model" ) ;
+        sh:message "An inferred assertion's openricx:assertionOrigin, where given, is \"model\"." ;
+    ] .
+
+<https://openric.org/ric/shapes#InferenceActivityShape>
+    a sh:NodeShape ;
+    rdfs:label "The generation of an inferred assertion is an activity associated with the model" ;
+    sh:class prov:Activity ;
+    sh:property [
+        sh:path prov:wasAssociatedWith ;
         sh:minCount 1 ;
-        sh:message "An inferred assertion MUST carry openricx:confidence (0–1)." ;
+        sh:message "The activity that generated an inferred assertion MUST name the model with prov:wasAssociatedWith." ;
+    ] .
+
+<https://openric.org/ric/shapes#AssertionOriginShape>
+    a sh:NodeShape ;
+    rdfs:label "An assertion's stated origin is one of the four values" ;
+    sh:targetSubjectsOf openricx:assertionOrigin ;
+    sh:property [
+        sh:path openricx:assertionOrigin ;
+        sh:maxCount 1 ;
+        sh:in ( "model" "person" "import" "unknown" ) ;
+        sh:message "openricx:assertionOrigin is one of \"model\", \"person\", \"import\" or \"unknown\"." ;
     ] .

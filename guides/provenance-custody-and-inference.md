@@ -77,7 +77,7 @@ From its current assertions a relation gets a **standing**:
 
 Only accepted and disputed relations reach the public export. A model's suggestion that nobody has reviewed is never published, so it cannot leak into a harvester or the SPARQL endpoint. A disputed relation is exported with `rico:relationCertainty "disputed"`, so a disagreement between two archivists stays visible rather than being flattened into a fact.
 
-A relation that a model asserted carries `prov:wasGeneratedBy`: a `prov:Activity`, associated with the model as a `prov:SoftwareAgent`, with the time it ended. A relation with no such statement was asserted by a person or an import. This is the asymmetry at the heart of the [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html): the presence of a provenance block marks inference, and its absence marks asserted fact. A server must never put the block on human-asserted data, because that would turn the signal upside down.
+A relation that a model asserted carries `prov:wasGeneratedBy`: a `prov:Activity`, associated with the model as a `prov:SoftwareAgent`, with the time it ended. It also carries `openricx:assertionStatus "inferred"`, the marker of the [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html). A relation without the marker was not made by a model in that export, but its absence proves nothing about whether the relation is true: a person's or an import's relation can be disputed too, and provenance can be lost on the way. The profile therefore asks servers to state each assertion's origin (model, person, import or unknown).
 
 ### Certainty is a separate thing
 

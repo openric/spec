@@ -110,11 +110,11 @@
     "id": "inferred-provenance",
     "title": "Inferred-Provenance",
     "status": "draft",
-    "version": "0.43.0",
-    "revised": "0.43.0",
+    "version": "0.65.0",
+    "revised": "0.65.0",
     "icon": "🧭",
-    "surface": "prov:wasGeneratedBy · assertionStatus · confidence",
-    "scope": "AI inference is never passed off as fact - `prov:wasGeneratedBy` + `assertionStatus`/confidence/receipt on machine assertions; absence ⇒ asserted fact."
+    "surface": "prov:wasGeneratedBy · assertionStatus · assertionOrigin",
+    "scope": "AI inference is never passed off as fact - `assertionStatus \"inferred\"` + a PROV-O generation activity + receipt on machine assertions, confidence where the model gives one; absence of the marker is not proof."
   },
   {
     "id": "graph-grounding",

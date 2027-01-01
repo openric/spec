@@ -24,7 +24,7 @@ Yes, under the SPARQL Access profile - read-only `/sparql`. See [SPARQL queries]
 Yes - the Round-Trip Editing profile covers POST/PATCH/DELETE with an audit trail. See [Creating entities](/help/creating-data/). On the reference server every write, including creation, needs an API key.
 
 **How is AI-suggested data handled?**
-The [modelling wizard](/help/the-modelling-wizard/) can propose models, validated against RiC-CM before display. The draft [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html) requires any machine-asserted data to be visibly distinguishable from documented fact (`prov:wasGeneratedBy`; absence ⇒ asserted fact).
+The [modelling wizard](/help/the-modelling-wizard/) can propose models, validated against RiC-CM before display. The draft [Inferred-Provenance profile](/spec/profiles/inferred-provenance.html) requires any machine-asserted data to be visibly distinguishable from documented fact (`openricx:assertionStatus "inferred"` with a PROV-O generation activity; absence of the marker is not proof of fact).
 
 **What is CDKR, and do I have to implement it?**
 No. [CDKR](/cdkr/) is a research proposal about saving and repeating a researcher's question over RiC data. It is not part of the specification, and no profile or conformance test asks for it. See [Contextual lenses](/help/contextual-lenses/).
