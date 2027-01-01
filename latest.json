@@ -1,6 +1,6 @@
 {
   "schema": "openric-conformance-run/1",
-  "run_at": "2026-12-31T11:24:55Z",
+  "run_at": "2027-01-01T11:32:34Z",
   "implementation": "OpenRiC reference service",
   "base": "https://ric.openric.org/api/ric/v1",
   "probe_revision": "789d4e4",
@@ -8,7 +8,7 @@
   "runs": [
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:16:11Z",
+      "run_at": "2027-01-01T11:24:07Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -123,7 +123,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:14:53Z",
+      "run_at": "2027-01-01T11:22:51Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -328,7 +328,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:20:48Z",
+      "run_at": "2027-01-01T11:28:34Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -428,7 +428,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:23:23Z",
+      "run_at": "2027-01-01T11:31:06Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -583,7 +583,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:19:34Z",
+      "run_at": "2027-01-01T11:27:21Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -688,7 +688,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:18:09Z",
+      "run_at": "2027-01-01T11:26:00Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -808,7 +808,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:21:56Z",
+      "run_at": "2027-01-01T11:29:43Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
@@ -893,7 +893,7 @@
     },
     {
       "schema": "openric-probe-result/1",
-      "run_at": "2026-12-31T11:24:55Z",
+      "run_at": "2027-01-01T11:32:34Z",
       "probe_revision": "789d4e4",
       "base": "https://ric.openric.org/api/ric/v1",
       "profiles": [
